@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>펜벤다졸 가용화 전략 분석 — 1단계 동물용 허가 제품 62개의 제형 지형 | 전문가판</title>
+<style>
+:root{
+  --bg:#fbfaf7; --panel:#fff; --ink:#1f1d1a; --ink2:#4b463f; --ink3:#857e74;
+  --line:#e3ded5; --line2:#f0ece4; --accent:#7a5c3e; --accent-soft:#f5efe6;
+  --aqua:#2f6b7a; --aqua-soft:#e8f2f4; --warn:#8a5a1f; --warn-soft:#fdf4e4;
+  --red:#9c4221; --red-soft:#fbeee8; --ok:#4a6741; --ok-soft:#eef2ea;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;
+  font-size:16px;line-height:1.78;-webkit-font-smoothing:antialiased;word-break:keep-all}
+.wrap{max-width:860px;margin:0 auto;padding:0 24px}
+header{background:var(--panel);border-bottom:1px solid var(--line);padding:42px 0 30px;margin-bottom:34px}
+.kicker{font-size:12.5px;letter-spacing:.09em;color:var(--accent);font-weight:700;margin:0 0 11px}
+h1{font-size:27px;line-height:1.38;margin:0 0 13px;letter-spacing:-.02em;font-weight:800}
+.lede{font-size:16px;color:var(--ink2);margin:0;line-height:1.78}
+.byline{margin-top:18px;padding-top:15px;border-top:1px solid var(--line2);font-size:12.5px;color:var(--ink3);line-height:1.7}
+
+h2{font-size:21px;margin:52px 0 15px;letter-spacing:-.015em;line-height:1.42;font-weight:800;
+  padding-bottom:9px;border-bottom:2px solid var(--line)}
+h2 .no{color:var(--accent);margin-right:9px;font-variant-numeric:tabular-nums}
+h3{font-size:17px;margin:30px 0 10px;font-weight:700;line-height:1.5}
+h4{font-size:15px;margin:22px 0 7px;font-weight:700;color:var(--ink2)}
+p{margin:0 0 15px}
+ul,ol{margin:0 0 15px;padding-left:21px}
+li{margin-bottom:7px}
+em{font-style:normal;background:linear-gradient(transparent 62%,#f2e4cf 62%);font-weight:600}
+
+
+.scope{background:#eef1f4;border:1px solid #ccd5dd;border-radius:9px;padding:15px 18px;margin:24px 0;
+  font-size:14px;color:#3a4a56;line-height:1.72}
+.scope b{font-weight:700;color:#24323c}
+.scope .tag{display:inline-block;background:#24323c;color:#fff;font-size:11px;font-weight:700;
+  letter-spacing:.05em;padding:2px 8px;border-radius:4px;margin-bottom:8px}
+.notation{background:var(--aqua-soft);border:1px solid #c2d9de;border-radius:11px;padding:22px 24px;margin:0 0 18px}
+.notation h3{margin:0 0 11px;font-size:16px;color:#23525e;font-weight:800}
+.notation p{font-size:14.5px;color:#2c5a66;line-height:1.72;margin:0 0 11px}
+.notation p:last-child{margin:0}
+.tbar{display:flex;flex-wrap:wrap;align-items:center;gap:5px;margin:15px 0 15px;font-size:12px}
+.tbar span{padding:4px 9px;border-radius:5px;white-space:nowrap;font-weight:600}
+.tbar .ar{background:none;color:#8fb2ba;padding:0 1px;font-weight:400}
+.tbar .wall{background:none;color:#9c4221;font-size:11px;padding:0 6px;font-weight:700}
+.tbar .t1{background:#fbeee8;color:#9c4221}
+.tbar .t2,.tbar .t3,.tbar .t4{background:#f5efe6;color:#7a5c3e}
+.tbar .t5,.tbar .t6,.tbar .t7,.tbar .t8{background:#fff;color:#857e74;border:1px dashed #c6bdb0}
+@media(max-width:640px){.tbar{font-size:11px}.tbar .wall{width:100%;text-align:center;padding:4px 0}}
+.summary{background:var(--panel);border:1px solid var(--line);border-radius:11px;padding:24px 26px;margin:0 0 10px}
+.summary h2{margin:0 0 16px;font-size:16px;border:none;padding:0;letter-spacing:.04em;color:var(--ink3)}
+.summary ol{counter-reset:f;list-style:none;padding:0;margin:0}
+.summary li{counter-increment:f;position:relative;padding-left:34px;margin-bottom:15px;font-size:15.5px;line-height:1.72}
+.summary li:last-child{margin-bottom:0}
+.summary li::before{content:counter(f);position:absolute;left:0;top:2px;width:23px;height:23px;border-radius:50%;
+  background:var(--accent);color:#fff;font-size:12.5px;font-weight:700;display:flex;align-items:center;justify-content:center}
+.summary b{font-weight:700}
+
+table{width:100%;border-collapse:collapse;margin:20px 0;font-size:14.5px;background:var(--panel);
+  border:1px solid var(--line);border-radius:9px;overflow:hidden}
+th{background:#faf8f4;text-align:left;padding:10px 12px;font-size:12px;letter-spacing:.03em;
+  color:var(--ink3);font-weight:700;border-bottom:1px solid var(--line);vertical-align:bottom}
+th.c,td.c{text-align:center}
+th.r,td.r{text-align:right;font-variant-numeric:tabular-nums}
+td{padding:10px 12px;border-bottom:1px solid var(--line2);vertical-align:top;line-height:1.62}
+tr:last-child td{border-bottom:none}
+tbody tr.zero td{color:var(--ink3);background:#fdfcfa}
+tbody tr.hi td{background:var(--red-soft)}
+td .sub{display:block;font-size:12.5px;color:var(--ink3);margin-top:2px}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px}
+
+.crit{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--accent);
+  border-radius:0 9px 9px 0;padding:16px 19px;margin:16px 0;font-size:14.5px;line-height:1.72}
+.crit .h{font-size:12px;letter-spacing:.07em;color:var(--accent);font-weight:700;margin-bottom:7px}
+.crit code{background:var(--accent-soft);padding:1px 6px;border-radius:4px;font-size:13px;
+  font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+
+.box{border-radius:9px;padding:17px 20px;margin:24px 0;font-size:15px;line-height:1.75}
+.box b{font-weight:700}
+.box.warn{background:var(--warn-soft);border:1px solid #eeddc2;color:var(--warn)}
+.box.red{background:var(--red-soft);border:1px solid #f0d7cb;color:var(--red)}
+.box.key{background:var(--aqua-soft);border:1px solid #c2d9de;color:#23525e}
+.box p{margin:0 0 10px}.box p:last-child{margin:0}
+
+figure{margin:26px 0;background:var(--panel);border:1px solid var(--line);border-radius:11px;padding:20px}
+figure svg{display:block;width:100%;height:auto}
+figcaption{font-size:12.5px;color:var(--ink3);margin-top:13px;line-height:1.68;padding-top:11px;border-top:1px solid var(--line2)}
+
+details{background:var(--panel);border:1px solid var(--line);border-radius:9px;margin:12px 0;overflow:hidden}
+summary{padding:13px 17px;cursor:pointer;font-weight:700;font-size:15px;list-style:none;position:relative;padding-right:40px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:17px;top:11px;font-size:19px;color:var(--accent);font-weight:400}
+details[open] summary::after{content:"−"}
+summary:hover{background:#fdfcfa}
+.dbody{padding:3px 17px 16px;font-size:14.5px;color:var(--ink2);line-height:1.74;border-top:1px solid var(--line2)}
+.dbody p{margin:12px 0 0}
+.dbody table{margin:12px 0 0}
+
+.tag{display:inline-block;padding:1px 7px;border-radius:4px;font-size:11.5px;font-weight:700;white-space:nowrap}
+.tag.a{background:var(--accent-soft);color:var(--accent)}
+.tag.b{background:var(--aqua-soft);color:var(--aqua)}
+.tag.z{background:#f0ece4;color:var(--ink3)}
+
+
+dl.gl{margin:0}
+dl.gl dt{font-weight:700;color:var(--ink);margin-top:15px;font-size:14.5px}
+dl.gl dt:first-child{margin-top:4px}
+dl.gl dd{margin:3px 0 0;padding:0;font-size:14.5px;line-height:1.7}
+.refs{font-size:13px;color:var(--ink2);line-height:1.7}
+.refs li{margin-bottom:10px}
+.refs a{color:var(--accent)}
+sup.r{font-size:10.5px;color:var(--accent);font-weight:700;vertical-align:super;margin-left:1px}
+
+footer{margin:56px 0 70px;padding-top:20px;border-top:1px solid var(--line);font-size:12.5px;color:var(--ink3);line-height:1.78}
+@media(max-width:640px){
+  body{font-size:15px} h1{font-size:22px} h2{font-size:19px}
+  table{font-size:13.5px} th,td{padding:8px 9px}
+  .hide-s{display:none}
+}
+</style>
+</head>
+<body>
+
+<header><div class="wrap">
+  <p class="kicker">히포크라테스의 친구들 · 제형 분석 · 전문가판 · 1단계 — 동물용의약품</p>
+  <h1>펜벤다졸 가용화 전략 분석<br>— 1단계 · 국내 동물용 허가 제품 62개의 제형 지형</h1>
+  <p class="lede">한국동물약품협회에 등록된 펜벤다졸 함유 동물용의약품 62개의 원료약품 처방을 전수 확인하여, 각 제품이 채택한 가용화 전략을 8단계 분류체계에 배치했다. 판정 기준을 약물 비의존적으로 명문화하여 다른 용도변경 약물에 재적용할 수 있도록 설계했다.</p>
+  <p class="byline">2026년 12월 · 자료: KAHPA 제품정보 62건(1990~2025 허가, 취소일자 없음) 및 1차 문헌 15편<br>같은 주제의 비전문가용 해설과 원자료 검색 문서가 별도로 있다.</p>
+</div></header>
+
+<div class="wrap">
+
+<div class="scope">
+<span class="tag">1단계 · 동물용</span>
+<p style="margin:0"><b>이 조사는 국내 동물용의약품에 한정합니다.</b> 자료원은 농림축산검역본부 품목 등록현황(2023)과 한국동물약품협회 제품정보입니다. ReDO 데이터베이스는 <b>조사 대상 성분을 고르는 데에만</b> 사용했으며, 여기 나오는 개별 제품에 항암 근거가 있다는 뜻이 전혀 아닙니다. 사람용 의약품은 2단계에서 같은 방법으로 따로 조사합니다.</p>
+</div>
+
+<div class="notation">
+<h3>표기 안내 — T1부터 T8까지</h3>
+<p>이 문서는 가용화 전략을 여덟 단계로 나누고 <b>T1~T8</b>로 표기한다. T는 Tier, 곧 단계를 뜻한다. <b>숫자가 클수록 구현 난도와 기대 효과가 큰 쪽</b>이며, T1이 아무 처리도 하지 않은 상태, T8이 가장 정교한 전략이다.</p>
+<div class="tbar">
+  <span class="t1">T1 단순 혼합</span><span class="ar">→</span><span class="t2">T2 습윤</span><span class="ar">→</span><span class="t3">T3 현탁</span><span class="ar">→</span><span class="t4">T4 공용매</span>
+  <span class="wall">│ 특수 공정 경계 │</span>
+  <span class="t5">T5 미세화</span><span class="ar">→</span><span class="t6">T6 고체분산체</span><span class="ar">→</span><span class="t7">T7 포접</span><span class="ar">→</span><span class="t8">T8 지질</span>
+</div>
+<p><b>이 번호는 이 조사를 위해 붙인 것이며 공인된 표준이 아니다.</b> 번호를 쓰는 이유는 약물 간 비교를 위해서다. 이름만으로는 "이버멕틴은 어디까지 왔고 이트라코나졸은 어디까지 왔는가"를 한 표에 놓을 수 없다. 각 단계의 정의와 판정 기준은 2장에 있다.</p>
+<p>단계 간 간격은 균일하지 않다. T1에서 T4까지는 부형제 선택의 문제지만, <b>T5 이상은 전용 설비와 공정이 필요하다.</b> 그래서 T4와 T5 사이에 경계를 둔다. 사다리라기보다 중간에 벽이 있는 계단에 가깝다.</p>
+<p>같은 내용을 비전문가용으로 쓴 글에서는 T 없이 1번부터 8번까지로 표기했다. 칸의 내용은 동일하다.</p>
+</div>
+
+<div class="summary">
+<h2>핵심 발견</h2>
+<ol>
+<li><b>62개 중 55개가 단순 물리적 혼합(T1)이다.</b> 불활성 담체·희석제 외에 가용화 기능을 가진 부형제가 전무하다. 나머지 7개도 T2~T4에 머물며 <b>T5 이상은 0건 또는 판정 불가</b>다.</li>
+<li><b>T1을 벗어난 7개는 전부 수산용이다.</b> 비수산용 43개는 예외 없이 T1이며, 수산용 19개 중 7개만이 T2 이상이다. 가용화 시도는 2022년 7월 이후 열린 조피볼락 적응증에 100% 집중되어 있다.</li>
+<li><b>가용화만으로는 상한이 있다.</b> 소장 pH(6.8)에서는 사이클로덱스트린 포접체조차 용출이 38% 미만에 머물고, 전신을 도는 설폭시드 대사체는 BCRP 유출 기질이다. 흡수가 일어나는 자리에서 녹이는 것 자체가 어렵다(1.3).</li>
+<li><b>빈 칸은 지식의 공백이 아니라 상용화의 공백이다.</b> T5~T8에 해당하는 기법은 펜벤다졸 자체를 대상으로 2024~2026년에 이미 다수 보고되었다. 사이클로덱스트린 포접으로 수용해도를 <span class="mono">0.3 µg/mL → 20.21 mg/mL</span>(약 6.7×10⁴배)까지 올린 보고가 있다.<sup class="r">1</sup></li>
+</ol>
+</div>
+
+<h2><span class="no">1.</span>문제 정의</h2>
+
+<h3>1.1 물성</h3>
+
+<p>펜벤다졸은 친유성 벤즈이미다졸 카바메이트다. 보고된 수용해도는 자료마다 다르다.</p>
+<div class="box warn">
+<p><b>BCS 분류에 관한 유보.</b> 이 조사의 문헌 검색에서 <b>펜벤다졸을 BCS로 분류한 1차 자료는 확인되지 않았다.</b> 알벤다졸은 Class II로 명시하는 보고가 있으나<sup class="r">18</sup> 이를 펜벤다졸에 그대로 옮기는 것은 근거 없는 외삽이다. 따라서 본문은 "용해도가 1차 병목"이라는 근거 있는 진술까지만 하고, "투과성은 제약이 아니다"라는 함의는 두지 않는다. 1.3에 반대 방향 증거를 함께 둔다.</p>
+</div>
+
+<table>
+<thead><tr><th>보고 값</th><th>출처</th><th class="hide-s">맥락</th></tr></thead>
+<tbody>
+<tr><td class="mono">0.3 µg/mL</td><td>BMC Vet Res 2024<sup class="r">1</sup></td><td class="hide-s">메틸-β-CD 포접 연구의 기준값</td></tr>
+<tr><td class="mono">0.9 µg/mL</td><td>AAPS PharmSciTech 2024<sup class="r">8</sup></td><td class="hide-s">폴록사머 나노입자 연구</td></tr>
+<tr><td class="mono">&lt; 0.1 g/L</td><td>Int J Pharm 2024<sup class="r">10</sup></td><td class="hide-s">키토산 미립자 연구</td></tr>
+</tbody>
+</table>
+
+<p>3배 이상의 편차는 측정법 차이와 결정다형에서 기인한다. 공급원별로 실측값이 달라질 수 있다는 뜻이며, 제형 설계의 출발점 자체가 원료에 종속된다.</p>
+
+<div class="box key">
+<p><b>목표와의 간극.</b> 동일 문헌이 항암 약물전달에 필요한 농도를 <span class="mono">5~10 mg/mL</span>로 제시한다.<sup class="r">1</sup> 기준값 0.3 µg/mL 대비 약 <b>1.7~3.3×10⁴배</b>다. 이 네 자릿수 간극이 모든 제형 논의의 전제다.</p>
+</div>
+
+<h3>1.2 약동학 — 제형 이전의 제약</h3>
+
+<ul>
+<li><b>용량 비례성 부재.</b> 비글 6두에 2.5~80 mg/kg(32배 범위)를 경구 투여했으나 흡수량은 유의하게 증가하지 않았다.<sup class="r">2</sup> 용해도 한계가 흡수 상한을 결정한다는 직접 증거다.</li>
+<li><b>음식 효과는 지방 비의존적.</b> 같은 연구에서 20 mg/kg를 사료와 함께 투여하면 공복 볼루스 대비 생체이용률이 유의하게 증가했으나, 사료 지방 함량(고/중/저)에 따른 차이는 없었다.<sup class="r">2</sup> 지질 가용화가 아니라 위 체류시간 연장에 의한 용출시간 확보로 해석된다.</li>
+<li><b>종간 편차.</b> 당나귀에 10 mg/kg 경구 투여 시 모화합물과 설폭시드·설폰 대사체 모두 혈장 검출한계 이하였다.<sup class="r">3</sup></li>
+<li><b>사람 자료의 부재.</b> 펜벤다졸은 FDA·EMA 미승인이며 사람에서의 약동학·안전성이 문헌에 충분히 기록되어 있지 않다.<sup class="r">14</sup> 사람 노출 자료는 옥스펜다졸 투여 후 대사체로서의 간접 자료가 대부분이며, 그 경우에도 용량 제한적 생체이용률이 확인된다.<sup class="r">15</sup></li>
+</ul>
+
+<h3>1.3 용해도만이 아니다 — 투과 쪽 제약</h3>
+
+<p>가용화가 유효한 지렛대라는 전제를 약화시키는 증거가 둘 있다. 결론을 뒤집지는 않으나 상한을 규정한다.</p>
+
+<h4>유출 수송체 — 모화합물이 아니라 대사체가 기질이다</h4>
+<p>MDCKII 세포에 사람 MDR1·MRP2·BCRP와 마우스 Bcrp1을 발현시켜 수송을 본 연구에서, <b>펜벤다졸과 알벤다졸 모화합물은 셋 중 어느 것의 기질도 아니었다.</b> 반면 <b>옥스펜다졸(펜벤다졸 설폭시드)과 알벤다졸 설폭시드는 마우스 Bcrp1에 의해 효율적으로, 사람 BCRP에 의해 중등도로 수송되었다.</b><sup class="r">19</sup></p>
+<p>펜벤다졸은 흡수 후 빠르게 설폭시드로 전환되므로, 전신을 도는 주된 화학종은 유출 기질이다. 모화합물 수준에서 펌프가 깨끗하다는 사실이 전신 노출의 자유를 뜻하지 않는다.</p>
+
+<h4>소장 pH에서 용출이 무너진다</h4>
+<p>HP-β-CD 포접체 속방정 연구가 매질별 용출을 보고했다.<sup class="r">5</sup></p>
+<table>
+<thead><tr><th>매질</th><th class="r">포접체 정제 (60분)</th><th class="r">비복합 원료</th></tr></thead>
+<tbody>
+<tr><td>pH 1.2 (위)</td><td class="r">96.8 ± 2.1%</td><td class="r">63.3 ± 2.4%</td></tr>
+<tr><td>pH 4.5</td><td class="r">15% 미만</td><td class="r">—</td></tr>
+<tr><td>pH 6.8 (소장)</td><td class="r">38% 미만</td><td class="r">—</td></tr>
+</tbody>
+</table>
+<p>저자들은 pH 4.5와 6.8의 정체를 비싱크 포화 제약으로 설명하며, 성과를 <b>"위에서의 용출 장벽 극복"</b>으로 한정해 표현한다. 소장이 아니다.</p>
+
+<div class="box red">
+<p><b>이것이 이 조사에서 가장 과소평가된 제약이다.</b> 흡수는 소장에서 일어나는데 소장 pH에서는 사다리 최상단에 가까운 처리를 해도 용출이 38%에서 멈춘다. 위산에서 녹은 것이 소장으로 내려가며 재석출되는 구조다. <b>T7까지 올라가도 흡수 부위에서의 용해 문제는 남는다.</b></p>
+<p>따라서 "녹기만 하면 투과는 된다"는 정식화는 이 자료와 맞지 않는다. 정확히는 <b>흡수가 일어나는 자리에서 녹이는 것 자체가 어렵다</b>이며, 가용화 전략은 이 pH 구간을 표적으로 해야 의미가 있다. 결정화 억제 고분자를 결합한 "spring and parachute"형 접근(2.1의 T6 지표)이 단순 포접보다 유리할 수 있는 이유가 여기 있다.</p>
+</div>
+
+<h4>남는 근거 — 용해도는 여전히 1차 병목이다</h4>
+<p>반대 방향의 사람 자료도 있다. 옥스펜다졸 1상 용량증량 시험(건강인 70명, 0.5~60 mg/kg)에서 노출이 용량에 비례보다 작게 증가했고, 저자들은 이 비선형성을 <b>"낮은 용해도에 기인한 용량 의존적 생체이용률 감소"</b>로 귀속했다.<sup class="r">20</sup> 투과성이나 유출이 아니라 용해도를 지목한 것이다.</p>
+<p>종합하면 용해도는 1차 병목이되 유일한 병목이 아니며, 가용화의 상한은 소장 pH와 대사체 유출이 함께 결정한다. 이 조사는 가용화 축만을 다루므로, 나머지 두 축은 측정하지 않았음을 명시한다.</p>
+
+<h2><span class="no">2.</span>분류체계 — 8단계 가용화 사다리</h2>
+
+<p>BCS Class II 약물의 가용화 기법을 구현 난도와 기대 효과에 따라 8단계로 배열한다. <b>이 체계는 펜벤다졸 전용이 아니며, 이버멕틴·알벤다졸·옥시벤다졸·프라지콴텔·이트라코나졸에 동일하게 적용하도록 설계했다.</b></p>
+
+<h3>2.1 판정 기준</h3>
+
+<p>허가 정보의 원료약품 및 분량 항목에 나타나는 부형제를 기능으로 환원하여 판정한다. 복수 기능이 공존하면 <b>최상위 단계로 배정</b>한다.</p>
+
+<table>
+<thead><tr><th class="c">단계</th><th>전략</th><th>판정 지표 — 처방에 다음이 있으면 해당</th></tr></thead>
+<tbody>
+<tr><td class="c"><span class="tag z">T8</span></td><td>지질 기반 자가유화<span class="sub">SEDDS / SMEDDS / 고분자 미셀</span></td><td>중·장쇄 트리글리세리드, 올레산 등 유상 + 고HLB 계면활성제 + 공계면활성제의 3자 조합. 또는 블록공중합체(PEG-b-PCL, 폴록사머 고함량 미셀계)</td></tr>
+<tr><td class="c"><span class="tag z">T7</span></td><td>포접 복합체<span class="sub">사이클로덱스트린류</span></td><td>β-CD, HP-β-CD, 메틸-β-CD, SBE-β-CD 등 명시. 쿠커비투릴 포함</td></tr>
+<tr><td class="c"><span class="tag z">T6</span></td><td>비정질 고체분산체<span class="sub">ASD</span></td><td>PVP, PVP/VA, HPMC, HPMC-AS, Soluplus, 폴록사머 등 고분자가 <b>약물 대비 등량 이상</b>으로 배합 + 제조방법에 용융·분무건조·열용융압출 기재. 고분자 소량 배합만으로는 T6으로 보지 않는다(결합제·증점제와 구분 불가)</td></tr>
+<tr><td class="c"><span class="tag z">T5</span></td><td>입자 미세화<span class="sub">미분화 · 나노결정</span></td><td><b>처방으로 판정 불가.</b> 제조방법에 미분화·고압균질화·습식분쇄·나노침전이 명시된 경우에만 인정. 2.3 참조</td></tr>
+<tr><td class="c"><span class="tag a">T4</span></td><td>공용매</td><td>DMSO, 프로필렌글리콜, PEG 400, 글리세린, 에탄올이 용매 또는 준용매 수준으로 배합</td></tr>
+<tr><td class="c"><span class="tag a">T3</span></td><td>현탁 안정화</td><td>계면활성제(폴리소르베이트, 소르비탄에스테르 등) + 증점제(잔탄검, 셀룰로스 유도체, 포비돈)가 수성 매질에 공존. 성상이 현탁액</td></tr>
+<tr><td class="c"><span class="tag a">T2</span></td><td>습윤</td><td>SLS, 도큐세이트나트륨 등 습윤제가 단독으로 소량 배합. 수성 매질 없이 고형 제형에 들어간 경우가 전형</td></tr>
+<tr><td class="c"><span class="tag a">T1</span></td><td>단순 물리적 혼합</td><td>담체·희석제·활택제·붕해제·보존제·착향제만 존재. 가용화 기능 부형제 없음</td></tr>
+</tbody>
+</table>
+
+<div class="crit">
+<div class="h">기능 귀속 원칙 — 오판정을 막는 규칙</div>
+<p>같은 물질이 제형에 따라 다른 기능을 한다. <b>물질명이 아니라 배합 맥락으로 판정한다.</b></p>
+<ul style="margin-top:9px;margin-bottom:0">
+<li><code>히드록시에틸셀룰로스</code>가 정제에 소량 → <b>결합제</b>, T1. 수성 현탁액에 → <b>증점제</b>, T3 지표.</li>
+<li><code>포비돈</code>이 과립에 소량 → <b>결합제</b>, T1. 약물 등량 이상 + 용융·분무건조 → T6.</li>
+<li><code>폴록사머</code>가 소량 → 습윤제, T2. 나노현탁 안정화제로 명시 → T5. 고농도 미셀계 → T8.</li>
+<li><code>프로필렌글리콜</code>이 수성 현탁액에 소량 → 보습·습윤 보조. 용매 수준 → T4.</li>
+<li><code>유당·전분·탄산칼슘·말분·포도당·규조토·왕겨</code> → 모두 담체·희석제. 함량이 아무리 많아도 T1.</li>
+</ul>
+</div>
+
+<h3>2.2 2층 구조 — 사실과 서열의 분리</h3>
+
+<div class="box warn">
+<p><b>A층(데이터에서 확정).</b> 각 제품이 어떤 부형제를 썼고 따라서 어느 단계인가. 허가 문서의 원료약품 표에 기재된 사실이다.</p>
+<p><b>B층(문헌에서 차용).</b> 단계 간 서열. 기법 일반이 BCS Class II 약물에서 내는 개선폭에 근거한다. <b>개별 제품의 실측 생체이용률이 아니다.</b> KAHPA 허가 정보에는 AUC·C<sub>max</sub>·용출시험 결과가 없으므로 62개를 실측치로 줄 세우는 것은 불가능하다.</p>
+<p>따라서 "T4 제품이 T1 제품보다 흡수가 좋다"는 이 분석이 말할 수 있는 바가 아니다. 말할 수 있는 것은 "T4 제품은 가용화를 시도했고 T1 제품은 하지 않았다"까지다.</p>
+</div>
+
+<h3>2.3 T5의 구조적 맹점</h3>
+
+<p>입자 미세화는 성분이 아니라 공정이다. 원료약품 표에 흔적을 남기지 않는다. 62개 전부의 제조방법 항목을 확인했으나, 기재 내용은 예외 없이 <span class="mono">"대한민국약전 제제총칙 중 ○○제의 제법에 따라 제조한다"</span> 한 줄이다. 입도, 분쇄 방식, 결정형에 관한 정보가 전무하다.</p>
+
+<div class="box red">
+<p><b>따라서 T5에 대해 이 분석이 내릴 수 있는 결론은 "0건"이 아니라 "판정 불가"다.</b> 라벨 기반 제형 분석의 구조적 한계이며, 다른 약물 조사에서도 동일하게 발생한다. 지침서에 고정 항목으로 명시한다.</p>
+</div>
+
+<h2><span class="no">3.</span>배치 결과</h2>
+
+<h3>3.1 전체 분포</h3>
+
+<figure>
+<svg viewBox="0 0 800 330" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="62개 제품의 8단계 배치 결과. T5 이상은 0건 또는 판정 불가">
+<g font-family="sans-serif">
+<rect x="0" y="4" width="800" height="28" fill="#f7f5f1" stroke="#e3ded5" stroke-dasharray="4 3" rx="4"/>
+<text x="12" y="23" font-size="12.5" fill="#857e74">T8 · 지질 기반 자가유화</text><text x="742" y="23" font-size="13" font-weight="700" fill="#b5ab9c">0</text>
+<rect x="0" y="36" width="800" height="28" fill="#f7f5f1" stroke="#e3ded5" stroke-dasharray="4 3" rx="4"/>
+<text x="12" y="55" font-size="12.5" fill="#857e74">T7 · 포접 복합체</text><text x="742" y="55" font-size="13" font-weight="700" fill="#b5ab9c">0</text>
+<rect x="0" y="68" width="800" height="28" fill="#f7f5f1" stroke="#e3ded5" stroke-dasharray="4 3" rx="4"/>
+<text x="12" y="87" font-size="12.5" fill="#857e74">T6 · 비정질 고체분산체</text><text x="742" y="87" font-size="13" font-weight="700" fill="#b5ab9c">0</text>
+<rect x="0" y="100" width="800" height="28" fill="#f7f5f1" stroke="#d6cfc2" stroke-dasharray="4 3" rx="4"/>
+<text x="12" y="119" font-size="12.5" fill="#857e74">T5 · 입자 미세화</text><text x="660" y="119" font-size="12" fill="#9c4221" font-weight="600">판정 불가</text>
+
+<line x1="0" y1="138" x2="800" y2="138" stroke="#d6cfc2"/>
+<text x="600" y="134" font-size="11" fill="#857e74">— 특수 공정 경계 —</text>
+
+<rect x="0" y="146" width="800" height="28" fill="#f5efe6" stroke="#ddd0bc" rx="4"/>
+<text x="12" y="165" font-size="12.5" fill="#1f1d1a" font-weight="600">T4 · 공용매</text>
+<rect x="560" y="152" width="40" height="16" fill="#7a5c3e" rx="2"/>
+<text x="742" y="165" font-size="13" font-weight="700" fill="#7a5c3e">4</text>
+<rect x="0" y="178" width="800" height="28" fill="#f5efe6" stroke="#ddd0bc" rx="4"/>
+<text x="12" y="197" font-size="12.5" fill="#1f1d1a" font-weight="600">T3 · 현탁 안정화</text>
+<rect x="560" y="184" width="20" height="16" fill="#7a5c3e" rx="2"/>
+<text x="742" y="197" font-size="13" font-weight="700" fill="#7a5c3e">2</text>
+<rect x="0" y="210" width="800" height="28" fill="#f5efe6" stroke="#ddd0bc" rx="4"/>
+<text x="12" y="229" font-size="12.5" fill="#1f1d1a" font-weight="600">T2 · 습윤</text>
+<rect x="560" y="216" width="10" height="16" fill="#7a5c3e" rx="2"/>
+<text x="742" y="229" font-size="13" font-weight="700" fill="#7a5c3e">1</text>
+
+<rect x="0" y="242" width="800" height="44" fill="#fbeee8" stroke="#eccfc1" rx="4"/>
+<text x="12" y="263" font-size="13.5" fill="#1f1d1a" font-weight="700">T1 · 단순 물리적 혼합</text>
+<text x="12" y="280" font-size="11.5" fill="#9c4221">탄산칼슘 26 · 말분 16 · 포도당 15 · 옥수수전분 11 · 유당 15 — 전부 담체·희석제</text>
+<rect x="410" y="255" width="190" height="20" fill="#9c4221" rx="2"/>
+<text x="730" y="272" font-size="18" font-weight="800" fill="#9c4221">55</text>
+
+<text x="0" y="310" font-size="11.5" fill="#857e74">부형제 47종 중 가용화 기능을 가진 것: 폴리소르베이트 80(3), 디메틸설폭시드(3), 라우릴황산나트륨(1), 프로필렌글리콜(1), 포비돈(1), 잔탄검(1)</text>
+<text x="0" y="326" font-size="11.5" fill="#857e74">정제 4건의 히드록시에틸셀룰로스는 결합제로 귀속하여 T1로 판정(2.1 기능 귀속 원칙).</text>
+</g>
+</svg>
+<figcaption>62개 제품의 원료약품 및 분량 항목을 전수 확인하여 배치. 복수 기능 공존 시 최상위 단계로 배정했다.</figcaption>
+</figure>
+
+<h3>3.2 투여 경로별 — 가장 중요한 교차표</h3>
+
+<p>이 교차표가 이 분석의 핵심이다.</p>
+
+<table>
+<thead><tr><th>투여 경로</th><th class="r">T1</th><th class="r">T2</th><th class="r">T3</th><th class="r">T4</th><th class="r">계</th><th class="r">T1 초과</th></tr></thead>
+<tbody>
+<tr class="zero"><td>사료 혼합 (가축)<span class="sub">소·돼지·말, 산제·과립</span></td><td class="r">37</td><td class="r">0</td><td class="r">0</td><td class="r">0</td><td class="r">37</td><td class="r">0%</td></tr>
+<tr class="zero"><td>개체 경구 (정제)<span class="sub">개·고양이</span></td><td class="r">4</td><td class="r">0</td><td class="r">0</td><td class="r">0</td><td class="r">4</td><td class="r">0%</td></tr>
+<tr class="zero"><td>개체 경구 (산제)</td><td class="r">1</td><td class="r">0</td><td class="r">0</td><td class="r">0</td><td class="r">1</td><td class="r">0%</td></tr>
+<tr class="zero"><td>원료 분말</td><td class="r">1</td><td class="r">0</td><td class="r">0</td><td class="r">0</td><td class="r">1</td><td class="r">0%</td></tr>
+<tr class="hi"><td><b>어류 사료 투여</b><span class="sub">조피볼락 아가미흡충증</span></td><td class="r">12</td><td class="r">1</td><td class="r">2</td><td class="r">4</td><td class="r"><b>19</b></td><td class="r"><b>37%</b></td></tr>
+</tbody>
+</table>
+
+<div class="box key">
+<p><b>T1을 벗어난 7개는 예외 없이 수산용이다.</b> 비수산용 43개는 100% T1이다. 1990년부터 2018년까지 28년간 허가된 제품 중 가용화를 시도한 것은 단 하나도 없다.</p>
+<p>수산용 19개는 전부 2022년 7월 이후 허가되었다. 그 이전 수산용 허가는 0건이다. 2023-04-25, 2023-07-28, 2023-12-08에 복수 업체가 동일 날짜로 허가를 받았다 — 개별 개발의 우연한 중첩이 아니라 적응증 개방에 대한 업계의 일제 진입으로 읽힌다.</p>
+</div>
+
+<h3>3.3 해석 — 왜 수산용에서만 움직였나</h3>
+
+<p>가용화 의욕이 수산용에서 높았다고 보기는 어렵다. 더 단순한 설명이 있다.</p>
+
+<p>어류는 개체 투약이 불가능하고 사료에 섞거나 묻혀 수중에서 급이해야 한다. 이 경로는 <b>액제를 요구한다.</b> 사료 표면에 고르게 묻고, 수중에서 유실되지 않으며, 침전으로 인한 투약 편차가 없어야 하기 때문이다. 그리고 <b>펜벤다졸을 액제로 만들려는 순간 용해 문제를 피할 수 없다.</b> 가루는 그냥 섞으면 되지만 액체는 녹이거나 띄우거나 해야 한다.</p>
+
+<p>즉 T2~T4로의 이동은 흡수 개선을 노린 결과라기보다 <em>제형 요구가 강제한 부수적 결과</em>로 보는 편이 자료에 부합한다. 실제로 수산용 19개 중 12개는 여전히 산제이며 전부 T1이다. 액제·현탁액 8개 중 7개가 T2 이상이고, 나머지 1개도 액제다.</p>
+
+<p>이 해석은 검증 가능한 함의를 낳는다. <b>다른 약물에서도 액제·주사제가 존재하는 경로에서만 가용화 시도가 나타날 것</b>이라는 예측이다. 이버멕틴은 주사제가 흔하므로 양상이 다를 가능성이 높다.</p>
+
+<h3>3.4 T1 초과 7개 제품</h3>
+
+<table>
+<thead><tr><th class="c">단계</th><th>제품 / 업체</th><th class="c">허가</th><th>가용화 관련 부형제</th><th>성상</th></tr></thead>
+<tbody>
+<tr><td class="c"><span class="tag a">T4</span></td><td>수산용 펜벤 100 액<span class="sub">중앙바이오텍</span></td><td class="c">2023-07-28</td><td>디메틸설폭시드 <b>적량</b><span class="sub">정제수 없음 · 파라벤만 보존</span></td><td>무색~미황색 <b>투명액</b></td></tr>
+<tr><td class="c"><span class="tag a">T4</span></td><td>수산용 펜벤다 (액) 5%<span class="sub">진우약품</span></td><td class="c">2023-04-25</td><td>디메틸설폭시드 + 정제수</td><td>백색~엷은 노란색 액체</td></tr>
+<tr><td class="c"><span class="tag a">T4</span></td><td>수산용 펜벤다-100 (액)<span class="sub">진우약품</span></td><td class="c">2023-04-25</td><td>디메틸설폭시드 + 정제수</td><td>백색~엷은 노란색 액체</td></tr>
+<tr><td class="c"><span class="tag a">T4</span></td><td>대성 아쿠아 펜벤다졸 액<span class="sub">대성미생물연구소</span></td><td class="c">2024-10-31</td><td>프로필렌글리콜 + 폴리소르베이트 80 + 포비돈 + 잔탄검<span class="sub">62개 중 최다 조합</span></td><td>미색~미황색 현탁액</td></tr>
+<tr><td class="c"><span class="tag a">T3</span></td><td>한동 펜벤다졸 액<span class="sub">한동</span></td><td class="c">2023-04-25</td><td>폴리소르베이트 80 + 벤질알코올</td><td>백색~미황색 현탁액</td></tr>
+<tr><td class="c"><span class="tag a">T3</span></td><td>아쿠아 펜벤다 현탁액<span class="sub">다원케미칼</span></td><td class="c">2023-12-08</td><td>폴리소르베이트 80</td><td>백색 현탁액</td></tr>
+<tr><td class="c"><span class="tag a">T2</span></td><td>GD-펜다 100 산<span class="sub">우성양행</span></td><td class="c">2024-07-11</td><td>라우릴황산나트륨<span class="sub">산제 45건 중 유일</span></td><td>흰색~미황색 가루</td></tr>
+</tbody>
+</table>
+
+<details><summary>중앙바이오텍 제품의 특이성 — 무수 DMSO 단일 용매계</summary><div class="dbody">
+<p>액제 8건 중 정제수를 전혀 포함하지 않는 유일한 처방이다. 1L 중 펜벤다졸 100g, 파라옥시벤조산메틸 0.3g, 프로필 0.1g, DMSO 적량. 성상도 8건 중 유일하게 "투명한 액체"로 기재되어 있다.</p>
+<p><b>농도 정합성에 의문이 있다.</b> 시약 공급사의 배치별 DMSO 용해도 보고는 4~59 mg/mL 범위다. 100 mg/mL는 그 상한의 약 1.7배다. 가온 과포화, 원료 결정형 차이, 또는 포화 경계 상태 중 하나로 추정되나 허가 정보만으로는 판별 불가하다.</p>
+<p><b>보관 조건의 내적 긴장.</b> DMSO 융점은 약 18.5℃인데 허가 보관 범위는 1~30℃다. 하한에서 동결 가능하며 해동 시 재결정 위험이 있다. 용법에 "사용 전 충분히 흔들어서"가 기재된 것과 연결될 수 있다 — 진성 용액이라면 불필요한 지시다.</p>
+<p><b>비수성계에서 파라벤의 기능.</b> 무수 DMSO에서는 미생물 증식이 사실상 불가능하다. 파라벤 0.04%는 규제 관행 또는 개봉 후 흡습 대비로 해석된다. DMSO의 흡습성을 고려하면 기밀용기 지정이 기능적으로 중요하다.</p>
+<p><b>생체 내 거동.</b> 사료 혼합 급이 시 수분·위액 접촉으로 DMSO가 확산되며 펜벤다졸이 anti-solvent 석출된다. 용해 상태 유지형이 아니라 미세 석출 기대형이다. 흡수 개선 효과는 허가 정보로 입증되지 않는다.</p>
+</div></details>
+
+<h3>3.5 시간 축</h3>
+
+<p>전체 허가는 1990~2025년에 걸쳐 있으나 2022년을 경계로 성격이 바뀐다.</p>
+
+<table>
+<thead><tr><th>기간</th><th class="r">건수</th><th>구성</th><th>가용화 시도</th></tr></thead>
+<tbody>
+<tr><td>1990~2018</td><td class="r">34</td><td>전부 비수산용. 산제 중심</td><td>0건</td></tr>
+<tr><td>2022~2023</td><td class="r">20</td><td>수산용 14, 비수산용 6</td><td>5건 (전부 수산용 액제)</td></tr>
+<tr><td>2024~2025</td><td class="r">8</td><td>수산용 5, 비수산용 3</td><td>2건 — 62개 중 가장 정교한 처방 2건이 여기 속한다</td></tr>
+</tbody>
+</table>
+
+<p>2024년의 두 건은 주목할 만하다. 대성 아쿠아(2024-10-31)는 계면활성제·공용매·고분자·증점제를 모두 배합한 유일한 처방이고, GD-펜다 100 산(2024-07-11)은 45건의 산제 중 유일하게 습윤제를 넣었다. <b>다만 n=2이므로 추세로 단정할 수 없다.</b> 다음 약물 조사에서 같은 시기 같은 방향의 움직임이 관찰되는지가 검증 지점이다.</p>
+
+<h2><span class="no">4.</span>빈 칸 분석 — 문헌 대조</h2>
+
+<p>T5~T8이 비어 있다는 사실만으로는 두 가지 해석이 가능하다. (가) 기술적으로 불가능하거나 미개척 영역이다. (나) 가능하지만 상업적으로 선택되지 않았다. 문헌 대조로 판별한다.</p>
+
+<h3>4.1 펜벤다졸 자체에 대한 보고</h3>
+
+<table>
+<thead><tr><th class="c">단계</th><th>보고 내용</th><th class="c">연도</th><th>출처</th></tr></thead>
+<tbody>
+<tr><td class="c"><span class="tag b">T8</span></td><td>PEG-b-PCL 고분자 미셀 봉입. 알벤다졸과 비교 시 FBZ가 지용성이 커 방출 지연. TNBC 세포주 MTT 평가</td><td class="c">2026</td><td>Molecules<sup class="r">6</sup></td></tr>
+<tr><td class="c"><span class="tag b">T7</span></td><td>메틸-β-CD 포접. 포접률 29.2%, 수율 89.5%, <b>수용해도 20.21 mg/mL</b>. 저자 표현으로 "현재까지 최고 결과"</td><td class="c">2024</td><td>BMC Vet Res<sup class="r">1</sup></td></tr>
+<tr><td class="c"><span class="tag b">T7</span></td><td>HP-β-CD 비정질 포접체를 함유한 속방정 설계, 용출 최적화</td><td class="c">2026</td><td>Pharmaceutics<sup class="r">5</sup></td></tr>
+<tr><td class="c"><span class="tag b">T7</span></td><td>쿠커비투릴 CB[7]·CB[8] 포접 DFT 전산 평가</td><td class="c">2026</td><td>J Mol Graph Model</td></tr>
+<tr><td class="c"><span class="tag b">T6</span></td><td>Soluplus 고체분산체. 약물-고분자 적합성, 비정질화 거동, 용출 프로파일</td><td class="c">2026</td><td>Polymers<sup class="r">7</sup></td></tr>
+<tr><td class="c"><span class="tag b">T6</span></td><td>키토산 가교 미립자 분무건조. 2.43 µm, 결정성 현저 감소, 용출 개선</td><td class="c">2024</td><td>Int J Pharm<sup class="r">10</sup></td></tr>
+<tr><td class="c"><span class="tag b">T5</span></td><td>폴록사머 안정화 나노입자, 저온보호제 없는 동결건조. &lt;340 nm, 뚜렷한 비정질화, 원료 대비 용출 유의 증가. P407은 3년 보관 후 입도 변화 없음</td><td class="c">2024</td><td>AAPS PharmSciTech<sup class="r">8</sup></td></tr>
+<tr><td class="c"><span class="tag b">T5</span></td><td>antisolvent 나노결정, 폴록사머 188/407 안정화. 372~1600 nm, 수율 80% 초과</td><td class="c">2024</td><td>Pharm Dev Technol<sup class="r">9</sup></td></tr>
+</tbody>
+</table>
+
+<h3>4.2 동계열 약물의 정량적 개선폭 — B층 서열의 근거</h3>
+
+<table>
+<thead><tr><th class="c">단계</th><th>약물 / 기법</th><th>보고된 개선폭</th><th>출처</th></tr></thead>
+<tbody>
+<tr><td class="c"><span class="tag b">T7</span></td><td>ABZ + HP-β-CD</td><td>5분 내 80% 초과 방출, 용출효율 최대 92%</td><td>Curr Drug Deliv 2022</td></tr>
+<tr><td class="c"><span class="tag b">T6</span></td><td>ABZ + 구연산 고체분산체</td><td><b>용해도 188,000배</b> (고유용해도 0.25 µg/mL 기준). 완전 비정질화</td><td>AAPS PST 2025<sup class="r">4</sup></td></tr>
+<tr><td class="c"><span class="tag b">T6</span></td><td>ABZSO + 폴록사머 P188/P407 (8:1), 약물:담체 1:3</td><td>수분 내 누적용출 99.39%, 겉보기 용해도 105 mg/L. 염소 PK 확인</td><td>J Pharm Sci 2026</td></tr>
+<tr><td class="c"><span class="tag b">T6</span></td><td>MBZ + 저치환 HPC 재분산성 미립자</td><td><b>AUC 2.67~2.97배</b>, 피낭유충 기생충 수 4.56배 감소</td><td>DDDT 2014<sup class="r">12</sup></td></tr>
+<tr><td class="c"><span class="tag b">T5</span></td><td>ABZ 나노결정</td><td>포충증 마우스에서 현탁액은 예방효과 없던 조건에서 낭종 무게 50% 감소. 치료 프로토콜 77% 감소</td><td>Vet Parasitol 2018<sup class="r">13</sup></td></tr>
+<tr><td class="c"><span class="tag b">—</span></td><td>ABZ-HCl 염 + HPMC-AS<span class="sub">결정화 억제 고분자, "spring and parachute"</span></td><td>비글견 <b>생체이용률 약 3배</b>, 래트 포충증 모델 효능 2.4배</td><td>Mol Pharm 2019<sup class="r">11</sup></td></tr>
+</tbody>
+</table>
+
+<div class="box key">
+<p><b>판별 결과: (나)다.</b> T5~T8의 모든 단계가 펜벤다졸 자체에 대해, 혹은 동계열 약물에 대해 이미 구현되었고 정량적 개선폭도 보고되어 있다. 특히 2024~2026년에 펜벤다졸 제형 연구가 집중적으로 나왔다. 빈 칸은 기술의 부재가 아니다.</p>
+</div>
+
+<h3>4.3 상용화되지 않은 이유 — 가설</h3>
+
+<p>허가 정보만으로는 검증할 수 없으므로 가설로 제시한다.</p>
+
+<ol>
+<li><b>적응증이 요구하지 않는다.</b> 62개 전부가 구충을 적응증으로 허가받았다. 장관 내 기생충에는 전신 노출이 오히려 불필요하며, 낮은 흡수가 안전역을 넓힌다. 흡수를 늘릴 유인이 없을 뿐 아니라 역유인이 있다.</li>
+<li><b>단가 구조.</b> 축산용 구충제는 체중 톤 단위로 소비된다. 분무건조·고압균질화 공정은 단가를 맞출 수 없다.</li>
+<li><b>규제 경로.</b> 제형 변경은 동등성 입증 부담을 낳는다. 기존 제형으로 효능이 입증된 적응증에서 이를 감수할 이유가 없다.</li>
+<li><b>안정성.</b> 비정질 고체분산체와 나노결정은 보관 중 재결정 경향이 있다. 실제로 폴록사머 나노입자 연구에서 P188·P237·P407 모두 25℃ 장기보관 중 일부 재결정이 관찰되었다.<sup class="r">8</sup> 유효기간 24~36개월을 요구하는 상용 제품에서는 실질적 제약이다.</li>
+</ol>
+
+<div class="box warn">
+<p><b>제형 특허 조사 관점의 함의.</b> 빈 칸은 특허 공백이 아니다. 오히려 T5~T8 영역은 2024~2026년에 학술 보고가 집중되고 있어 선행기술이 빠르게 쌓이는 중이다. 조사 시 확인할 것은 "그 자리가 비어 있는가"가 아니라 <b>"학술 보고와 특허 출원 사이의 시차가 얼마이고, 출원 주체가 누구인가"</b>다. 다음 단계에서 KIPRIS·Espacenet 대조가 필요하다.</p>
+</div>
+
+<h2><span class="no">5.</span>한계</h2>
+
+<ol>
+<li><b>T5 판정 불가.</b> 2.3 참조. 입자 미세화 여부를 라벨로 알 수 없다.</li>
+<li><b>결정형 정보 부재.</b> 제조방법 기재가 공정서 인용 한 줄뿐이라 원료의 다형, 입도, 비표면적을 알 수 없다. 1.1의 용해도 편차를 설명할 자료가 허가 정보에 없다.</li>
+<li><b>실측 PK 부재.</b> 2.2 참조. 서열은 기법 일반의 것이다.</li>
+<li><b>수집 누락 가능성.</b> KAHPA는 성분 검색을 지원하지 않는다. 제품명 17개 검색어로 수집했으므로 명칭에 관련 어소가 전혀 없는 제품은 누락되었을 수 있다. 전수라 단정할 수 없다.</li>
+<li><b>농도 기준 불일치.</b> 산제·과립은 w/w, 액제는 w/v(g/100mL)로 산출된다. 동일 축 비교 불가.</li>
+<li><b>정제 농도 추정값.</b> 1정 무게 미기재 제품 2건은 원료 합계를 1정 무게로 간주해 산출했다(약 32%, 64%).</li>
+<li><b>취소일자 공백 ≠ 현재 유통.</b> 62개 전부 취소일자가 비어 있으나 생산·유통 여부는 별도 확인이 필요하다.</li>
+<li><b>단일 국가.</b> 국내 허가 제품만을 대상으로 했다. 해외 제품에서 T5 이상이 존재할 가능성은 배제하지 않는다.</li>
+</ol>
+
+<h2><span class="no">6.</span>다른 약물로의 적용</h2>
+
+<p>이 분석틀을 이버멕틴·알벤다졸·옥시벤다졸·프라지콴텔·이트라코나졸에 적용할 때의 절차와 주의점이다. 표준 지침서의 초안에 해당한다.</p>
+
+<h3>6.1 고정 절차</h3>
+
+<ol>
+<li><b>수집</b> — KAHPA 제품명 검색. 성분 검색 불가이므로 약물명의 음절 조합과 상품명 어소로 검색어를 설계한다. 후보의 상세 페이지를 전수 조회하여 원료약품 표로 성분을 확인한다. 명칭만으로 제외한 건과 상세 확인 후 제외한 건을 분리 기록한다.</li>
+<li><b>물성 확정</b> — 수용해도, BCS 분류, logP, 알려진 결정다형. 복수 보고가 있으면 전부 병기하고 편차의 원인을 명시한다.</li>
+<li><b>약동학 기저선</b> — 용량 비례성, 음식 효과, 종간 편차, 사람 자료 유무.</li>
+<li><b>배치</b> — 2.1 판정 기준 적용. 기능 귀속 원칙을 반드시 함께 적용한다.</li>
+<li><b>교차표</b> — 투여 경로 × 단계를 먼저 본다. 3.2에서 보았듯 이 표가 구조를 드러낸다.</li>
+<li><b>문헌 대조</b> — 빈 칸이 기술 부재인지 상용화 부재인지 판별한다.</li>
+</ol>
+
+<h3>6.2 약물별 예상 쟁점</h3>
+
+<table>
+<thead><tr><th>약물</th><th>예상되는 차이</th></tr></thead>
+<tbody>
+<tr><td><b>이버멕틴</b></td><td>주사제·포어온이 흔하다. 경구 외 경로가 존재하므로 3.3의 "액제 요구가 가용화를 강제한다" 구도가 다르게 나타날 것이다. 또한 마크롤라이드 락톤으로 분자량이 크고 P-gp 기질이라 <b>흡수 제약의 성격 자체가 용해도만이 아니다.</b> 사다리에 유출펌프 관련 축을 추가할지 검토 필요.</td></tr>
+<tr><td><b>알벤다졸</b></td><td>사람용 허가 제품이 존재한다(구충제). 동물용과 사람용을 분리 집계해야 하며, 사람용 쪽에서 T5 이상이 나타날 가능성이 있다. 비교군으로서 가장 유용하다.</td></tr>
+<tr><td><b>옥시벤다졸</b></td><td>펜벤다졸의 설폭시드 유사체. 물성이 가깝고 품목 수가 적을 것이다. 펜벤다졸과의 직접 대조에 적합하다.</td></tr>
+<tr><td><b>프라지콴텔</b></td><td>BCS Class II이나 펜벤다졸보다 용해도가 높다. 수산용 품목이 많을 것으로 예상되며, 라세미 혼합물이라 결정형 쟁점이 다르다.</td></tr>
+<tr><td><b>이트라코나졸</b></td><td><b>가장 중요한 대조군.</b> 사람용 제품에 이미 고체분산체(T6)와 사이클로덱스트린 제제(T7)가 상용화되어 있다. 사다리 상단이 채워진 사례이므로, "무엇이 있으면 올라가는가"를 역으로 보여준다. 가능하면 이것을 먼저 조사하여 기준점으로 삼는 편이 낫다.</td></tr>
+</tbody>
+</table>
+
+<h3>6.3 지침서에 고정할 항목</h3>
+
+<ul>
+<li>T5 판정 불가 조항 — 모든 약물에서 동일하게 발생한다.</li>
+<li>기능 귀속 원칙 — 물질명이 아니라 배합 맥락으로 판정한다.</li>
+<li>A층/B층 분리 — 실측 PK 없이 제품을 줄 세우지 않는다.</li>
+<li>w/w · w/v 구분 — 제형별 농도 기준 차이를 결과물에 명시한다.</li>
+<li>추정값 표기 — 1정 무게 미기재 등 산출 근거가 불완전한 값은 반드시 표시한다.</li>
+<li>취소일자 해석 — 공백을 유통 중으로 읽지 않는다.</li>
+<li>수집 누락 고지 — 성분 검색 불가로 인한 구조적 누락 가능성을 명시한다.</li>
+</ul>
+
+<h2><span class="no">7.</span>용어</h2>
+
+<p>이 문서에 나오는 전문 용어를 분야별로 정리한다. 기초 용어(용해도, 흡수, 생체이용률, 제형, 부형제)는 같은 주제의 비전문가용 해설에 따로 있다.</p>
+
+<details><summary>약동학 — 약이 몸에서 움직이는 방식</summary><div class="dbody">
+<dl class="gl">
+<dt>AUC</dt><dd>혈중 농도 곡선 아래 면적. 시간에 따른 혈중 농도 그래프가 그리는 산의 면적이며, 몸이 약에 노출된 총량을 뜻한다. 최고 농도만으로는 보이지 않는 차이를 잡는다.</dd>
+<dt>C<sub>max</sub> · t<sub>max</sub></dt><dd>최고 혈중 농도와 그 도달 시각.</dd>
+<dt>율속단계</dt><dd>전체 속도를 결정하는 가장 느린 단계. 펜벤다졸은 용출이 율속단계이므로, 투과성이 좋아도 녹는 속도 이상으로 흡수되지 않는다.</dd>
+<dt>용량 비례성</dt><dd>용량을 올린 만큼 노출이 늘어나는가. 깨지면 비선형이며, 1993년 비글 연구가 전형적 사례다.</dd>
+<dt>설폭시드 · 설폰</dt><dd>황 원자에 산소가 하나 또는 둘 결합한 대사체. 펜벤다졸의 설폭시드가 옥스펜다졸이다. 둘은 별개 약물이 아니라 서로의 대사 관계에 있으며, 그래서 사람에게 옥스펜다졸을 투여하면 혈장에서 펜벤다졸이 검출된다.</dd>
+<dt>초회통과 대사</dt><dd>흡수된 약물이 전신 순환에 도달하기 전 간에서 변형되는 현상. 경구 투여의 구조적 불리함이다.</dd>
+<dt>P-gp</dt><dd>P-당단백질. 세포가 이물질을 바깥으로 퍼내는 유출 펌프이며 장벽 세포에 많다. 기질인 약물은 흡수되자마자 다시 밀려난다. 이버멕틴이 해당하며, <b>이 경우 가용화만으로는 흡수가 늘지 않을 수 있다.</b></dd>
+</dl>
+</div></details>
+
+<details><summary>물성 — 약물 자체의 성질</summary><div class="dbody">
+<dl class="gl">
+<dt>BCS Class II</dt><dd>용해도와 투과성으로 약물을 넷으로 나눈 분류에서, 잘 녹지 않으나 녹으면 잘 투과하는 무리. 제형으로 개선 여지가 큰 칸이라 제형 연구가 집중된다. 알벤다졸과 이트라코나졸은 Class II로 명시된 보고가 있다. <b>펜벤다졸은 이 조사의 검색 범위에서 BCS 분류 자료가 확인되지 않았으므로 Class II로 단정하지 않는다</b>(1.1 참조).</dd>
+<dt>logP</dt><dd>기름과 물에 대한 분배 성향을 나타낸 값. 높을수록 친유성이며, 물에 안 녹지만 세포막은 잘 통과한다.</dd>
+<dt>결정다형</dt><dd>같은 분자가 여러 결정 구조로 굳는 현상. 구조가 다르면 용해도가 다르다. 보고된 펜벤다졸 용해도가 자료마다 다른 원인 중 하나다.</dd>
+<dt>비정질 · 재결정</dt><dd>분자가 규칙적으로 배열되지 않고 굳은 상태가 비정질이다. 결합을 끊기 쉬워 잘 녹지만 열역학적으로 불안정해, 보관 중 서서히 결정으로 돌아간다. 이것이 재결정이며 고체분산체와 나노결정의 공통 약점이다.</dd>
+<dt>과포화</dt><dd>평형 용해도보다 높은 농도로 녹아 있는 불안정한 상태. 많은 가용화 전략이 이 상태를 만드는 일과 유지하는 일로 나뉜다.</dd>
+<dt>spring and parachute</dt><dd>과포화 전략의 비유적 명칭. 잘 녹는 염으로 농도를 빠르게 띄우고(spring), 결정화 억제 고분자로 천천히 내려오게 한다(parachute). 알벤다졸에서 비글견 생체이용률 3배를 낸 접근이다.</dd>
+</dl>
+</div></details>
+
+<details><summary>부형제 — 처방에 등장하는 물질들</summary><div class="dbody">
+<dl class="gl">
+<dt>폴리소르베이트 80</dt><dd>비이온성 계면활성제. 트윈 80으로도 불린다. 수상과 유상 사이를 중재한다.</dd>
+<dt>라우릴황산나트륨 (SLS)</dt><dd>음이온성 계면활성제이자 습윤제. 소량으로 고형 제형의 젖음성을 개선한다.</dd>
+<dt>폴록사머 (P188 · P407)</dt><dd>친수성과 소수성 블록이 이어진 블록공중합체. 나노입자 안정화제로 널리 쓰인다. 숫자는 조성 차이를 가리킨다.</dd>
+<dt>포비돈 (PVP)</dt><dd>폴리비닐피롤리돈. 소량이면 결합제, 약물 등량 이상이면 고체분산체의 담체가 된다. 맥락 없이 물질명만으로 판정할 수 없는 대표 사례다.</dd>
+<dt>HPMC · HPMC-AS</dt><dd>셀룰로스 유도체 고분자. 아세테이트 숙시네이트 유도체(AS)는 결정화 억제 능력이 특히 좋아 parachute 역할에 쓰인다.</dd>
+<dt>Soluplus</dt><dd>고체분산체용으로 설계된 상용 그라프트 공중합체의 상품명이다.</dd>
+<dt>사이클로덱스트린류</dt><dd>전분에서 유래한 고리형 올리고당. 가운데 소수성 공동에 약물을 포접한다. β-CD가 기본형이고 HP-β-CD, 메틸-β-CD, SBE-β-CD는 수용성을 높인 유도체다.</dd>
+<dt>쿠커비투릴 (CB[n])</dt><dd>호박 모양의 고리형 분자. 괄호 안 숫자는 구성 단위 수이며 클수록 공동이 크다.</dd>
+<dt>담체 · 희석제 · 활택제 · 붕해제 · 결합제</dt><dd>차례로 부피를 채우고, 제조 시 마찰을 줄이고, 수분 접촉 시 붕괴를 돕고, 가루를 결합시킨다. <b>어느 것도 가용화 기능이 없다.</b> 함량과 무관하게 T1 판정의 근거가 된다.</dd>
+</dl>
+</div></details>
+
+<details><summary>제조 공정</summary><div class="dbody">
+<dl class="gl">
+<dt>분무건조</dt><dd>약물과 고분자를 함께 녹인 용액을 미립화해 열풍에 순간 건조한다. 결정화할 시간을 주지 않아 비정질을 얻는다.</dd>
+<dt>열용융압출 (HME)</dt><dd>약물과 고분자를 용융 상태로 혼련해 압출한다. 유기용매를 쓰지 않는 것이 장점이다.</dd>
+<dt>고압균질화</dt><dd>고압으로 좁은 간극을 통과시켜 입자를 파쇄한다. 나노현탁 제조의 표준 공정 중 하나다.</dd>
+<dt>antisolvent 침전</dt><dd>약물을 양용매에 녹인 뒤 빈용매에 주입해 미세 입자로 석출시킨다. <b>DMSO 단일 용매 제제를 수성 환경에 투여할 때 체내에서 의도치 않게 일어나는 현상이기도 하다.</b></dd>
+<dt>동결건조 · 저온보호제</dt><dd>동결 후 승화로 건조한다. 보통 당류 등 저온보호제로 입자 손상을 막으나, 펜벤다졸 나노입자 연구는 이를 쓰지 않고 성공했다고 보고했다.</dd>
+</dl>
+</div></details>
+
+<details><summary>전략 명칭</summary><div class="dbody">
+<dl class="gl">
+<dt>고체분산체 (ASD)</dt><dd>Amorphous Solid Dispersion. 고분자 매트릭스 안에 약물을 비정질 상태로 분산시킨 것.</dd>
+<dt>포접 복합체</dt><dd>숙주 분자의 공동에 약물을 가역적으로 끼워 넣은 것. 약물 구조는 변하지 않는다.</dd>
+<dt>나노결정 · 나노현탁</dt><dd>약물을 서브마이크론 크기로 파쇄한 것과 그 분산액. 표면적 증가로 용출 속도가 오른다.</dd>
+<dt>SEDDS · SMEDDS</dt><dd>자가유화 약물전달시스템. 유상·계면활성제·공계면활성제를 미리 조합해 두어 수성 환경에서 자발적으로 에멀전을 형성한다. SMEDDS는 액적이 더 작다.</dd>
+</dl>
+</div></details>
+
+<details><summary>질병 · 실험 용어</summary><div class="dbody">
+<dl class="gl">
+<dt>조피볼락 아가미흡충증</dt><dd>우럭의 아가미에 흡충이 기생하는 질환. 수산용 19개 전부의 적응증이다.</dd>
+<dt>포충증</dt><dd>에키노코쿠스 촌충의 유충이 간 등에 낭종을 형성하는 질환. 알벤다졸 제형 연구의 표준 모델이다. 낭미충증·신경낭미충증은 돼지촌충 유충이 조직이나 중추신경계에 자리 잡는 질환이다.</dd>
+<dt>피낭유충</dt><dd>근육 내에 피막을 형성하고 잠복한 유충 단계. 약물 도달이 어려워 효능 평가의 난이도 기준으로 쓰인다.</dd>
+<dt>TNBC</dt><dd>삼중음성 유방암. 호르몬 수용체 둘과 HER2가 모두 음성이다.</dd>
+<dt>MTT 분석</dt><dd>세포 생존율을 비색법으로 측정하는 실험. <b>세포 수준의 결과이며 생체 효능을 의미하지 않는다.</b></dd>
+<dt>DFT</dt><dd>밀도범함수이론. 분자 간 상호작용을 계산으로 예측한다. 쿠커비투릴 보고는 실험이 아닌 전산 연구다.</dd>
+</dl>
+</div></details>
+
+<details><summary>규제 · 조사</summary><div class="dbody">
+<dl class="gl">
+<dt>동등성</dt><dd>제형 변경 시 기존 제품과 체내 거동이 같음을 입증하는 절차. 제형 변경을 억제하는 실질적 비용 요인이다.</dd>
+<dt>공정서 · 약전</dt><dd>의약품 규격을 정한 공적 기준서. KVP는 동물용의약품공정서, KP는 대한민국약전, USP는 미국약전, EP는 유럽약전이다.</dd>
+<dt>w/w · w/v</dt><dd>무게 대비(1kg 중 g)와 부피 대비(1L 중 g). 산제는 전자, 액제는 후자로 산출되므로 동일 축 비교가 불가하다.</dd>
+<dt>적량</dt><dd>지정량이 아니라 "나머지를 채워 총량을 맞춘다"는 표기. 액제에서 용매가 적량이면 사실상 대부분을 차지한다.</dd>
+<dt>KIPRIS · Espacenet</dt><dd>한국특허정보원과 유럽특허청의 특허 검색 서비스. 4.3의 선행기술 대조에 사용할 도구다.</dd>
+</dl>
+</div></details>
+
+<h2><span class="no">8.</span>참고 문헌</h2>
+
+<ol class="refs">
+<li>Wang 등. Preparation and evaluation of fenbendazole methyl-β-cyclodextrin inclusion complexes. <i>BMC Veterinary Research</i> 2024. PMID 38769544. <a href="https://doi.org/10.1186/s12917-024-04056-1">doi:10.1186/s12917-024-04056-1</a></li>
+<li>McKellar QA, Galbraith EA, Baxter P. Oral absorption and bioavailability of fenbendazole in the dog and the effect of concurrent ingestion of food. <i>J Vet Pharmacol Ther</i> 1993;16(2). PMID 8345569. <a href="https://doi.org/10.1111/j.1365-2885.1993.tb00163.x">doi:10.1111/j.1365-2885.1993.tb00163.x</a></li>
+<li>Gokbulut C, Akar F, McKellar QA. Plasma disposition and faecal excretion of oxfendazole, fenbendazole and albendazole following oral administration to donkeys. <i>Vet J</i> 2006;172(1). PMID 16772142. <a href="https://doi.org/10.1016/j.tvjl.2005.02.022">doi:10.1016/j.tvjl.2005.02.022</a></li>
+<li>Jambukiya N 등. Amorphization of Albendazole Using Organic Acid-based Solid Dispersions for Improved Dissolution: A Solvent-free Approach. <i>AAPS PharmSciTech</i> 2025. PMID 40936041. <a href="https://doi.org/10.1208/s12249-025-03223-3">doi:10.1208/s12249-025-03223-3</a></li>
+<li>Pârvănescu RD 등. Formulation Strategies to Optimize the In Vitro Release of Fenbendazole from Immediate-Release Tablets Containing Amorphous HP-β-Cyclodextrin Inclusion Complexes. <i>Pharmaceutics</i> 2026;18(11):1490. PMID 43093774. <a href="https://doi.org/10.3390/pharmaceutics18111490">doi:10.3390/pharmaceutics18111490</a></li>
+<li>PEG-b-PCL Micelles as Nanocarriers for Poorly Soluble Benzimidazoles: A Comparative Study of Albendazole and Fenbendazole. <i>Molecules</i> 2026;31(12):2070. PMID 42357468. <a href="https://doi.org/10.3390/molecules31122070">doi:10.3390/molecules31122070</a></li>
+<li>Evaluation of the Drug-Polymer Compatibility and Dissolution Behaviour of Fenbendazole-Soluplus. <i>Polymers</i> 2026;18(3):333. PMID 41682042. <a href="https://doi.org/10.3390/polym18030333">doi:10.3390/polym18030333</a></li>
+<li>Exploring the Dissolution, Solid-state Properties, and Long-term Storage Stability of Cryoprotectant-free Fenbendazole Nanoparticles. <i>AAPS PharmSciTech</i> 2024. PMID 39198340. <a href="https://doi.org/10.1208/s12249-024-02921-8">doi:10.1208/s12249-024-02921-8</a></li>
+<li>Nanoformulated fenbendazole as an attractive approach for treating neurocysticercosis. <i>Pharm Dev Technol</i> 2024. PMID 39508398. <a href="https://doi.org/10.1080/10837450.2024.2422936">doi:10.1080/10837450.2024.2422936</a></li>
+<li>Formulation and optimization of chitosan-based amorphous fenbendazole microparticles through a design of experiment approach. <i>Int J Pharm</i> 2024. PMID 39490787. <a href="https://doi.org/10.1016/j.ijpharm.2024.124872">doi:10.1016/j.ijpharm.2024.124872</a></li>
+<li>Hu C 등. Enhanced Oral Bioavailability and Anti-Echinococcosis Efficacy of Albendazole Achieved by Optimizing the "Spring" and "Parachute". <i>Mol Pharm</i> 2019;16(12). PMID 31613633. <a href="https://doi.org/10.1021/acs.molpharmaceut.9b00851">doi:10.1021/acs.molpharmaceut.9b00851</a></li>
+<li>de la Torre-Iglesias PM 등. Enhanced bioavailability and anthelmintic efficacy of mebendazole in redispersible microparticles with low-substituted hydroxypropylcellulose. <i>Drug Des Devel Ther</i> 2014;8. PMID 25258515. <a href="https://doi.org/10.2147/DDDT.S65561">doi:10.2147/DDDT.S65561</a></li>
+<li>Pensel P 등. Albendazole nanocrystals in experimental alveolar echinococcosis: Enhanced chemoprophylactic and clinical efficacy in infected mice. <i>Vet Parasitol</i> 2018;251. PMID 29426481. <a href="https://doi.org/10.1016/j.vetpar.2017.12.022">doi:10.1016/j.vetpar.2017.12.022</a></li>
+<li>Oral Fenbendazole for Cancer Therapy in Humans and Animals. <i>Anticancer Research</i> 2024;44(9). PMID 39197912. <a href="https://doi.org/10.21873/anticanres.17197">doi:10.21873/anticanres.17197</a></li>
+<li>Bach T 등. Population Pharmacokinetic Model of Oxfendazole and Metabolites in Healthy Adults following Single Ascending Doses. <i>Antimicrob Agents Chemother</i> 2021;65(4). PMID 33526484. <a href="https://doi.org/10.1128/AAC.02129-20">doi:10.1128/AAC.02129-20</a></li>
+<li>Alothaid H 등. A comprehensive study of the basic formulation of supersaturated self-nanoemulsifying drug delivery systems (SNEDDS) of albendazolum. <i>Drug Deliv</i> 2021;28(1). PMID 34612775. — 알벤다졸을 BCS Class II로 명시. <a href="https://doi.org/10.1080/10717544.2021.1986601">doi:10.1080/10717544.2021.1986601</a></li>
+<li>Merino G 등. Transport of anthelmintic benzimidazole drugs by breast cancer resistance protein (BCRP/ABCG2). <i>Drug Metab Dispos</i> 2005;33(5). PMID 15703302. — 펜벤다졸·알벤다졸 모화합물은 비기질, 설폭시드 대사체는 BCRP 기질. <a href="https://doi.org/10.1124/dmd.104.003319">doi:10.1124/dmd.104.003319</a></li>
+<li>An G 등. Pharmacokinetics, Safety, and Tolerability of Oxfendazole in Healthy Volunteers: a Randomized, Placebo-Controlled First-in-Human Single-Dose Escalation Study. <i>Antimicrob Agents Chemother</i> 2019;63(4). PMID 30745383. — 건강인 70명, 비선형성을 낮은 용해도에 기인한 용량 의존적 생체이용률 감소로 귀속. <a href="https://doi.org/10.1128/aac.02255-18">doi:10.1128/aac.02255-18</a></li>
+<li>한국동물약품협회 정보서비스, 제품명 검색. 2026-12-21 수집. 검색어 17개, 고유 후보 90건, 상세 조회 65건, 펜벤다졸 함유 확정 62건.</li>
+</ol>
+
+<footer>
+이 문서는 공개된 허가 정보와 학술 문헌을 정리·분석한 것이다. 특정 제품의 사용을 권하거나 권하지 않으며, 치료에 관한 판단을 대신하지 않는다. 본문에 등장하는 모든 제품은 동물용으로 허가된 것이며 사람에게 사용하도록 허가된 것이 아니다. 펜벤다졸은 FDA·EMA 미승인 물질이다.<br><br>
+분류체계와 판정 기준은 이 조사를 위해 구성한 것으로, 공인된 표준이 아니다. 다른 약물에 적용하며 수정될 수 있다.
+</footer>
+
+</div>
+</body>
+</html>

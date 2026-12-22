@@ -1,0 +1,2106 @@
+{
+  "drug_ko": "알벤다졸",
+  "drug_en": "Albendazole",
+  "source": "한국동물약품협회(KAHPA) 제품정보 · 제품명 검색",
+  "source_url": "http://www.kahpa.or.kr/Document/ProductSearch/PRODUCT_SEARCH_10L.asp",
+  "collected_at": "2026-12-22",
+  "status": "완료 — efficacy/dosage 포함 (2026-12-22)",
+  "method": {
+    "search_mode": "제품명 검색만 가능 (성분 검색 없음)",
+    "search_terms": [
+      {
+        "term": "알벤다졸",
+        "result_count": 9
+      },
+      {
+        "term": "알벤",
+        "result_count": 23
+      },
+      {
+        "term": "바벤진",
+        "result_count": 2
+      },
+      {
+        "term": "발바진",
+        "result_count": 1
+      },
+      {
+        "term": "올벤작",
+        "result_count": 2
+      },
+      {
+        "term": "워마졸",
+        "result_count": 2
+      },
+      {
+        "term": "벤다졸과립",
+        "result_count": 1
+      }
+    ],
+    "candidates_after_dedup_by_product_number": 30,
+    "inclusion_rule": "상세 원료에 알벤다졸이 있고 취소일자가 없는 제품을 products에, 원료의약품 등 제외 대상은 excluded에 기록",
+    "pace": "순차 진행, 10초 간격, 차단 신호 없음. 약 13분.",
+    "limitation": "제품명에 검색어가 없는 제품은 놓칠 수 있음. '벤다졸' 단독 검색은 사용하지 않음. 상세 기록 약식 제품은 부형제 분석에 쓰기 전 재확인 필요.",
+    "format": "니클로사마이드 JSON 구조와 동일. 미수집 필드는 null로 두고 field_completeness에 명시"
+  },
+  "included_count": 29,
+  "excluded_count": 1,
+  "products": [
+    {
+      "product_name": "벤다졸과립",
+      "product_name_en": null,
+      "product_number": "000020-N-0166",
+      "product_number_in_list": "000020-N-0166",
+      "company": "(주)이글벳",
+      "company_url": null,
+      "license_date": "2001-12-21",
+      "cancellation_date": null,
+      "license_type": "일반",
+      "license_type_basis": "제품명·비고 표기 기준",
+      "dosage_form": "과립제",
+      "appearance": "연두색 과립",
+      "ingredient_basis": "본제 1kg 중",
+      "ingredients": [
+        {
+          "name": "알벤다졸(Albendazole, KVP)",
+          "amount": 200,
+          "unit": "GM"
+        },
+        {
+          "name": "유당수화물",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "옥수수전분",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "라우릴황산나트륨",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "아라비아고무",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "식용색소청색제1호",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "식용색소황색제1호",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "정제수",
+          "amount": "적량",
+          "unit": null
+        }
+      ],
+      "contains_target_ingredient": true,
+      "is_combination": false,
+      "other_actives": [],
+      "efficacy": "소, 양, 염소, 돼지, 말, 닭, 거위, 오리, 개, 고양이 내부 기생충 구제. 선충류, 폐충류, 촌충류, 간질충류",
+      "dosage": "소·양·염소 7.5mg/kg, 돼지·말 5mg/kg, 닭 등 10mg/kg, 개·고양이 25mg/kg 3일간. 간질충 10mg/kg",
+      "target_animals": [
+        "소",
+        "양"
+      ],
+      "packaging": null,
+      "storage": null,
+      "precautions": null,
+      "withdrawal_period": "소·양 27일, 우유 3일, 양유 35일",
+      "manufacturing_method": "대한민국약전 제제총칙 중 ‘과립제의 제법’에 따라 제조한다.",
+      "source_params": {
+        "method": "POST",
+        "url": "http://www.kahpa.or.kr/Document/ProductSearch/PRODUCT_SEARCH_10V.asp",
+        "params": {
+          "dvMemNo": "000020",
+          "dvLiceGoGu": "N",
+          "dvProdCode": "0166"
+        },
+        "basis": "제품번호에서 도출한 추정값"
+      },
+      "notes": "",
+      "field_completeness": "efficacy/dosage/packaging/storage/precautions/product_name_en/company_url 미수집 (null)"
+    },
+    {
+      "product_name": "웜알벤 10% 액(알벤다졸)(수출용)",
+      "product_name_en": null,
+      "product_number": "000021-N-0277",
+      "product_number_in_list": "000021-N-0277",
+      "company": "(주)중앙바이오텍",
+      "company_url": null,
+      "license_date": "2023-03-24",
+      "cancellation_date": null,
+      "license_type": "수출용",
+      "license_type_basis": "제품명·비고 표기 기준",
+      "dosage_form": "액제",
+      "appearance": "백색 내지 미황색의 현탁액제",
+      "ingredient_basis": "본제 1L 중",
+      "ingredients": [
+        {
+          "name": "알벤다졸(Albendazole, KVP)",
+          "amount": 100,
+          "unit": "GM"
+        },
+        {
+          "name": "잔탄검",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "글리세린",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "시트르산",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "안식향산나트륨",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "폴리소르베이트80",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "소르비탄모노올레에이트",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "프로필렌글리콜",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "테트라글리콜",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "식용색소 황색4호",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "정제수",
+          "amount": "적량",
+          "unit": null
+        }
+      ],
+      "contains_target_ingredient": true,
+      "is_combination": false,
+      "other_actives": [],
+      "efficacy": "소, 양, 염소, 닭. 위장관 기생충(Bunostomum, Chabertia, Cooperia, Haemonchus, Nematodirus, Oesophagostomum, Ostertagia, Strongyloides, Trichostrongylus spp.), 폐충(D. viviparus, D. filaria), 편충(Moniezia spp.), 간흡충(성숙한 Fasciola hepatica) 예방 및 구충",
+      "dosage": "소 1mL/12kg(8.3mg/kg), 양 1mL/20kg(5mg/kg), 염소 1mL/10kg(10mg/kg), 닭 1mL/10~12kg 경구. 필요시 3~4주 후 재투여",
+      "target_animals": [
+        "소",
+        "양",
+        "염소",
+        "돼지",
+        "닭",
+        "개",
+        "고양이",
+        "말"
+      ],
+      "packaging": null,
+      "storage": null,
+      "precautions": null,
+      "withdrawal_period": "소 27일, 양 및 염소 7일, 우유 4일",
+      "manufacturing_method": "동물용의약품공정서 제제총칙 중 현탁제제법에 따라 제조한다.",
+      "source_params": {
+        "method": "POST",
+        "url": "http://www.kahpa.or.kr/Document/ProductSearch/PRODUCT_SEARCH_10V.asp",
+        "params": {
+          "dvMemNo": "000021",
+          "dvLiceGoGu": "N",
+          "dvProdCode": "0277"
+        },
+        "basis": "제품번호에서 도출한 추정값"
+      },
+      "notes": "",
+      "field_completeness": "efficacy/dosage/packaging/storage/precautions/product_name_en/company_url 미수집 (null)"
+    },
+    {
+      "product_name": "한동 알벤다졸 액(알벤다졸)",
+      "product_name_en": null,
+      "product_number": "000025-F-0021",
+      "product_number_in_list": "000025-F-0021",
+      "company": "(주)한동",
+      "company_url": null,
+      "license_date": "2024-05-29",
+      "cancellation_date": null,
+      "license_type": "수산용",
+      "license_type_basis": "제품명·비고 표기 기준",
+      "dosage_form": "액제",
+      "appearance": "백색 내지 미황백색의 현탁액",
+      "ingredient_basis": "본제 1kg 중",
+      "ingredients": [
+        {
+          "name": "알벤다졸(Albendazole, KVP)",
+          "amount": 100,
+          "unit": "GM"
+        },
+        {
+          "name": "잔탄검",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "벤조산나트륨",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "테트라글리콜",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "프로필렌글리콜",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "시트르산",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "피로아황산나트륨",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "정제수",
+          "amount": "적량",
+          "unit": null
+        }
+      ],
+      "contains_target_ingredient": true,
+      "is_combination": false,
+      "other_actives": [],
+      "efficacy": "조피볼락 아가미흡충증(Microcotyle sebastis) 치료",
+      "dosage": "어체중 1톤당 본제 0.25L(알벤다졸로서 25g) 사료 혼합, 3일간 1일 1회 경구",
+      "target_animals": [
+        "조피볼락"
+      ],
+      "packaging": null,
+      "storage": null,
+      "precautions": null,
+      "withdrawal_period": "조피볼락 24일",
+      "manufacturing_method": "동물용의약품공정서 제제총칙 중 액제제법에 따라 제조한다.",
+      "source_params": {
+        "method": "POST",
+        "url": "http://www.kahpa.or.kr/Document/ProductSearch/PRODUCT_SEARCH_10V.asp",
+        "params": {
+          "dvMemNo": "000025",
+          "dvLiceGoGu": "F",
+          "dvProdCode": "0021"
+        },
+        "basis": "제품번호에서 도출한 추정값"
+      },
+      "notes": "",
+      "field_completeness": "efficacy/dosage/packaging/storage/precautions/product_name_en/company_url 미수집 (null)"
+    },
+    {
+      "product_name": "썸벧 알벤졸 과립",
+      "product_name_en": null,
+      "product_number": "000034-N-0069",
+      "product_number_in_list": "000034-N-0069",
+      "company": "한국썸벧(주)",
+      "company_url": null,
+      "license_date": "1992-07-08",
+      "cancellation_date": null,
+      "license_type": "일반",
+      "license_type_basis": "제품명·비고 표기 기준",
+      "dosage_form": "과립제",
+      "appearance": "연녹색 과립",
+      "ingredient_basis": "본제 1kg 중",
+      "ingredients": [
+        {
+          "name": "알벤다졸",
+          "amount": 200,
+          "unit": "GM"
+        },
+        {
+          "name": "식용색소녹색제3호",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "옥수수전분 등",
+          "amount": "적량",
+          "unit": null
+        }
+      ],
+      "contains_target_ingredient": true,
+      "is_combination": false,
+      "other_actives": [],
+      "efficacy": "소·양 기생충 구제. 흡충류 Fasciola hepatica(간질), 조충류 Moniezia spp., 선충류 Dictyocaulus, Haemonchus, Ostertagia, Trichostrongylus, Bunostomum, Nematodirus, Oesophagostomum, Cooperia, Toxocara 등",
+      "dosage": "선충·조충 체중kg당 본제 0.025g(5mg), 흡충 0.05g(10mg) 1일 1회 경구",
+      "target_animals": [
+        "소",
+        "양"
+      ],
+      "packaging": null,
+      "storage": null,
+      "precautions": null,
+      "withdrawal_period": "소 10일, 양 27일, 우유 3일, 양유 35일",
+      "manufacturing_method": "대한민국약전제제총칙중과립제의제법에따라제조한다.",
+      "source_params": {
+        "method": "POST",
+        "url": "http://www.kahpa.or.kr/Document/ProductSearch/PRODUCT_SEARCH_10V.asp",
+        "params": {
+          "dvMemNo": "000034",
+          "dvLiceGoGu": "N",
+          "dvProdCode": "0069"
+        },
+        "basis": "제품번호에서 도출한 추정값"
+      },
+      "notes": "원료 행 일부 약식 기록",
+      "field_completeness": "efficacy/dosage/packaging/storage/precautions/product_name_en/company_url 미수집 (null)"
+    },
+    {
+      "product_name": "알벤다볼러스300(수출용)",
+      "product_name_en": null,
+      "product_number": "000020-N-0164",
+      "product_number_in_list": "000020-N-0164",
+      "company": "(주)이글벳",
+      "company_url": null,
+      "license_date": "2001-08-14",
+      "cancellation_date": null,
+      "license_type": "수출용",
+      "license_type_basis": "제품명·비고 표기 기준",
+      "dosage_form": "정제",
+      "appearance": "엷은 황색의 정제",
+      "ingredient_basis": "본제 5G 중",
+      "ingredients": [
+        {
+          "name": "알벤다졸",
+          "amount": 300,
+          "unit": "MG"
+        },
+        {
+          "name": "카르복시메틸셀룰로오스나트륨",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "스테아르산마그네슘",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "히드록시프로필셀룰로오스",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "부형제(유당)",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "부형제(옥수수전분)",
+          "amount": "적량",
+          "unit": null
+        }
+      ],
+      "contains_target_ingredient": true,
+      "is_combination": false,
+      "other_actives": [],
+      "efficacy": "소, 면양, 산양의 선충류, 폐충류, 촌충류, 간질충류 성충 및 유충·충란 구제",
+      "dosage": "체중60kg당 1정(5mg/kg), 간질충 예방시 2정(10mg/kg) 경구",
+      "target_animals": [
+        "소",
+        "면양",
+        "산양"
+      ],
+      "packaging": null,
+      "storage": null,
+      "precautions": null,
+      "withdrawal_period": "도살 10일 전 금지, 우유 72시간",
+      "manufacturing_method": "동물약품공정서 제제총칙중 정제제법에 따른다.",
+      "source_params": {
+        "method": "POST",
+        "url": "http://www.kahpa.or.kr/Document/ProductSearch/PRODUCT_SEARCH_10V.asp",
+        "params": {
+          "dvMemNo": "000020",
+          "dvLiceGoGu": "N",
+          "dvProdCode": "0164"
+        },
+        "basis": "제품번호에서 도출한 추정값"
+      },
+      "notes": "",
+      "field_completeness": "efficacy/dosage/packaging/storage/precautions/product_name_en/company_url 미수집 (null)"
+    },
+    {
+      "product_name": "알벤다볼러스600(수출용)",
+      "product_name_en": null,
+      "product_number": "000020-N-0165",
+      "product_number_in_list": "000020-N-0165",
+      "company": "(주)이글벳",
+      "company_url": null,
+      "license_date": "2001-08-14",
+      "cancellation_date": null,
+      "license_type": "수출용",
+      "license_type_basis": "제품명·비고 표기 기준",
+      "dosage_form": "정제",
+      "appearance": "엷은 연두색의 정제",
+      "ingredient_basis": "본제 1볼러스 5G 중",
+      "ingredients": [
+        {
+          "name": "알벤다졸",
+          "amount": 600,
+          "unit": "MG"
+        },
+        {
+          "name": "카르복시메틸셀룰로오스나트륨",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "스테아르산마그네슘",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "히드록시프로필셀룰로오스",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "부형제(옥수수전분)",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "부형제(유당)",
+          "amount": "적량",
+          "unit": null
+        }
+      ],
+      "contains_target_ingredient": true,
+      "is_combination": false,
+      "other_actives": [],
+      "efficacy": "소, 면양, 산양의 선충류, 폐충류, 촌충류, 간질충류 성충 및 유충·충란 구제",
+      "dosage": "체중120kg당 1정(5mg/kg), 간질충 예방시 2정(10mg/kg) 경구",
+      "target_animals": [
+        "소",
+        "면양",
+        "산양"
+      ],
+      "packaging": null,
+      "storage": null,
+      "precautions": null,
+      "withdrawal_period": "도살 10일 전 금지, 우유 72시간",
+      "manufacturing_method": "동물약품공정서 제제총칙중 정제제법에 따른다.",
+      "source_params": {
+        "method": "POST",
+        "url": "http://www.kahpa.or.kr/Document/ProductSearch/PRODUCT_SEARCH_10V.asp",
+        "params": {
+          "dvMemNo": "000020",
+          "dvLiceGoGu": "N",
+          "dvProdCode": "0165"
+        },
+        "basis": "제품번호에서 도출한 추정값"
+      },
+      "notes": "",
+      "field_completeness": "efficacy/dosage/packaging/storage/precautions/product_name_en/company_url 미수집 (null)"
+    },
+    {
+      "product_name": "알벤다 볼러스 2500(수출용)",
+      "product_name_en": null,
+      "product_number": "000020-N-0170",
+      "product_number_in_list": "000020-N-0170",
+      "company": "(주)이글벳",
+      "company_url": null,
+      "license_date": "2001-10-09",
+      "cancellation_date": null,
+      "license_type": "수출용",
+      "license_type_basis": "제품명·비고 표기 기준",
+      "dosage_form": "정제",
+      "appearance": "어두운 초록색의 정제",
+      "ingredient_basis": "본제 1L 중 (페이지 표기)",
+      "ingredients": [
+        {
+          "name": "알벤다졸",
+          "amount": 100,
+          "unit": "GM"
+        },
+        {
+          "name": "정제수",
+          "amount": "적량",
+          "unit": null
+        }
+      ],
+      "contains_target_ingredient": true,
+      "is_combination": false,
+      "other_actives": [],
+      "efficacy": "소, 말, 면양, 산양, 닭의 선충류, 폐충류, 간흡충류(간질충) 성충·유충 및 충란 구제",
+      "dosage": "체중100kg당 본제 5ml, 간흡충 10ml. 닭 체중kg당 0.1ml (페이지 표기)",
+      "target_animals": [
+        "소",
+        "말",
+        "면양",
+        "산양",
+        "닭"
+      ],
+      "packaging": null,
+      "storage": null,
+      "precautions": null,
+      "withdrawal_period": "고기 10일, 우유 72시간",
+      "manufacturing_method": "상기 원료를 대한약전의 약제제법에 준하여 제조한다.",
+      "source_params": {
+        "method": "POST",
+        "url": "http://www.kahpa.or.kr/Document/ProductSearch/PRODUCT_SEARCH_10V.asp",
+        "params": {
+          "dvMemNo": "000020",
+          "dvLiceGoGu": "N",
+          "dvProdCode": "0170"
+        },
+        "basis": "제품번호에서 도출한 추정값"
+      },
+      "notes": "KAHPA 기재 오류 추정",
+      "field_completeness": "efficacy/dosage/packaging/storage/precautions/product_name_en/company_url 미수집 (null)",
+      "data_quality_flag": "KAHPA 기재 오류 추정: 볼러스 제품명인데 원료 기준 '본제 1L 중', 용법 ml 단위. 분석 제외 권장"
+    },
+    {
+      "product_name": "알벤다 10액(수출용)",
+      "product_name_en": null,
+      "product_number": "000020-N-0149",
+      "product_number_in_list": "000020-N-0149",
+      "company": "(주)이글벳",
+      "company_url": null,
+      "license_date": "1998-10-20",
+      "cancellation_date": null,
+      "license_type": "수출용",
+      "license_type_basis": "제품명·비고 표기 기준",
+      "dosage_form": "액제",
+      "appearance": "엷은 청색의 현탁액제",
+      "ingredient_basis": "본제 1L 중",
+      "ingredients": [
+        {
+          "name": "알벤다졸",
+          "amount": 100,
+          "unit": "GM"
+        },
+        {
+          "name": "부형제",
+          "amount": "적량",
+          "unit": null
+        }
+      ],
+      "contains_target_ingredient": true,
+      "is_combination": false,
+      "other_actives": [],
+      "efficacy": "소, 말, 면양, 산양, 닭의 선충류, 폐충류, 간흡충류(간질충) 성충·유충 및 충란 구제",
+      "dosage": "체중100kg당 본제 5ml, 촌충·간질충 10ml. 닭 체중kg당 0.1ml",
+      "target_animals": [
+        "소",
+        "말",
+        "면양",
+        "산양",
+        "닭"
+      ],
+      "packaging": null,
+      "storage": null,
+      "precautions": null,
+      "withdrawal_period": "고기 14일, 우유 74시간 (페이지 표기)",
+      "manufacturing_method": "동물약품공정서제제총칙중 현탁제제법에 따른다.",
+      "source_params": {
+        "method": "POST",
+        "url": "http://www.kahpa.or.kr/Document/ProductSearch/PRODUCT_SEARCH_10V.asp",
+        "params": {
+          "dvMemNo": "000020",
+          "dvLiceGoGu": "N",
+          "dvProdCode": "0149"
+        },
+        "basis": "제품번호에서 도출한 추정값"
+      },
+      "notes": "license_type 수출용으로 정정",
+      "field_completeness": "efficacy/dosage/packaging/storage/precautions/product_name_en/company_url 미수집 (null)"
+    },
+    {
+      "product_name": "수산용 유니-알벤졸 액",
+      "product_name_en": null,
+      "product_number": "000037-F-0014",
+      "product_number_in_list": "000037-F-0014",
+      "company": "(주)유니바이오테크",
+      "company_url": null,
+      "license_date": "2024-01-23",
+      "cancellation_date": null,
+      "license_type": "수산용",
+      "license_type_basis": "제품명·비고 표기 기준",
+      "dosage_form": "액제",
+      "appearance": "흰색 또는 미황색의 현탁액",
+      "ingredient_basis": "본제 1L 중",
+      "ingredients": [
+        {
+          "name": "알벤다졸",
+          "amount": 100,
+          "unit": "GM"
+        },
+        {
+          "name": "벤조산나트륨",
+          "amount": 2,
+          "unit": "GM"
+        },
+        {
+          "name": "폴리에틸렌 글리콜 200",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "폴리소르베이트 80",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "잔탄검",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "시트르산 수화물",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "정제수",
+          "amount": "적량",
+          "unit": null
+        }
+      ],
+      "contains_target_ingredient": true,
+      "is_combination": false,
+      "other_actives": [],
+      "efficacy": "조피볼락 아가미흡충증(Microcotyle sebastis) 치료",
+      "dosage": "어체중 1톤당 본제 0.25L(25g) 사료 혼합 1일 1회 3일간",
+      "target_animals": [
+        "조피볼락"
+      ],
+      "packaging": null,
+      "storage": null,
+      "precautions": null,
+      "withdrawal_period": "조피볼락 최장 24일",
+      "manufacturing_method": "동물용의약품공정서제제총칙중액제제법에따라제조한다.",
+      "source_params": {
+        "method": "POST",
+        "url": "http://www.kahpa.or.kr/Document/ProductSearch/PRODUCT_SEARCH_10V.asp",
+        "params": {
+          "dvMemNo": "000037",
+          "dvLiceGoGu": "F",
+          "dvProdCode": "0014"
+        },
+        "basis": "제품번호에서 도출한 추정값"
+      },
+      "notes": "",
+      "field_completeness": "efficacy/dosage/packaging/storage/precautions/product_name_en/company_url 미수집 (null)"
+    },
+    {
+      "product_name": "수산용 워마졸 액(알벤다졸)",
+      "product_name_en": null,
+      "product_number": "000056-F-0072",
+      "product_number_in_list": "000056-F-0072",
+      "company": "(주)우성양행",
+      "company_url": null,
+      "license_date": "2021-08-26",
+      "cancellation_date": null,
+      "license_type": "수산용",
+      "license_type_basis": "제품명·비고 표기 기준",
+      "dosage_form": "액제",
+      "appearance": "흰색 또는 미황색의 현탁액",
+      "ingredient_basis": "본제 1L 중",
+      "ingredients": [
+        {
+          "name": "알벤다졸",
+          "amount": 100,
+          "unit": "GM"
+        },
+        {
+          "name": "벤조산나트륨",
+          "amount": 2,
+          "unit": "GM"
+        },
+        {
+          "name": "폴리에틸렌 글리콜 200",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "폴리소르베이트 80",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "잔탄검",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "시트르산 수화물",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "정제수",
+          "amount": "적량",
+          "unit": null
+        }
+      ],
+      "contains_target_ingredient": true,
+      "is_combination": false,
+      "other_actives": [],
+      "efficacy": "조피볼락 아가미흡충증(Microcotyle sebastis) 치료",
+      "dosage": "어체중 1톤당 본제 0.25L(25g) 사료 혼합 1일 1회 3일간",
+      "target_animals": [
+        "조피볼락"
+      ],
+      "packaging": null,
+      "storage": null,
+      "precautions": null,
+      "withdrawal_period": "조피볼락 24일",
+      "manufacturing_method": "동물용의약품공정서제제총칙중액제제법에따라제조한다.",
+      "source_params": {
+        "method": "POST",
+        "url": "http://www.kahpa.or.kr/Document/ProductSearch/PRODUCT_SEARCH_10V.asp",
+        "params": {
+          "dvMemNo": "000056",
+          "dvLiceGoGu": "F",
+          "dvProdCode": "0072"
+        },
+        "basis": "제품번호에서 도출한 추정값"
+      },
+      "notes": "유니-알벤졸과 동일 조성",
+      "field_completeness": "efficacy/dosage/packaging/storage/precautions/product_name_en/company_url 미수집 (null)"
+    },
+    {
+      "product_name": "애드 알벤 액(수출용)",
+      "product_name_en": null,
+      "product_number": "000099-F-0036",
+      "product_number_in_list": "000099-F-0036",
+      "company": "(주)애드바이오텍",
+      "company_url": null,
+      "license_date": "2014-09-18",
+      "cancellation_date": null,
+      "license_type": "수출용",
+      "license_type_basis": "제품명·비고 표기 기준",
+      "dosage_form": "액제",
+      "appearance": "흰색의 현탁액",
+      "ingredient_basis": "본제 100mL 중",
+      "ingredients": [
+        {
+          "name": "알벤다졸",
+          "amount": 10,
+          "unit": "GM"
+        },
+        {
+          "name": "[부형제] 폴리소르베이트 80",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "[부형제] 잔탄검",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "[부형제] 벤조산나트륨",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "[부형제] 정제수",
+          "amount": "적량",
+          "unit": null
+        }
+      ],
+      "contains_target_ingredient": true,
+      "is_combination": false,
+      "other_actives": [],
+      "efficacy": "소, 말, 양, 염소, 가금 선충류, 폐충류, 간흡충류(간질충) 성충, 유충 및 충란 구제",
+      "dosage": "체중100kg당 본제 5ml, 간질충류 10ml. 가금 체중kg당 0.1ml",
+      "target_animals": [
+        "소",
+        "양",
+        "돼지"
+      ],
+      "packaging": null,
+      "storage": null,
+      "precautions": null,
+      "withdrawal_period": "소 14일, 양 5일, 돼지 5일, 젖소 착유전 60시간",
+      "manufacturing_method": "1.칭량:알벤다졸,부형제등을칭량한다. 2.혼합:칭량한원료를혼합탱크에넣고혼합한다. 3.균질:균질기로균질화한다. 4.여과후충진포장한다.",
+      "source_params": {
+        "method": "POST",
+        "url": "http://www.kahpa.or.kr/Document/ProductSearch/PRODUCT_SEARCH_10V.asp",
+        "params": {
+          "dvMemNo": "000099",
+          "dvLiceGoGu": "F",
+          "dvProdCode": "0036"
+        },
+        "basis": "제품번호에서 도출한 추정값"
+      },
+      "notes": "제조방법에 공정 단계 명시된 사례",
+      "field_completeness": "efficacy/dosage/packaging/storage/precautions/product_name_en/company_url 미수집 (null)"
+    },
+    {
+      "product_name": "삼양 알벤다 액",
+      "product_name_en": null,
+      "product_number": "000161-F-0022",
+      "product_number_in_list": "000161-F-0022",
+      "company": "삼양애니팜(주)",
+      "company_url": null,
+      "license_date": "1997-03-07",
+      "cancellation_date": null,
+      "license_type": "수산용",
+      "license_type_basis": "제품명·비고 표기 기준",
+      "dosage_form": "액제",
+      "appearance": "백색의 현탁액",
+      "ingredient_basis": "본제 1L 중",
+      "ingredients": [
+        {
+          "name": "알벤다졸",
+          "amount": 100,
+          "unit": "GM"
+        },
+        {
+          "name": "폴리소르베이트 80",
+          "amount": 10,
+          "unit": "GM"
+        },
+        {
+          "name": "잔탄검",
+          "amount": 3,
+          "unit": "GM"
+        },
+        {
+          "name": "벤조산나트륨",
+          "amount": 2,
+          "unit": "GM"
+        },
+        {
+          "name": "정제수",
+          "amount": "적량",
+          "unit": null
+        }
+      ],
+      "contains_target_ingredient": true,
+      "is_combination": false,
+      "other_actives": [],
+      "efficacy": "조피볼락 아가미흡충증(Microcotyle sebastis) 치료",
+      "dosage": "어체중 1톤당 본제 0.25L(25g) 사료 혼합 1일 1회 3일간",
+      "target_animals": [
+        "조피볼락"
+      ],
+      "packaging": null,
+      "storage": null,
+      "precautions": null,
+      "withdrawal_period": "소 14일, 양 5일, 돼지 5일",
+      "manufacturing_method": "동물용의약품공정서의제제총칙중액제제법에따라제조한다.",
+      "source_params": {
+        "method": "POST",
+        "url": "http://www.kahpa.or.kr/Document/ProductSearch/PRODUCT_SEARCH_10V.asp",
+        "params": {
+          "dvMemNo": "000161",
+          "dvLiceGoGu": "F",
+          "dvProdCode": "0022"
+        },
+        "basis": "제품번호에서 도출한 추정값"
+      },
+      "notes": "",
+      "field_completeness": "efficacy/dosage/packaging/storage/precautions/product_name_en/company_url 미수집 (null)"
+    },
+    {
+      "product_name": "삼양 알벤다 산(알벤다졸)",
+      "product_name_en": null,
+      "product_number": "000161-F-0023",
+      "product_number_in_list": "000161-F-0023",
+      "company": "삼양애니팜(주)",
+      "company_url": null,
+      "license_date": "1997-03-07",
+      "cancellation_date": null,
+      "license_type": "수산용",
+      "license_type_basis": "제품명·비고 표기 기준",
+      "dosage_form": "산제",
+      "appearance": "백색의 분말",
+      "ingredient_basis": "본제 1kg 중",
+      "ingredients": [
+        {
+          "name": "알벤다졸",
+          "amount": 200,
+          "unit": "GM"
+        },
+        {
+          "name": "유당",
+          "amount": 800,
+          "unit": "GM"
+        }
+      ],
+      "contains_target_ingredient": true,
+      "is_combination": false,
+      "other_actives": [],
+      "efficacy": "조피볼락 아가미흡충증(Microcotyle sebastis) 치료",
+      "dosage": "어체중 1톤당 본제 0.25kg(25g) 사료 혼합 3일간 1일 1회",
+      "target_animals": [
+        "조피볼락"
+      ],
+      "packaging": null,
+      "storage": null,
+      "precautions": null,
+      "withdrawal_period": "소 14일, 양 5일, 돼지 5일",
+      "manufacturing_method": "동물용의약품공정서제제총칙중산제제법에따라제조한다.",
+      "source_params": {
+        "method": "POST",
+        "url": "http://www.kahpa.or.kr/Document/ProductSearch/PRODUCT_SEARCH_10V.asp",
+        "params": {
+          "dvMemNo": "000161",
+          "dvLiceGoGu": "F",
+          "dvProdCode": "0023"
+        },
+        "basis": "제품번호에서 도출한 추정값"
+      },
+      "notes": "제조방법 끝부분 미확인",
+      "field_completeness": "efficacy/dosage/packaging/storage/precautions/product_name_en/company_url 미수집 (null)"
+    },
+    {
+      "product_name": "알벤다과립",
+      "product_name_en": null,
+      "product_number": "000010-N-0115",
+      "product_number_in_list": "000010-N-0115",
+      "company": "(주)삼양애니팜",
+      "company_url": null,
+      "license_date": "1988-02-06",
+      "cancellation_date": null,
+      "license_type": "일반",
+      "license_type_basis": "제품명·비고 표기 기준",
+      "dosage_form": "과립제",
+      "appearance": "연한 청색의 과립",
+      "ingredient_basis": "본제 1KG 중",
+      "ingredients": [
+        {
+          "name": "알벤다졸",
+          "amount": 200,
+          "unit": "GM"
+        },
+        {
+          "name": "식용색소청색제1호",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "유당수화물",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "포도당",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "옥수수전분",
+          "amount": "적량",
+          "unit": null
+        }
+      ],
+      "contains_target_ingredient": true,
+      "is_combination": false,
+      "other_actives": [],
+      "efficacy": "소·양 기생충 구제. 흡충류 Fasciola hepatica, 조충류 Moniezia spp., 선충류 Dictyocaulus, Haemonchus, Ostertagia, Trichostrongylus, Bunostomum, Nematodirus, Oesophagostomum, Cooperia, Toxocara 등",
+      "dosage": "선충·조충 체중kg당 0.025g(5mg), 흡충 0.05g(10mg) 1일 1회 경구",
+      "target_animals": [
+        "소",
+        "양"
+      ],
+      "packaging": null,
+      "storage": null,
+      "precautions": null,
+      "withdrawal_period": "소·양 27일, 우유 3일, 양유 35일",
+      "manufacturing_method": "대한민국약전 제제총칙 중 과립제의 제법에 따라 제조한다.",
+      "source_params": {
+        "method": "POST",
+        "url": "http://www.kahpa.or.kr/Document/ProductSearch/PRODUCT_SEARCH_10V.asp",
+        "params": {
+          "dvMemNo": "000010",
+          "dvLiceGoGu": "N",
+          "dvProdCode": "0115"
+        },
+        "basis": "제품번호에서 도출한 추정값"
+      },
+      "notes": "",
+      "field_completeness": "efficacy/dosage/packaging/storage/precautions/product_name_en/company_url 미수집 (null)"
+    },
+    {
+      "product_name": "DH 알벤 액(알벤다졸)",
+      "product_name_en": null,
+      "product_number": "000003-F-0019",
+      "product_number_in_list": "000003-F-0019",
+      "company": "대한뉴팜(주)",
+      "company_url": null,
+      "license_date": "2024-08-20",
+      "cancellation_date": null,
+      "license_type": "수산용",
+      "license_type_basis": "제품명·비고 표기 기준",
+      "dosage_form": "액제",
+      "appearance": "황백색의 현탁액",
+      "ingredient_basis": "본제 1L 중",
+      "ingredients": [
+        {
+          "name": "알벤다졸",
+          "amount": 100,
+          "unit": "GM"
+        },
+        {
+          "name": "파라옥시벤조산메틸",
+          "amount": 1.8,
+          "unit": "GM"
+        },
+        {
+          "name": "파라옥시벤조산프로필",
+          "amount": 0.2,
+          "unit": "GM"
+        },
+        {
+          "name": "프로필렌글리콜",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "잔탄검",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "시트르산",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "정제수",
+          "amount": "적량",
+          "unit": null
+        }
+      ],
+      "contains_target_ingredient": true,
+      "is_combination": false,
+      "other_actives": [],
+      "efficacy": "조피볼락 아가미흡충증 치료",
+      "dosage": "어체중 1톤당 본제 0.25L(25g) 1일 1회 3일간",
+      "target_animals": [
+        "조피볼락"
+      ],
+      "packaging": null,
+      "storage": null,
+      "precautions": null,
+      "withdrawal_period": "조피볼락 최장 24일",
+      "manufacturing_method": "동물용의약품공정서 제제총칙 중 액제 제법에 따라 제조한다.",
+      "source_params": {
+        "method": "POST",
+        "url": "http://www.kahpa.or.kr/Document/ProductSearch/PRODUCT_SEARCH_10V.asp",
+        "params": {
+          "dvMemNo": "000003",
+          "dvLiceGoGu": "F",
+          "dvProdCode": "0019"
+        },
+        "basis": "제품번호에서 도출한 추정값"
+      },
+      "notes": "",
+      "field_completeness": "efficacy/dosage/packaging/storage/precautions/product_name_en/company_url 미수집 (null)"
+    },
+    {
+      "product_name": "DH 알벤 산(알벤다졸)",
+      "product_name_en": null,
+      "product_number": "000003-F-0018",
+      "product_number_in_list": "000003-F-0018",
+      "company": "대한뉴팜(주)",
+      "company_url": null,
+      "license_date": "2024-08-20",
+      "cancellation_date": null,
+      "license_type": "수산용",
+      "license_type_basis": "제품명·비고 표기 기준",
+      "dosage_form": "산제",
+      "appearance": "미황백색의 분말",
+      "ingredient_basis": "본제 1KG 중",
+      "ingredients": [
+        {
+          "name": "알벤다졸",
+          "amount": 100,
+          "unit": "GM"
+        },
+        {
+          "name": "유당수화물",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "옥수수전분",
+          "amount": "적량",
+          "unit": null
+        }
+      ],
+      "contains_target_ingredient": true,
+      "is_combination": false,
+      "other_actives": [],
+      "efficacy": "조피볼락 아가미흡충증 치료",
+      "dosage": "어체중 1톤당 본제 250g(25g) 1일 1회 3일간",
+      "target_animals": [
+        "조피볼락"
+      ],
+      "packaging": null,
+      "storage": null,
+      "precautions": null,
+      "withdrawal_period": "조피볼락 최장 24일",
+      "manufacturing_method": "동물용의약품공정서 제제총칙 중 산제 제법에 따라 제조한다.",
+      "source_params": {
+        "method": "POST",
+        "url": "http://www.kahpa.or.kr/Document/ProductSearch/PRODUCT_SEARCH_10V.asp",
+        "params": {
+          "dvMemNo": "000003",
+          "dvLiceGoGu": "F",
+          "dvProdCode": "0018"
+        },
+        "basis": "제품번호에서 도출한 추정값"
+      },
+      "notes": "",
+      "field_completeness": "efficacy/dosage/packaging/storage/precautions/product_name_en/company_url 미수집 (null)"
+    },
+    {
+      "product_name": "알벤정 250",
+      "product_name_en": null,
+      "product_number": "000003-N-0158",
+      "product_number_in_list": "000003-N-0158",
+      "company": "대한뉴팜(주)",
+      "company_url": null,
+      "license_date": "2008-03-31",
+      "cancellation_date": null,
+      "license_type": "수출용",
+      "license_type_basis": "제품명·비고 표기 기준",
+      "dosage_form": "정제",
+      "appearance": "연청색 정제",
+      "ingredient_basis": "본제 1정 중",
+      "ingredients": [
+        {
+          "name": "Albendazole",
+          "amount": 250,
+          "unit": "MG"
+        },
+        {
+          "name": "부형제(전분)",
+          "amount": "적량",
+          "unit": null
+        }
+      ],
+      "contains_target_ingredient": true,
+      "is_combination": false,
+      "other_actives": [],
+      "efficacy": "염소와 양의 선충류, 폐충류, 촌충류, 간질충류 성충 및 유충·충란 구제",
+      "dosage": "선충·폐충·촌충 체중62.5kg당 1정, 간질충 체중50kg당 2정",
+      "target_animals": [
+        "염소",
+        "양"
+      ],
+      "packaging": null,
+      "storage": null,
+      "precautions": null,
+      "withdrawal_period": "우유 72시간, 고기 10일",
+      "manufacturing_method": "상기 원료를 대한약전 정제 제법에 준하여 제조한다.",
+      "source_params": {
+        "method": "POST",
+        "url": "http://www.kahpa.or.kr/Document/ProductSearch/PRODUCT_SEARCH_10V.asp",
+        "params": {
+          "dvMemNo": "000003",
+          "dvLiceGoGu": "N",
+          "dvProdCode": "0158"
+        },
+        "basis": "제품번호에서 도출한 추정값"
+      },
+      "notes": "",
+      "field_completeness": "efficacy/dosage/packaging/storage/precautions/product_name_en/company_url 미수집 (null)"
+    },
+    {
+      "product_name": "알벤정S(수출용)",
+      "product_name_en": null,
+      "product_number": "000003-N-0115",
+      "product_number_in_list": "000003-N-0115",
+      "company": "대한뉴팜(주)",
+      "company_url": null,
+      "license_date": "2000-12-06",
+      "cancellation_date": null,
+      "license_type": "수출용",
+      "license_type_basis": "제품명·비고 표기 기준",
+      "dosage_form": "정제",
+      "appearance": "연청색 정제",
+      "ingredient_basis": "본제 1정 중",
+      "ingredients": [
+        {
+          "name": "Albendazole",
+          "amount": 300,
+          "unit": "MG"
+        },
+        {
+          "name": "부형제(전분)",
+          "amount": "적량",
+          "unit": null
+        }
+      ],
+      "contains_target_ingredient": true,
+      "is_combination": false,
+      "other_actives": [],
+      "efficacy": "염소 및 양의 선충류, 폐충류, 촌충류, 간질충류 성충 및 유충·충란 구제",
+      "dosage": "선충·폐충·촌충 체중75kg당 1정, 간질충 체중60kg당 2정",
+      "target_animals": [
+        "염소",
+        "양"
+      ],
+      "packaging": null,
+      "storage": null,
+      "precautions": null,
+      "withdrawal_period": "우유 72시간, 고기 10일",
+      "manufacturing_method": "상기 원료를 대한약전 정제 제법에 준하여 제조한다.",
+      "source_params": {
+        "method": "POST",
+        "url": "http://www.kahpa.or.kr/Document/ProductSearch/PRODUCT_SEARCH_10V.asp",
+        "params": {
+          "dvMemNo": "000003",
+          "dvLiceGoGu": "N",
+          "dvProdCode": "0115"
+        },
+        "basis": "제품번호에서 도출한 추정값"
+      },
+      "notes": "",
+      "field_completeness": "efficacy/dosage/packaging/storage/precautions/product_name_en/company_url 미수집 (null)"
+    },
+    {
+      "product_name": "알벤정(수출용)",
+      "product_name_en": null,
+      "product_number": "000003-N-0114",
+      "product_number_in_list": "000003-N-0114",
+      "company": "대한뉴팜(주)",
+      "company_url": null,
+      "license_date": "2000-12-06",
+      "cancellation_date": null,
+      "license_type": "수출용",
+      "license_type_basis": "제품명·비고 표기 기준",
+      "dosage_form": "정제",
+      "appearance": "연청색 정제",
+      "ingredient_basis": "본제 1정 중",
+      "ingredients": [
+        {
+          "name": "Albendazole",
+          "amount": 2.5,
+          "unit": "GM"
+        },
+        {
+          "name": "부형제(전분)",
+          "amount": "적량",
+          "unit": null
+        }
+      ],
+      "contains_target_ingredient": true,
+      "is_combination": false,
+      "other_actives": [],
+      "efficacy": "염소 및 양의 선충류, 폐충류, 촌충류, 간질충류 성충 및 유충·충란 구제",
+      "dosage": "선충·폐충·촌충 체중50kg당 1정, 간질충 체중25kg당 1정",
+      "target_animals": [
+        "소"
+      ],
+      "packaging": null,
+      "storage": null,
+      "precautions": null,
+      "withdrawal_period": "우유 72시간, 고기 10일",
+      "manufacturing_method": "상기 원료를 대한약전 정제 제법에 준하여 제조한다.",
+      "source_params": {
+        "method": "POST",
+        "url": "http://www.kahpa.or.kr/Document/ProductSearch/PRODUCT_SEARCH_10V.asp",
+        "params": {
+          "dvMemNo": "000003",
+          "dvLiceGoGu": "N",
+          "dvProdCode": "0114"
+        },
+        "basis": "제품번호에서 도출한 추정값"
+      },
+      "notes": "",
+      "field_completeness": "efficacy/dosage/packaging/storage/precautions/product_name_en/company_url 미수집 (null)"
+    },
+    {
+      "product_name": "대성 아쿠아 알벤다졸 액",
+      "product_name_en": null,
+      "product_number": "000011-F-0011",
+      "product_number_in_list": "000011-F-0011",
+      "company": "(주)대성미생물연구소",
+      "company_url": null,
+      "license_date": "2025-01-07",
+      "cancellation_date": null,
+      "license_type": "수산용",
+      "license_type_basis": "제품명·비고 표기 기준",
+      "dosage_form": "액제",
+      "appearance": "약간 점성 흰색~미황색 현탁액",
+      "ingredient_basis": "본제 1L 중",
+      "ingredients": [
+        {
+          "name": "알벤다졸",
+          "amount": 100,
+          "unit": "GM"
+        },
+        {
+          "name": "포비돈",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "잔탄검",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "폴리소르베이트80",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "프로필렌글리콜",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "정제수",
+          "amount": "적량",
+          "unit": null
+        }
+      ],
+      "contains_target_ingredient": true,
+      "is_combination": false,
+      "other_actives": [],
+      "efficacy": "조피볼락 아가미흡충증 치료",
+      "dosage": "어체중 1톤당 본제 0.25L(25g) 1일 1회 3일간",
+      "target_animals": [
+        "조피볼락"
+      ],
+      "packaging": null,
+      "storage": null,
+      "precautions": null,
+      "withdrawal_period": "조피볼락 최장 24일",
+      "manufacturing_method": "동물용의약품공정서제제총칙중액제의제법에따라제조한다.",
+      "source_params": {
+        "method": "POST",
+        "url": "http://www.kahpa.or.kr/Document/ProductSearch/PRODUCT_SEARCH_10V.asp",
+        "params": {
+          "dvMemNo": "000011",
+          "dvLiceGoGu": "F",
+          "dvProdCode": "0011"
+        },
+        "basis": "제품번호에서 도출한 추정값"
+      },
+      "notes": "",
+      "field_completeness": "efficacy/dosage/packaging/storage/precautions/product_name_en/company_url 미수집 (null)"
+    },
+    {
+      "product_name": "대성 알벤졸 과립(수출용)",
+      "product_name_en": null,
+      "product_number": "000011-N-0127",
+      "product_number_in_list": "000011-N-0127",
+      "company": "(주)대성미생물연구소",
+      "company_url": null,
+      "license_date": "1986-10-13",
+      "cancellation_date": null,
+      "license_type": "수출용",
+      "license_type_basis": "제품명·비고 표기 기준",
+      "dosage_form": "과립제",
+      "appearance": "연녹색의 과립",
+      "ingredient_basis": "본제 1KG 중",
+      "ingredients": [
+        {
+          "name": "알벤다졸",
+          "amount": 200,
+          "unit": "GM"
+        },
+        {
+          "name": "라우릴황산나트륨",
+          "amount": 20,
+          "unit": "GM"
+        },
+        {
+          "name": "포비돈",
+          "amount": 20,
+          "unit": "GM"
+        },
+        {
+          "name": "타르색소제제",
+          "amount": 0.25,
+          "unit": "GM"
+        },
+        {
+          "name": "슈크램 C-150",
+          "amount": 5,
+          "unit": "GM"
+        },
+        {
+          "name": "옥수수 전분",
+          "amount": 200,
+          "unit": "GM"
+        },
+        {
+          "name": "유당수화물",
+          "amount": "적량",
+          "unit": null
+        }
+      ],
+      "contains_target_ingredient": true,
+      "is_combination": false,
+      "other_actives": [],
+      "efficacy": "소·양·염소 위장 내 선충, 폐충, 간질충(성충); 돼지 위장 내 선충; 닭·오리·거위 위장 내 선충, 촌충; 개·고양이 위장 내 선충, 촌충; 말 원충, 회충",
+      "dosage": "소·양·염소·돼지 체중10kg당 본제2.5g, 간질충 5g; 닭 등 3.5g; 개·고양이 12.5~25g 3일간; 말 0.5g",
+      "target_animals": [
+        "소",
+        "양",
+        "닭"
+      ],
+      "packaging": null,
+      "storage": null,
+      "precautions": null,
+      "withdrawal_period": "지육 27일, 우유 3일",
+      "manufacturing_method": "분말상",
+      "source_params": {
+        "method": "POST",
+        "url": "http://www.kahpa.or.kr/Document/ProductSearch/PRODUCT_SEARCH_10V.asp",
+        "params": {
+          "dvMemNo": "000011",
+          "dvLiceGoGu": "N",
+          "dvProdCode": "0127"
+        },
+        "basis": "제품번호에서 도출한 추정값"
+      },
+      "notes": "",
+      "field_completeness": "efficacy/dosage/packaging/storage/precautions/product_name_en/company_url 미수집 (null)"
+    },
+    {
+      "product_name": "알벤졸(수출용)",
+      "product_name_en": null,
+      "product_number": "000011-N-0118",
+      "product_number_in_list": "000011-N-0118",
+      "company": "(주)대성미생물연구소",
+      "company_url": null,
+      "license_date": "1985-02-14",
+      "cancellation_date": null,
+      "license_type": "수출용",
+      "license_type_basis": "제품명·비고 표기 기준",
+      "dosage_form": "정제",
+      "appearance": "연청색정제",
+      "ingredient_basis": "본제 1정 중",
+      "ingredients": [
+        {
+          "name": "알벤다졸",
+          "amount": 1,
+          "unit": "GM"
+        },
+        {
+          "name": "유당",
+          "amount": "적량",
+          "unit": "GM"
+        },
+        {
+          "name": "전분",
+          "amount": "적량",
+          "unit": "GM"
+        },
+        {
+          "name": "PVP",
+          "amount": "적량",
+          "unit": "GM"
+        },
+        {
+          "name": "식용색소 청색2호",
+          "amount": "적량",
+          "unit": "GM"
+        }
+      ],
+      "contains_target_ingredient": true,
+      "is_combination": false,
+      "other_actives": [],
+      "efficacy": "소와 양의 선충류, 폐충류, 촌충류, 간질충류 성충 및 유충·충란 구제",
+      "dosage": "소 체중200kg당 1정(5g), 간질충 100kg당 1정; 양 100kg당 2g, 간질충 1정",
+      "target_animals": [
+        "소",
+        "양"
+      ],
+      "packaging": null,
+      "storage": null,
+      "precautions": null,
+      "withdrawal_period": "지육 27일, 우유 72시간",
+      "manufacturing_method": "대한약전제8개정정제제법에준하여제조한다.",
+      "source_params": {
+        "method": "POST",
+        "url": "http://www.kahpa.or.kr/Document/ProductSearch/PRODUCT_SEARCH_10V.asp",
+        "params": {
+          "dvMemNo": "000011",
+          "dvLiceGoGu": "N",
+          "dvProdCode": "0118"
+        },
+        "basis": "제품번호에서 도출한 추정값"
+      },
+      "notes": "",
+      "field_completeness": "efficacy/dosage/packaging/storage/precautions/product_name_en/company_url 미수집 (null)"
+    },
+    {
+      "product_name": "알벤졸 아쿠아 액(알벤다졸)",
+      "product_name_en": null,
+      "product_number": "000006-F-0016",
+      "product_number_in_list": "000006-F-0016",
+      "company": "(주)고려비엔피",
+      "company_url": null,
+      "license_date": "2024-09-24",
+      "cancellation_date": null,
+      "license_type": "수산용",
+      "license_type_basis": "제품명·비고 표기 기준",
+      "dosage_form": "액제",
+      "appearance": "백색내지황백색현탁액",
+      "ingredient_basis": "본제 1L 중",
+      "ingredients": [
+        {
+          "name": "알벤다졸",
+          "amount": 100,
+          "unit": "GM"
+        },
+        {
+          "name": "벤조산나트륨",
+          "amount": 5,
+          "unit": "GM"
+        },
+        {
+          "name": "잔탄검",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "시트르산",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "피로아황산나트륨",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "프로필렌글리콜",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "정제수",
+          "amount": "적량",
+          "unit": null
+        }
+      ],
+      "contains_target_ingredient": true,
+      "is_combination": false,
+      "other_actives": [],
+      "efficacy": "조피볼락 아가미흡충증 치료",
+      "dosage": "어체중 1톤당 본제 0.25L(25g) 1일 1회 3일간",
+      "target_animals": [
+        "조피볼락"
+      ],
+      "packaging": null,
+      "storage": null,
+      "precautions": null,
+      "withdrawal_period": "조피볼락 최장 24일",
+      "manufacturing_method": "동물용의약품공정서 제제총칙 중 액제 제법에 따라 제조한다.",
+      "source_params": {
+        "method": "POST",
+        "url": "http://www.kahpa.or.kr/Document/ProductSearch/PRODUCT_SEARCH_10V.asp",
+        "params": {
+          "dvMemNo": "000006",
+          "dvLiceGoGu": "F",
+          "dvProdCode": "0016"
+        },
+        "basis": "제품번호에서 도출한 추정값"
+      },
+      "notes": "제조방법 원문 재확인 필요",
+      "field_completeness": "efficacy/dosage/packaging/storage/precautions/product_name_en/company_url 미수집 (null)"
+    },
+    {
+      "product_name": "유니 바벤진 정",
+      "product_name_en": null,
+      "product_number": "000037-N-0040",
+      "product_number_in_list": "000037-N-0040",
+      "company": "(주)유니바이오테크",
+      "company_url": null,
+      "license_date": "1985-02-14",
+      "cancellation_date": null,
+      "license_type": "일반",
+      "license_type_basis": "제품명·비고 표기 기준",
+      "dosage_form": "정제",
+      "appearance": "연두색정",
+      "ingredient_basis": "본제 1T(5g) 중",
+      "ingredients": [
+        {
+          "name": "알벤다졸",
+          "amount": 1,
+          "unit": "GM"
+        },
+        {
+          "name": "식용색소황색제4호",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "식용색소청색제1호",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "스테아르산마그네슘",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "폴리비닐피로니돈",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "전분류",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "무수유당",
+          "amount": "적량",
+          "unit": null
+        }
+      ],
+      "contains_target_ingredient": true,
+      "is_combination": false,
+      "other_actives": [],
+      "efficacy": "소, 양, 염소, 말, 돼지, 닭, 거위, 오리, 개, 고양이 내부 기생충 구제. 선충류, 폐충류, 촌충류, 간질충류(Fasciola hepatica)",
+      "dosage": "소·양·염소 7.5mg/kg, 돼지·말 5mg/kg, 닭 등 10mg/kg, 개·고양이 25mg/kg 3일간. 간질충 10mg/kg",
+      "target_animals": [
+        "소",
+        "양"
+      ],
+      "packaging": null,
+      "storage": null,
+      "precautions": null,
+      "withdrawal_period": "소·양 27일, 우유 3일, 양유 35일",
+      "manufacturing_method": "대한민국약전제제총칙중정제의제법에따라제조한다.",
+      "source_params": {
+        "method": "POST",
+        "url": "http://www.kahpa.or.kr/Document/ProductSearch/PRODUCT_SEARCH_10V.asp",
+        "params": {
+          "dvMemNo": "000037",
+          "dvLiceGoGu": "N",
+          "dvProdCode": "0040"
+        },
+        "basis": "제품번호에서 도출한 추정값"
+      },
+      "notes": "",
+      "field_completeness": "efficacy/dosage/packaging/storage/precautions/product_name_en/company_url 미수집 (null)"
+    },
+    {
+      "product_name": "유니바벤진과립",
+      "product_name_en": null,
+      "product_number": "000037-N-0037",
+      "product_number_in_list": "000037-N-0037",
+      "company": "(주)유니바이오테크",
+      "company_url": null,
+      "license_date": "1985-02-14",
+      "cancellation_date": null,
+      "license_type": "일반",
+      "license_type_basis": "제품명·비고 표기 기준",
+      "dosage_form": "과립제",
+      "appearance": "연녹색과립",
+      "ingredient_basis": "본제 1KG 중",
+      "ingredients": [
+        {
+          "name": "알벤다졸",
+          "amount": 200,
+          "unit": "GM"
+        },
+        {
+          "name": "식용색소황색제4호",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "식용색소청색제1호",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "소맥등외품",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "소맥3등품",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "에탄올",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "이소프로판올",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "주사용수",
+          "amount": "적량",
+          "unit": null
+        }
+      ],
+      "contains_target_ingredient": true,
+      "is_combination": false,
+      "other_actives": [],
+      "efficacy": "개, 고양이, 돼지, 소, 양, 염소, 말, 닭, 거위, 오리 내부 기생충 구제. 선충류, 폐충류, 촌충류, 간질충류",
+      "dosage": "개·고양이 25mg/kg 3일간, 돼지·말 5mg/kg, 소·양·염소 7.5mg/kg, 닭 등 10mg/kg. 간질충 10mg/kg",
+      "target_animals": [
+        "소",
+        "양"
+      ],
+      "packaging": null,
+      "storage": null,
+      "precautions": null,
+      "withdrawal_period": "소·양 27일, 우유 3일, 양유 35일",
+      "manufacturing_method": "대한민국약전제제총칙중과립제의제법에따라제조한다.",
+      "source_params": {
+        "method": "POST",
+        "url": "http://www.kahpa.or.kr/Document/ProductSearch/PRODUCT_SEARCH_10V.asp",
+        "params": {
+          "dvMemNo": "000037",
+          "dvLiceGoGu": "N",
+          "dvProdCode": "0037"
+        },
+        "basis": "제품번호에서 도출한 추정값"
+      },
+      "notes": "",
+      "field_completeness": "efficacy/dosage/packaging/storage/precautions/product_name_en/company_url 미수집 (null)"
+    },
+    {
+      "product_name": "발바진",
+      "product_name_en": null,
+      "product_number": "000031-N-0041",
+      "product_number_in_list": "000031-N-0041",
+      "company": "(주)제일바이오",
+      "company_url": null,
+      "license_date": "1990-04-24",
+      "cancellation_date": null,
+      "license_type": "일반",
+      "license_type_basis": "제품명·비고 표기 기준",
+      "dosage_form": "액제",
+      "appearance": "백색현탁액",
+      "ingredient_basis": "본제 1L 중",
+      "ingredients": [
+        {
+          "name": "알벤다졸",
+          "amount": 100,
+          "unit": "GM"
+        },
+        {
+          "name": "프로필렌글리콜",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "폴리소르베이트80",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "염산",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "메틸파라벤",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "프로필파라벤",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "정제수",
+          "amount": "적량",
+          "unit": null
+        }
+      ],
+      "contains_target_ingredient": true,
+      "is_combination": false,
+      "other_actives": [],
+      "efficacy": "소, 양, 돼지, 말, 닭, 오리, 거위, 개, 고양이 내부기생충 구제. 선충류, 폐충류, 촌충류, 간질충",
+      "dosage": "체중kg당 본제 0.15g(7.5mg), 개·고양이 0.5g(25mg) 3일간, 간질충 0.2g(10mg)",
+      "target_animals": [
+        "소",
+        "양"
+      ],
+      "packaging": null,
+      "storage": null,
+      "precautions": null,
+      "withdrawal_period": "소·양 27일, 우유 3일, 양유 35일",
+      "manufacturing_method": "동물용의약품공정서 제제총칙 중 산제 제법에 따라 제조한다.",
+      "source_params": {
+        "method": "POST",
+        "url": "http://www.kahpa.or.kr/Document/ProductSearch/PRODUCT_SEARCH_10V.asp",
+        "params": {
+          "dvMemNo": "000031",
+          "dvLiceGoGu": "N",
+          "dvProdCode": "0041"
+        },
+        "basis": "제품번호에서 도출한 추정값"
+      },
+      "notes": "",
+      "field_completeness": "efficacy/dosage/packaging/storage/precautions/product_name_en/company_url 미수집 (null)"
+    },
+    {
+      "product_name": "올벤작-에스(수출용)",
+      "product_name_en": null,
+      "product_number": "000021-N-0163",
+      "product_number_in_list": "000021-N-0163",
+      "company": "(주)중앙바이오텍",
+      "company_url": null,
+      "license_date": "2001-12-15",
+      "cancellation_date": null,
+      "license_type": "수출용",
+      "license_type_basis": "제품명·비고 표기 기준",
+      "dosage_form": "정제",
+      "appearance": "초록색의큰알약",
+      "ingredient_basis": "본제 1정 중",
+      "ingredients": [
+        {
+          "name": "Albendazole",
+          "amount": 300,
+          "unit": "MG"
+        },
+        {
+          "name": "식용색소",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "부형제",
+          "amount": "적량",
+          "unit": null
+        }
+      ],
+      "contains_target_ingredient": true,
+      "is_combination": false,
+      "other_actives": [],
+      "efficacy": "소 위장관내 기생충, 간질충, 폐충 예방 및 구충",
+      "dosage": "체중75-80kg당 1정, 간질충 2정",
+      "target_animals": [
+        "소"
+      ],
+      "packaging": null,
+      "storage": null,
+      "precautions": null,
+      "withdrawal_period": "고기 10일, 우유 3일",
+      "manufacturing_method": "상기원료를가지고대한약정제7개정의제제총칙 중정제제법에따라서제조한다.",
+      "source_params": {
+        "method": "POST",
+        "url": "http://www.kahpa.or.kr/Document/ProductSearch/PRODUCT_SEARCH_10V.asp",
+        "params": {
+          "dvMemNo": "000021",
+          "dvLiceGoGu": "N",
+          "dvProdCode": "0163"
+        },
+        "basis": "제품번호에서 도출한 추정값"
+      },
+      "notes": "",
+      "field_completeness": "efficacy/dosage/packaging/storage/precautions/product_name_en/company_url 미수집 (null)"
+    },
+    {
+      "product_name": "올벤작(수출용)",
+      "product_name_en": null,
+      "product_number": "000021-N-0162",
+      "product_number_in_list": "000021-N-0162",
+      "company": "(주)중앙바이오텍",
+      "company_url": null,
+      "license_date": "2001-12-15",
+      "cancellation_date": null,
+      "license_type": "수출용",
+      "license_type_basis": "제품명·비고 표기 기준",
+      "dosage_form": "환제",
+      "appearance": "초록색의큰알약",
+      "ingredient_basis": "본제 1환 중",
+      "ingredients": [
+        {
+          "name": "Albendazole",
+          "amount": 2500,
+          "unit": "MG"
+        },
+        {
+          "name": "Lauryl sodium sulfate",
+          "amount": 190,
+          "unit": "MG"
+        },
+        {
+          "name": "Carboxymethylcellulose calsium",
+          "amount": 125,
+          "unit": "MG"
+        },
+        {
+          "name": "hydroxypropyl celluose",
+          "amount": 32,
+          "unit": "MG"
+        },
+        {
+          "name": "Povidone",
+          "amount": 32,
+          "unit": "MG"
+        },
+        {
+          "name": "청색1호",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "녹색색소",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "부형제(유당)",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "부형제(옥수수전분)",
+          "amount": "적량",
+          "unit": null
+        }
+      ],
+      "contains_target_ingredient": true,
+      "is_combination": false,
+      "other_actives": [],
+      "efficacy": "소와 양의 선충류, 폐충류, 촌충류 및 간질충류 성충, 유충 및 충란 구제",
+      "dosage": "체중100kg당 본제 1정(알벤다졸로서 300mg), 간질충 2정(600mg). 1정 0.6g (페이지 표기)",
+      "target_animals": [
+        "소",
+        "양",
+        "염소"
+      ],
+      "packaging": null,
+      "storage": null,
+      "precautions": null,
+      "withdrawal_period": "고기 10일, 우유 3일",
+      "manufacturing_method": "상기원료를가지고대한약전제8개정의제제총칙 중환제제법에따라서제조한다.",
+      "source_params": {
+        "method": "POST",
+        "url": "http://www.kahpa.or.kr/Document/ProductSearch/PRODUCT_SEARCH_10V.asp",
+        "params": {
+          "dvMemNo": "000021",
+          "dvLiceGoGu": "N",
+          "dvProdCode": "0162"
+        },
+        "basis": "제품번호에서 도출한 추정값"
+      },
+      "notes": "",
+      "field_completeness": "efficacy/dosage/packaging/storage/precautions/product_name_en/company_url 미수집 (null)",
+      "data_quality_flag": "용법 표기(1정 300mg, 0.6g)와 원료 표기(1환 2500mg) 불일치"
+    },
+    {
+      "product_name": "워마졸-100 액(수출용)",
+      "product_name_en": null,
+      "product_number": "000004-N-0087",
+      "product_number_in_list": "000004-N-0087",
+      "company": "에스비신일(주)",
+      "company_url": null,
+      "license_date": "1997-07-07",
+      "cancellation_date": null,
+      "license_type": "수출용",
+      "license_type_basis": "제품명·비고 표기 기준",
+      "dosage_form": "액제",
+      "appearance": "연황색 현탁액",
+      "ingredient_basis": "본제 1L 중",
+      "ingredients": [
+        {
+          "name": "알벤다졸",
+          "amount": 100,
+          "unit": "GM"
+        },
+        {
+          "name": "파라옥시벤조산메틸",
+          "amount": 1.8,
+          "unit": "GM"
+        },
+        {
+          "name": "파라옥시벤조산프로필",
+          "amount": 0.2,
+          "unit": "GM"
+        },
+        {
+          "name": "정제수",
+          "amount": "적량",
+          "unit": null
+        }
+      ],
+      "contains_target_ingredient": true,
+      "is_combination": false,
+      "other_actives": [],
+      "efficacy": "소, 말, 양, 닭 선충류, 폐충류, 간흡충류(간질충) 성충, 유충 및 충란 구제",
+      "dosage": "체중100kg당 본제 5ml, 간흡충 5-10ml. 닭 체중kg당 0.1ml",
+      "target_animals": [
+        "소",
+        "말",
+        "양",
+        "닭"
+      ],
+      "packaging": null,
+      "storage": null,
+      "precautions": null,
+      "withdrawal_period": "소·양 10일, 우유 72시간",
+      "manufacturing_method": "동물용의약품공정서제제총칙중액제제법에따라제조한다.",
+      "source_params": {
+        "method": "POST",
+        "url": "http://www.kahpa.or.kr/Document/ProductSearch/PRODUCT_SEARCH_10V.asp",
+        "params": {
+          "dvMemNo": "000004",
+          "dvLiceGoGu": "N",
+          "dvProdCode": "0087"
+        },
+        "basis": "제품번호에서 도출한 추정값"
+      },
+      "notes": "",
+      "field_completeness": "efficacy/dosage/packaging/storage/precautions/product_name_en/company_url 미수집 (null)"
+    }
+  ],
+  "excluded": [
+    {
+      "product_name": "대희알벤다졸",
+      "product_number": "000118-F-0001",
+      "company": "(주)대희화학",
+      "license_date": "1998-04-08",
+      "contains_target_ingredient": false,
+      "excluded_reason": "원료의약품. 원료 표 'Abbreviation 적량' 1행뿐, 알벤다졸 행 없음",
+      "data_quality_flag": "원료의약품 품목의 KAHPA 표기 패턴 (펜벤다졸 원료 품목과 동일)",
+      "manufacturing_method": "합성",
+      "appearance": "백색 또는 미황색의 결정성분말"
+    }
+  ],
+  "cross_check_public_data_csv_2023": {
+    "csv_product_count": 21,
+    "kahpa_candidate_count": 30,
+    "note": "KAHPA 후보 30개가 CSV 21개보다 많음. 수산용 신제품(대성 아쿠아 2025 등)과 CSV에 없던 제품 포함. CSV 수와 KAHPA 수는 분리 기록."
+  },
+  "caution": "공개된 허가 정보를 열람용으로 재구성한 것이며, 어떤 제품의 사용도 권하지 않습니다. 모든 제품은 동물용이고, 사람에게 사용하도록 허가된 것이 아닙니다."
+}

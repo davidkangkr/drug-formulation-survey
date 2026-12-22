@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>용도변경 약물 제형 조사 — 프로젝트 현황판</title>
+<style>
+:root{
+  --ink:#1a1a18; --ink2:#44443f; --ink3:#73736b;
+  --line:#e0ded6; --line2:#cfccc2;
+  --bg:#fbfaf7; --card:#fff;
+  --accent:#8a5a2b; --accent-bg:#f5ede3;
+  --ok:#2f6b4f; --ok-bg:#e6f0ea;
+  --run:#9a6a12; --run-bg:#f8efdb;
+  --wait:#6a6a62; --wait-bg:#eeece6;
+  --todo:#8a8a82; --todo-bg:#f3f2ee;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
+  font-size:16.5px;line-height:1.78;-webkit-text-size-adjust:100%}
+.wrap{max-width:860px;margin:0 auto;padding:0 22px 110px}
+header{padding:56px 0 30px;border-bottom:2px solid var(--ink)}
+.kicker{font-size:12.5px;letter-spacing:.14em;color:var(--accent);font-weight:700;margin-bottom:14px}
+h1{font-size:33px;line-height:1.3;margin:0 0 14px;letter-spacing:-.02em;font-weight:800}
+.sub{color:var(--ink2);font-size:15.5px;margin:0}
+.meta{margin-top:20px;font-size:13.5px;color:var(--ink3);display:flex;flex-wrap:wrap;gap:8px 20px}
+h2{font-size:23px;margin:62px 0 6px;letter-spacing:-.015em;font-weight:800;
+  padding-top:22px;border-top:1px solid var(--line)}
+h2 .n{color:var(--accent);font-size:14px;display:block;letter-spacing:.1em;margin-bottom:6px;font-weight:700}
+h3{font-size:17.5px;margin:34px 0 8px;font-weight:700;letter-spacing:-.01em}
+p{margin:0 0 15px}
+strong{font-weight:700}
+.lede{font-size:18px;line-height:1.75;color:var(--ink);background:var(--card);
+  border:1px solid var(--line);border-left:4px solid var(--accent);padding:22px 24px;margin:28px 0 8px;border-radius:3px}
+.lede p:last-child{margin-bottom:0}
+table{width:100%;border-collapse:collapse;margin:20px 0 10px;font-size:14.5px}
+th,td{text-align:left;padding:10px 11px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:12.5px;letter-spacing:.05em;color:var(--ink3);font-weight:700;
+  border-bottom:1.5px solid var(--line2);white-space:nowrap}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tbody tr:hover{background:#f6f4ef}
+@media(min-width:621px){table td:first-child,table th:first-child{min-width:8.4em}}
+.pill{display:inline-block;font-size:11.5px;font-weight:700;padding:2px 9px;border-radius:11px;white-space:nowrap;letter-spacing:.02em}
+.p-ok{background:var(--ok-bg);color:var(--ok)}
+.p-run{background:var(--run-bg);color:var(--run)}
+.p-wait{background:var(--wait-bg);color:var(--wait)}
+.p-todo{background:var(--todo-bg);color:var(--todo)}
+.box{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:20px 22px;margin:22px 0}
+.box h4{margin:0 0 10px;font-size:14px;letter-spacing:.06em;color:var(--accent);font-weight:700}
+.box p:last-child,.box ul:last-child{margin-bottom:0}
+ul,ol{margin:0 0 15px;padding-left:22px}
+li{margin-bottom:7px}
+.chain{list-style:none;padding:0;margin:22px 0;counter-reset:c}
+.chain li{counter-increment:c;position:relative;padding:0 0 20px 46px;margin:0;border-left:2px solid var(--line);
+  margin-left:14px}
+.chain li:last-child{border-left-color:transparent;padding-bottom:0}
+.chain li::before{content:counter(c);position:absolute;left:-15px;top:-2px;width:28px;height:28px;
+  background:var(--accent);color:#fff;border-radius:50%;display:grid;place-items:center;
+  font-size:13px;font-weight:700;line-height:1}
+.chain b{display:block;font-size:16.5px;margin-bottom:3px}
+.chain span{color:var(--ink2);font-size:15px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:22px 0}
+@media(max-width:620px){.grid2{grid-template-columns:1fr}
+  h1{font-size:26px} h2{font-size:20px} body{font-size:16px}
+  table{font-size:13px} th,td{padding:8px 6px}}
+.q{background:var(--accent-bg);border-radius:4px;padding:18px 20px;margin:20px 0;font-size:16px}
+.q b{color:var(--accent)}
+.ladder{margin:22px 0;font-size:14.5px}
+.ladder .row{display:flex;gap:14px;padding:7px 12px;border-left:3px solid var(--line2);align-items:baseline}
+.ladder .row.hi{border-left-color:var(--accent);background:#faf7f2}
+.ladder .t{font-weight:700;width:30px;flex:none;color:var(--accent);font-variant-numeric:tabular-nums}
+.ladder .d{color:var(--ink3);font-size:13.5px}
+.ladder .brk{font-size:12.5px;color:var(--accent);padding:9px 12px;font-weight:700;letter-spacing:.04em;
+  border-left:3px solid transparent;background:repeating-linear-gradient(90deg,var(--line) 0 7px,transparent 7px 14px);
+  background-size:100% 1px;background-repeat:no-repeat;background-position:center}
+.m2{width:100%;border-collapse:collapse;margin:22px 0;font-size:14.5px;text-align:center}
+.m2 th,.m2 td{border:1px solid var(--line2);padding:13px 10px;text-align:center}
+.m2 th{background:#f3f1ec;font-size:13px}
+.m2 td.yes{background:#f9f4ec}
+.m2 .big{font-size:21px;font-weight:800;display:block;line-height:1.3}
+.m2 .nm{font-size:13px;color:var(--ink3);display:block}
+.note{font-size:13.5px;color:var(--ink3);margin-top:-4px}
+.warn{border-left:4px solid #b4573f;background:#fdf1ee;padding:16px 20px;margin:22px 0;border-radius:3px;font-size:15px}
+.warn b{color:#9c4731}
+footer{margin-top:70px;padding-top:22px;border-top:1px solid var(--line);font-size:13px;color:var(--ink3)}
+.scope{background:#f1efe8;border:1px solid var(--line2);padding:16px 19px;border-radius:4px;margin:26px 0;font-size:14px;color:var(--ink2)}
+.scope b{color:var(--ink)}
+.tag{display:inline-block;background:var(--ink);color:#fff;font-size:11px;font-weight:700;
+  padding:3px 9px;border-radius:3px;letter-spacing:.05em;margin-bottom:9px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="kicker">프로젝트 현황판 · 2026-12-22</div>
+  <h1>용도변경 약물 제형 조사</h1>
+  <p class="sub">국내 허가 제품들은 이 약들의 용해도·흡수 문제를 어떻게 다뤘는가.<br>그리고 항암을 목표로 한다면 무엇을 바꿔야 하는가.</p>
+  <div class="meta">
+    <span>1단계 — 동물용의약품</span>
+    <span>조사 대상 14개 성분</span>
+    <span>완료 7 · 진행 3 · 대기 4</span>
+  </div>
+</header>
+
+<div class="scope">
+<span class="tag">범위</span>
+<p style="margin:0"><b>이 조사는 국내 동물용의약품에 한정합니다.</b> 자료원은 농림축산검역본부 품목 등록현황(2023)과 한국동물약품협회 제품정보입니다. ReDO 데이터베이스는 <b>조사 대상 성분을 고르는 데에만</b> 썼으며, 여기 나오는 개별 제품에 항암 근거가 있다는 뜻이 전혀 아닙니다. 사람용 의약품은 2단계에서 같은 방법으로 따로 조사합니다.</p>
+</div>
+
+<div class="lede">
+<p><b>지금 어디인가.</b> 펜벤다졸 62개로 방법을 만들었고, 알벤다졸·독시사이클린·사이클로스포린 세 약물로 그 방법을 시험했습니다. 시험 과정에서 <b>제형 수준을 결정하는 두 가지 조건</b>을 찾았고, 네 약물에서 일관되게 성립하는 것을 확인했습니다. 지금은 그 발견을 표준 지침서 v0.3에 반영하는 중이고, 남은 약물들로 검증을 넓히고 있습니다.</p>
+</div>
+
+<h2><span class="n">하나</span>무엇을 얻으려 하는가</h2>
+
+<p>최종 목표는 <strong>설계편</strong>입니다. 조사 자체가 목적이 아니라, 조사를 통해 다음 질문에 답하려는 것입니다.</p>
+
+<div class="q">
+<b>질문.</b> 어떤 약을 항암 목적으로 쓰려 한다면, 그 약의 제형은 어떠해야 하는가. 그리고 지금 나와 있는 제품을 그대로 쓰면 왜 안 되는가.
+</div>
+
+<p>이 질문에 바로 답할 수는 없습니다. 답하려면 먼저 <strong>현실이 어떻게 생겼는지</strong>를 알아야 합니다. 그래서 세 단계를 거칩니다.</p>
+
+<ol class="chain">
+<li><b>원래 용도의 제형들을 조사한다</b><span>허가받은 제품들이 실제로 어떤 처방을 썼는가. 사실 수집입니다.</span></li>
+<li><b>왜 그런 제형이 되었는지 밝힌다</b><span>가장 중요한 단계입니다. 제형은 아무렇게나 정해지지 않습니다. 이유를 알아야 다른 목적에 맞게 바꿀 수 있습니다.</span></li>
+<li><b>항암 목적이면 무엇이 달라져야 하는지 역산한다</b><span>원래 목적과 항암 목적이 요구하는 것이 다르면, 그 차이가 곧 바꿔야 할 것입니다.</span></li>
+</ol>
+
+<p>지금 1단계는 거의 끝났고, <strong>2단계에서 큰 것이 나왔습니다</strong>(아래 「넷」). 3단계는 지침서 v0.3에 신설할 설계편에서 다룹니다.</p>
+
+<h3>부산물 — 표준 지침서</h3>
+<p>같은 조사를 약물마다 반복하려면 절차가 고정되어야 합니다. 약물이 바뀌어도 같은 판정이 나와야 비교가 성립하기 때문입니다. 그래서 조사와 나란히 <strong>표준 지침서</strong>를 쓰고 있습니다. 현재 v0.2, v0.3 작업 중입니다.</p>
+<p class="note">지침서에는 모든 항목에 <b>[확정] [잠정] [미검증]</b> 표시가 붙어 있습니다. 새 약물에서 작동하면 승격하고, 깨지면 그것이 버전을 올리는 사유입니다.</p>
+
+<h2><span class="n">둘</span>왜 하필 이 14개인가</h2>
+
+<p>처음에는 하나였습니다. 펜벤다졸입니다. 커뮤니티에서 가장 많이 묻는 약이기 때문입니다.</p>
+
+<h3>펜벤다졸 하나로는 알 수 없는 것이 있었다</h3>
+
+<p>펜벤다졸 62개를 다 보니 <strong>55개가 가장 낮은 단계</strong>였습니다. 거의 아무도 녹이려 하지 않았다는 뜻입니다. 여기서 두 가지 해석이 가능했습니다.</p>
+
+<div class="grid2">
+<div class="box"><h4>해석 A</h4><p>동물용의약품은 원래 이렇다. 단가가 싸고 요구 수준이 낮아서 제형에 돈을 안 쓴다.</p></div>
+<div class="box"><h4>해석 B</h4><p>펜벤다졸이라서 이렇다. 이 약의 적응증이 흡수를 필요로 하지 않는다.</p></div>
+</div>
+
+<p><strong>펜벤다졸만 봐서는 둘을 구분할 수 없습니다.</strong> 비교 대상이 있어야 합니다. 그래서 약물을 늘렸습니다. 늘린 순서에는 각각 이유가 있습니다.</p>
+
+<h3>늘린 이유 — 넷으로 나뉩니다</h3>
+
+<table>
+<thead><tr><th>묶음</th><th>성분</th><th>넣은 이유</th></tr></thead>
+<tbody>
+<tr><td><b>출발점</b></td><td>펜벤다졸</td><td>커뮤니티 관심사. 1차 조사로 방법론을 만든 약물</td></tr>
+<tr><td><b>29개 교집합에서</b><br><span class="note">ReDO ∩ DepMap ∩ NCI</span></td><td>알벤다졸, 이버멕틴, 독시사이클린, 메벤다졸, 니클로사마이드, 이트라코나졸, 메나디온, 피리메타민, 시프로헵타딘</td><td>예전에 정리하신 29개 중 <b>국내 동물용 허가가 있는 9개</b>. 항암 근거와 국내 입수 가능성이 겹치는 자리</td></tr>
+<tr><td><b>대조군으로 추가</b></td><td>사이클로스포린</td><td>조사 중에 세운 가설을 검증할 약이 없었습니다. <b>난용성이면서 적응증이 100% 전신</b>인 약이 필요했고, 이것이 유일했습니다</td></tr>
+<tr><td><b>계열 완성</b></td><td>옥시벤다졸, 플루벤다졸, 프라지콴텔</td><td>아래에서 따로 설명합니다</td></tr>
+</tbody>
+</table>
+
+<h3>마지막 셋을 넣는 이유</h3>
+
+<p>지금까지 결과에서 가장 많은 것을 알려준 비교가 <strong>펜벤다졸 대 알벤다졸</strong>이었습니다. 둘은 같은 벤즈이미다졸 계열이고 구조가 비슷한데, 제형 수준이 네 배 차이 났습니다. 구조가 비슷한데 결과가 다르면 <strong>차이를 만든 변수를 좁힐 수 있습니다.</strong> 계열이 다른 약을 하나씩 늘리는 것보다 얻는 게 많습니다.</p>
+
+<p>그래서 벤즈이미다졸을 다섯으로 채웁니다.</p>
+
+<table>
+<thead><tr><th>성분</th><th>왜 이 자리에 필요한가</th></tr></thead>
+<tbody>
+<tr><td><b>펜벤다졸</b></td><td>관강 표적만. 올라가지 않은 쪽의 기준점</td></tr>
+<tr><td><b>알벤다졸</b></td><td>관강 + 조직 표적. 올라간 쪽의 기준점</td></tr>
+<tr><td><b>메벤다졸</b></td><td>국내 동물용 3건. 적음 자체가 자료</td></tr>
+<tr><td><b>옥시벤다졸</b></td><td><b>펜벤다졸의 설폭시드 유사체.</b> 펜벤다졸이 몸 안에서 변하는 그 형태가 처음부터 약인 경우입니다. 대사 단계를 건너뛴 약은 제형을 어떻게 다루는지 직접 비교됩니다</td></tr>
+<tr><td><b>플루벤다졸</b></td><td>항암 연구가 가장 활발한 벤즈이미다졸. 같은 계열 안에서 연구 관심과 제형 수준이 상관있는지 봅니다</td></tr>
+</tbody>
+</table>
+
+<p><strong>프라지콴텔</strong>은 계열이 다르지만 다른 이유로 필요합니다. 적응증이 조충·흡충이라 <strong>조직 표적 비중이 높습니다.</strong> 알벤다졸과 같은 쪽에 놓일 것이라는 예측이 서는데, 계열이 다른데도 예측이 맞으면 지금의 가설이 계열을 넘어 성립한다는 뜻이 됩니다. <strong>가설을 깨려고 넣는 약입니다.</strong></p>
+
+<div class="box">
+<h4>정리</h4>
+<p><b>14개 = 펜벤다졸 1 + 29개 교집합 중 동물용 9 + 대조군 1 + 계열 완성 3</b></p>
+<p style="margin-bottom:0">다만 14개를 전부 같은 깊이로 다루지는 않습니다. 품목이 10건 미만이면 분포를 볼 수 없기 때문입니다. <b>지형 분석 8개</b>와 <b>사례 묶음 6개</b>로 나눕니다.</p>
+</div>
+<h2><span class="n">셋</span>14개 현황판</h2>
+
+<h3>지형 분석 대상 — 8개</h3>
+<p class="note">품목 10건 이상. 경로·연도·업체별 분포를 보고 비율을 낼 수 있습니다.</p>
+
+<table>
+<thead><tr><th>성분</th><th class="num">품목</th><th>상태</th><th class="num">T1 초과</th><th>적응증 요구</th><th>남은 일</th></tr></thead>
+<tbody>
+<tr><td><b>펜벤다졸</b></td><td class="num">62</td><td><span class="pill p-ok">완료</span></td><td class="num"><b>11%</b></td><td>관강만</td><td>—</td></tr>
+<tr><td><b>알벤다졸</b></td><td class="num">29</td><td><span class="pill p-ok">완료</span></td><td class="num"><b>45%</b></td><td>관강 + 폐·간</td><td>—</td></tr>
+<tr><td><b>독시사이클린</b></td><td class="num">47</td><td><span class="pill p-run">진행</span></td><td class="num"><b>0%</b></td><td>전신<span class="note">(병목 없음)</span></td><td>상세 11건</td></tr>
+<tr><td><b>사이클로스포린</b></td><td class="num">6+4</td><td><span class="pill p-run">진행</span></td><td class="num">경구 전부</td><td>전신</td><td>미확인 4건</td></tr>
+<tr><td><b>이버멕틴</b></td><td class="num">215</td><td><span class="pill p-wait">대기</span></td><td class="num">—</td><td>혼재</td><td>목록 집계부터</td></tr>
+<tr><td><b>옥시벤다졸</b></td><td class="num">?</td><td><span class="pill p-todo">미착수</span></td><td class="num">—</td><td>—</td><td>전부</td></tr>
+<tr><td><b>플루벤다졸</b></td><td class="num">?</td><td><span class="pill p-todo">미착수</span></td><td class="num">—</td><td>—</td><td>전부</td></tr>
+<tr><td><b>프라지콴텔</b></td><td class="num">?</td><td><span class="pill p-todo">미착수</span></td><td class="num">—</td><td>조직 多 예상</td><td>전부</td></tr>
+</tbody>
+</table>
+
+<h3>사례 묶음 — 6개</h3>
+<p class="note">품목 10건 미만. 비율을 낼 수 없으니 개별 처방을 해부하고, <b>국내에 제품이 거의 없다는 사실 자체</b>를 결과로 다룹니다. 문서 하나로 묶습니다.</p>
+
+<table>
+<thead><tr><th>성분</th><th class="num">품목</th><th>상태</th><th>특이사항</th></tr></thead>
+<tbody>
+<tr><td>니클로사마이드</td><td class="num">1</td><td><span class="pill p-ok">완료</span></td><td>국내 동물용 단 1건</td></tr>
+<tr><td>메벤다졸</td><td class="num">3</td><td><span class="pill p-ok">완료</span></td><td>벤즈이미다졸 5형제 중 하나. 품목이 적어 사례로 처리</td></tr>
+<tr><td>이트라코나졸</td><td class="num">3</td><td><span class="pill p-ok">완료</span></td><td>사다리 상단 사례는 전부 사람용. 2단계로 이관</td></tr>
+<tr><td>메나디온</td><td class="num">3</td><td><span class="pill p-ok">완료</span></td><td>휴약기간 미기록</td></tr>
+<tr><td>피리메타민</td><td class="num">2</td><td><span class="pill p-ok">완료</span></td><td><b>전부 수출용</b> — 국내 유통 없음</td></tr>
+<tr><td>시프로헵타딘</td><td class="num">4</td><td><span class="pill p-run">진행</span></td><td>성상 4건 보완 필요</td></tr>
+</tbody>
+</table>
+
+<h2><span class="n">넷</span>지금까지 얻은 것</h2>
+
+<p>이것이 오늘의 수확이고, 설계편의 토대입니다.</p>
+
+<div class="lede">
+<p><b>제형이 사다리를 올라가려면 두 조건이 함께 있어야 합니다.</b></p>
+<p style="margin-bottom:0">① 용해도 병목이 있을 것 &nbsp;&nbsp;② 적응증이 전신 노출을 요구할 것</p>
+</div>
+
+<table class="m2">
+<thead><tr><th style="width:26%"></th><th>적응증: 관강·국소</th><th>적응증: 전신</th></tr></thead>
+<tbody>
+<tr><th>용해도 병목<br>있음</th>
+<td class="yes"><span class="big">11%</span><span class="nm">펜벤다졸</span></td>
+<td class="yes"><span class="big">45% · 전부</span><span class="nm">알벤다졸 · 사이클로스포린</span></td></tr>
+<tr><th>용해도 병목<br>없음</th>
+<td>—</td>
+<td><span class="big">0%</span><span class="nm">독시사이클린</span></td></tr>
+</tbody>
+</table>
+
+<p><strong>하나만 있으면 올라가지 않습니다.</strong> 펜벤다졸은 ①만 있고, 독시사이클린은 둘 다 없습니다. 둘 다 있는 알벤다졸과 사이클로스포린만 올라갔습니다.</p>
+
+<h3>네 약물이 각각 보여준 것</h3>
+
+<table>
+<thead><tr><th>약물</th><th>무엇을 보여줬나</th></tr></thead>
+<tbody>
+<tr><td><b>펜벤다졸</b><br><span class="note">62건 · 11%</span></td><td>적응증이 전부 <b>장 속 기생충</b>입니다. 약이 흡수되면 오히려 작용 부위 농도가 떨어집니다. <b>낮은 흡수는 게으름이 아니라 적합한 설계였습니다.</b> T1을 벗어난 7개는 전부 수산용이었습니다</td></tr>
+<tr><td><b>알벤다졸</b><br><span class="note">29건 · 45%</span></td><td>적응증에 <b>폐충과 간질충</b>이 있습니다. 폐와 간은 장 밖이라 약이 피를 타고 가야 합니다. 그래서 1986년부터 올라갔습니다. 발바진(1990)이 이미 공용매 처방이었는데, 펜벤다졸이 같은 단계에 닿기 <b>33년 전</b>입니다</td></tr>
+<tr><td><b>독시사이클린</b><br><span class="note">47건 · 0%</span></td><td>36건 중 35건이 <b>하이클레이트염</b>입니다. 물에 잘 녹는 염이라 병목 자체가 없습니다. 액제 성상이 <b>"투명한 액"</b>입니다 — 다른 약들은 현탁액이었습니다. 음성 대조군 역할을 정확히 했습니다</td></tr>
+<tr><td><b>사이클로스포린</b><br><span class="note">경구 전부 T8</span></td><td>아토피카 캡슐이 <b>유상 + 계면활성제 + 공계면활성제</b> 세 범주를 다 갖춘 자가유화 제형입니다. 비고에 "마이크로에멀전 연질캡슐제"라고 직접 적혀 있습니다 — 네 약물 중 <b>허가 서류가 제형 기술을 스스로 밝힌 유일한 사례</b>입니다</td></tr>
+</tbody>
+</table>
+
+<h3>처음 가설은 틀렸습니다</h3>
+<p>펜벤다졸만 봤을 때는 <strong>"액제라는 제형이 가용화를 강제한다"</strong>고 봤습니다. 어류는 개체 투약이 안 되니 액제여야 하고, 액제면 녹여야 하니까요.</p>
+<p>알벤다졸을 보고 나서 그것이 <strong>결과였지 원인이 아니었음</strong>을 알았습니다. 순서는 반대입니다. <strong>조직 기생충을 잡아야 하니 흡수가 필요했고 → 그래서 액제를 썼고 → 그래서 가용화를 했습니다.</strong> 적응증이 먼저입니다.</p>
+
+<div class="warn">
+<p style="margin:0"><b>사다리가 적용되지 않는 제형도 있습니다.</b> 사이클로스포린 안연고 3건이 그것입니다. 적응증이 각막 표면이라 흡수가 목표가 아니고, 약이 피로 들어가면 오히려 부작용입니다. 그래서 계면활성제가 없고 점성 기제를 씁니다. <b>사다리는 전신 흡수를 노리는 경구 제형에만 적용됩니다.</b> 주사제와 피부 도포제도 마찬가지입니다 — 이버멕틴 215건에 이것이 섞여 있을 것으로 봅니다.</p>
+</div>
+
+<h3>참고 — 가용화 사다리</h3>
+<p class="note">자체 제작한 분류입니다. 공인 표준이 아닙니다. 숫자가 클수록 어렵고 효과가 큰 쪽입니다.</p>
+
+<div class="ladder">
+<div class="row hi"><span class="t">T8</span><span>지질 기반 자가유화<span class="d"> — 기름·계면활성제를 섞어 몸 안에서 스스로 미세 방울이 되게 함</span></span></div>
+<div class="row"><span class="t">T7</span><span>포접 복합체<span class="d"> — 도넛 모양 분자 속에 약을 끼워 넣음</span></span></div>
+<div class="row"><span class="t">T6</span><span>비정질 고체분산체<span class="d"> — 결정 구조를 풀어 무질서한 상태로 고정</span></span></div>
+<div class="row"><span class="t">T5</span><span>입자 미세화<span class="d"> — 잘게 부숴 표면적을 늘림</span></span></div>
+<div class="brk">특수 공정 경계 — 위로는 전용 설비가 필요합니다</div>
+<div class="row"><span class="t">T4</span><span>공용매<span class="d"> — 물 말고 다른 용매를 섞음</span></span></div>
+<div class="row"><span class="t">T3</span><span>현탁 안정화<span class="d"> — 가라앉지 않게 붙들어 둠</span></span></div>
+<div class="row"><span class="t">T2</span><span>습윤<span class="d"> — 물에 젖기 쉽게 만듦</span></span></div>
+<div class="row"><span class="t">T1</span><span>단순 물리적 혼합<span class="d"> — 아무것도 하지 않고 섞기만 함</span></span></div>
+</div>
+<h2><span class="n">다섯</span>만든 것과 안 만든 것</h2>
+
+<table>
+<thead><tr><th>산출물</th><th>상태</th><th>공개</th></tr></thead>
+<tbody>
+<tr><td><b>펜벤다졸 62개 데이터 뷰어</b><br><span class="note">검색·필터·정렬 가능한 단일 HTML</span></td><td><span class="pill p-ok">완료</span></td><td>GitHub Pages 게시됨<br><span class="note">index에 연결 안 함 — 직접 주소로만</span></td></tr>
+<tr><td><b>커뮤니티용 해설</b><br><span class="note">화학을 모르는 분 전제, "왜"부터</span></td><td><span class="pill p-ok">완료</span></td><td><span class="pill p-todo">미게시</span></td></tr>
+<tr><td><b>전문가용 분석</b><br><span class="note">사다리·판정 기준·배치·한계</span></td><td><span class="pill p-ok">완료</span></td><td><span class="pill p-todo">미게시</span></td></tr>
+<tr><td><b>인계 문서</b></td><td><span class="pill p-ok">완료</span></td><td><span class="pill p-todo">미게시</span></td></tr>
+<tr><td><b>표준 지침서</b></td><td>v0.2 완료<br><span class="pill p-run">v0.3 작업 중</span></td><td><span class="pill p-todo">미게시</span></td></tr>
+<tr><td><b>설계편</b><br><span class="note">프로젝트 최종 산출물</span></td><td><span class="pill p-todo">미착수</span></td><td>—</td></tr>
+<tr><td><b>교차 비교 문서</b><br><span class="note">오늘 나온 2×2를 담을 문서</span></td><td><span class="pill p-todo">없음</span></td><td>—</td></tr>
+</tbody>
+</table>
+
+<div class="warn">
+<p style="margin:0"><b>세 문서에 아직 안 들어간 내용이 있습니다.</b> <b>활성 화학종과 작용 부위</b>를 다룬 절입니다. 펜벤다졸이 몸에서 세 가지로 변하는데, 장 속 기생충에는 <b>변하지 않은 원래 형태</b>가, 장 밖 조직에는 <b>혈중 대사체</b>가 작용합니다. 1차 조사에서 가장 늦게 발견했고 설명력이 가장 컸는데, 인계 문서에만 "2차 최우선"으로 적혀 있고 커뮤니티용·전문가용 어디에도 없습니다.</p>
+</div>
+
+<h2><span class="n">여섯</span>다음에 할 일</h2>
+
+<h3>수집 쪽 (뮤즈)</h3>
+<ol>
+<li><b>사이클로스포린 미확인 4건</b> — 아토펙스·옵티케어·사이크로케어·아토가드. 지금 독립 처방이 사실상 1건뿐이라 결론이 약합니다. <b>아토가드가 자가유화인지가 "분자가 제형을 강제한다"와 "한 회사의 선택이다"를 가릅니다</b></li>
+<li><b>시프로헵타딘 성상 4건</b> — 제형 판정에 필요</li>
+<li><b>독시사이클린 상세 11건</b> — 분모를 36에서 47로 넓히는 일</li>
+<li><b>이버멕틴 215건</b> — 1단계는 목록만(제형 분포 파악), 2단계는 경구만 상세</li>
+<li><b>옥시벤다졸·플루벤다졸·프라지콴텔</b> — 계열 완성</li>
+</ol>
+
+<h3>분석 쪽</h3>
+<ol>
+<li><b>지침서 v0.3</b> — 작업 중. 아래 변경 사항 반영</li>
+<li><b>설계편 신설</b> — 프로젝트의 최종 산출물</li>
+<li><b>활성 화학종 절</b>을 세 문서에 추가</li>
+<li><b>교차 비교 문서</b> 작성 — 오늘 나온 2×2</li>
+<li>미게시 문서들 GitHub 게시</li>
+</ol>
+
+<h3>그 뒤 — 2단계</h3>
+<p>사람용 의약품을 같은 방법으로 조사합니다. 자료원은 식약처 의약품안전나라입니다. <strong>같은 성분이 동물용에서는 T1인데 사람용에서는 T6인 사례</strong>를 찾는 것이 목적입니다. 1단계가 바닥을 보여줬다면 2단계는 천장을 보여줍니다. 둘을 겹쳐야 <strong>무엇이 제형을 올라가게 만드는가</strong>가 드러납니다.</p>
+
+<h2><span class="n">일곱</span>지침서 v0.3에서 바뀌는 것</h2>
+
+<h3>새로 넣는 것</h3>
+<table>
+<thead><tr><th>항목</th><th>계기</th></tr></thead>
+<tbody>
+<tr><td><b>사다리 적용 범위</b><br><span class="note">전신 흡수를 노리는 경구 제형에만 적용. 국소·주사·경피는 사다리 밖</span></td><td>사이클로스포린 안연고 3건</td></tr>
+<tr><td><b>설계편</b><br><span class="note">항암 목적의 역방향 설계 절차</span></td><td>프로젝트 최종 목표</td></tr>
+<tr><td><b>대량 품목 2단계 수집</b><br><span class="note">50건 넘으면 목록 집계 먼저, 상세는 거른 것만</span></td><td>이버멕틴 215건 대비</td></tr>
+<tr><td><b>CSV 품목명을 검색어 원천으로</b><br><span class="note">브랜드명을 추측하지 않는다</span></td><td>사이클로스포린 4건 누락</td></tr>
+</tbody>
+</table>
+
+<h3>고치는 것</h3>
+<table>
+<thead><tr><th>항목</th><th>왜</th></tr></thead>
+<tbody>
+<tr><td><b>T4에 투명액 예외</b></td><td>이미 녹아 있는 약에 들어간 공용매는 가용화제가 아니라 안정화제. 독시사이클린 3건을 잘못 올렸습니다</td></tr>
+<tr><td><b>T5 판정 강화</b></td><td>제조방법에 고압균질화·습식분쇄·나노침전·미분화가 <b>명시된 경우만</b></td></tr>
+<tr><td><b>"모든 약물에서 제조방법이 한 줄" 철회</b></td><td>알벤다졸 3건에 실제 공정이 적혀 있었습니다. 펜벤다졸 하나로 확정한 것이 잘못이었습니다</td></tr>
+<tr><td><b>효능·효과를 필수 필드로</b></td><td>부차 항목으로 뒀다가, 알벤다졸에서 채워진 뒤에야 핵심 변수가 드러났습니다</td></tr>
+<tr><td><b>적응증 요구를 전제 조건으로 승격</b></td><td>용해도 병목과 나란히 맨 앞에서 확인합니다</td></tr>
+</tbody>
+</table>
+
+<h2><span class="n">여덟</span>틀린 것들의 기록</h2>
+
+<p class="note">같은 실수를 반복하지 않으려고 남깁니다. 전부 교정했습니다.</p>
+
+<table>
+<thead><tr><th class="num">#</th><th>무엇이 틀렸나</th><th>교훈</th></tr></thead>
+<tbody>
+<tr><td class="num">1</td><td>펜벤다졸을 BCS Class II로 단정 — 알벤다졸 자료에서 외삽했습니다</td><td>물성은 그 약물의 1차 자료로만</td></tr>
+<tr><td class="num">2</td><td>"지방은 무관하다" — 개 실험의 시험 범위를 떼고 일반화. 사람 알벤다졸은 정반대입니다</td><td>범위 조건을 떼지 않는다</td></tr>
+<tr><td class="num">3</td><td>T 번호 체계를 중간에 바꾸고 요약만 안 고쳐 한 칸씩 어긋남</td><td>체계 변경 시 전 문서 검색</td></tr>
+<tr><td class="num">4</td><td>"빈 칸 = 특허 자리" — 문헌 확인 전에 추정. 실제로는 2024~2026년에 선행기술이 쌓이는 중이었습니다</td><td>빈 칸은 판별 대상이지 결론이 아니다</td></tr>
+<tr><td class="num">5</td><td>활성 화학종과 작용 부위를 조사 후반에야 확인 — 가장 설명력 큰 항목인데 가장 늦게 봤습니다</td><td>배치 전에 확인한다</td></tr>
+<tr><td class="num">6</td><td>"모든 약물에서 제조방법이 한 줄"을 1개 약물로 확정</td><td>한 사례로 [확정] 달지 않는다</td></tr>
+<tr><td class="num">7</td><td>T4 판정에서 성상을 안 봄 — 이미 녹아 있는 약의 공용매를 가용화제로 오판</td><td>부형제만 보지 말고 성상을 본다</td></tr>
+<tr><td class="num">8</td><td>분모를 정합성 확인 없이 사용 — 37건이라 보고했는데 실제는 36건이었습니다</td><td>중복·제외 정리를 먼저</td></tr>
+</tbody>
+</table>
+
+<footer>
+<p>용도변경 약물 제형 조사 — 1단계 동물용의약품 · 2026-12-22 기준 임시 현황판</p>
+<p>이 문서는 작업 진행 상황을 정리한 내부 문서이며, 어떤 제품의 사용도 권하지 않습니다. 여기 나오는 제품은 전부 <b>동물용</b>이고 사람에게 쓰도록 허가된 것이 아닙니다.</p>
+</footer>
+</div>
+</body>
+</html>

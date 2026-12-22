@@ -1,0 +1,1563 @@
+{
+  "drug_ko": "독시사이클린",
+  "drug_en": "Doxycycline",
+  "source": "KAHPA 제품명 검색",
+  "collected_at": "2026-12-22",
+  "status": "독시 검색 47건 페이지 확인 완료. 대한뉴팜 동명 2건 상세 미확인, 독스 관련 후보 미확인, 대부분 efficacy 미수집",
+  "method": {
+    "search_terms": [
+      {
+        "term": "독시사이클린",
+        "result_count": 10
+      },
+      {
+        "term": "독시",
+        "result_count": 47
+      },
+      {
+        "term": "독스",
+        "result_count": 105,
+        "note": "대부분 무관 제품, 관련 후보 약 11"
+      }
+    ],
+    "limitation": "제품명에 검색어가 없는 제품은 놓칠 수 있음. 초기 후보 목록 일부는 재검색에서 확인되지 않아 페이지별 방식으로 전환"
+  },
+  "products": [
+    {
+      "product_name": "수산용 독시린",
+      "product_name_en": null,
+      "product_number": "000014-N-0109",
+      "company": "(주)성원",
+      "company_url": null,
+      "license_date": "2006-04-28",
+      "cancellation_date": null,
+      "license_type": "수산용",
+      "dosage_form": "산제",
+      "appearance": "연한 황색의 분말",
+      "ingredient_basis": "본제 1kg 중",
+      "ingredients": [
+        {
+          "name": "독시사이클린하이클레이트(역가)",
+          "amount": 100,
+          "unit": "GM"
+        },
+        {
+          "name": "유당",
+          "amount": "적량",
+          "unit": null
+        }
+      ],
+      "contains_target_ingredient": true,
+      "is_combination": false,
+      "other_actives": [],
+      "efficacy": null,
+      "dosage": null,
+      "target_animals": [],
+      "packaging": null,
+      "storage": null,
+      "precautions": null,
+      "withdrawal_period": "20일",
+      "manufacturing_method": "동물용의약품공정서 산제제법에 따라 제조한다.",
+      "field_completeness": "efficacy/dosage 등 미수집 (null), 일부 허가일자 미기록"
+    },
+    {
+      "product_name": "메가 독시 500 산(독시사이클린 하이클레이트)(수출용)",
+      "product_number": "000091-N-0120",
+      "company": "(주)참신홀딩스",
+      "license_date": "2025-10-13",
+      "license_type": "수출용",
+      "notes": "1kg 중 독시사이클린하이클레이트수화물 500g, 포도당 적량"
+    },
+    {
+      "product_name": "독시 50% 수용산(독시사이클린하이클레이트수화물)(수출용)",
+      "product_number": "000021-N-0278",
+      "company": "(주)중앙바이오텍",
+      "license_date": "2025-12-01",
+      "license_type": "수출용",
+      "notes": "1kg 중 독시사이클린하이클레이트수화물 500g, 유당수화물·포도당 적량"
+    },
+    {
+      "product_name": "수산용 독시 200",
+      "product_number": "000003-N-0160",
+      "company": "대한뉴팜(주)",
+      "license_date": "2021-11-04",
+      "notes": "원료 표 행 없음, 제조방법 공란. 넙치·조피볼락·뱀장어"
+    },
+    {
+      "product_name": "메가 독시 500 산",
+      "product_number": "000003-N-0158",
+      "company": "대한뉴팜(주)",
+      "license_date": "2020-06-17",
+      "notes": "동명 제품과 혼동해 상세 미확인, 재확인 필요",
+      "detail_complete": false
+    },
+    {
+      "product_name": "독시 50% 수용산",
+      "product_number": "000003-N-0156",
+      "company": "대한뉴팜(주)",
+      "license_date": "2020-06-17",
+      "notes": "동명 제품과 혼동해 상세 미확인, 재확인 필요",
+      "detail_complete": false
+    },
+    {
+      "product_name": "애드독시겐타수용산(수출용)",
+      "product_number": "000118-N-0049",
+      "company": "(주)애드바이오텍",
+      "license_date": "2020-06-17",
+      "license_type": "수출용",
+      "notes": "겐타마이신 200g + 독시사이클린하이클레이트 200g/kg, 포도당 적량. 복합제"
+    },
+    {
+      "product_name": "한풍독시클린200액",
+      "product_number": "000110-N-0021",
+      "company": "(주)한풍산업",
+      "license_date": "2019-06-25",
+      "notes": "1L 중 독시사이클린하이클레이트 200g, 프로필렌글리콜·시트르산·정제수 적량"
+    },
+    {
+      "product_name": "네오독시 산제",
+      "product_number": "000022-N-0102",
+      "company": "(주)삼양애니팜",
+      "license_date": "2018-08-03",
+      "notes": "독시사이클린하이클레이트 100g + 네오마이신황산염 100g/kg, 무수포도당 적량. 복합제"
+    },
+    {
+      "product_name": "한동 독시 20",
+      "product_number": "000016-N-0059",
+      "company": "(주)한동",
+      "license_date": "2018-07-20",
+      "notes": "독시사이클린하이클레이트 200g/kg, 무수포도당 적량"
+    },
+    {
+      "product_name": "슈퍼독시50산",
+      "product_number": "000006-N-0041",
+      "company": "(주)코미팜",
+      "license_date": "2018-02-22",
+      "notes": "독시사이클린하이클레이트 500g/kg, 무수포도당 적량"
+    },
+    {
+      "product_name": "독시-ONE",
+      "product_number": "000034-N-0157",
+      "company": "한국썸벧(주)",
+      "license_date": "2007-05-01",
+      "notes": "1L 중 독시사이클린하이클레이트수화물 100g, 시트르산·프로필렌글리콜·정제수 적량"
+    },
+    {
+      "product_name": "독시클린",
+      "product_name_en": null,
+      "product_number": "000022-N-0092",
+      "company": "(주)퓨오바이더스",
+      "company_url": null,
+      "license_date": "2004-04-02",
+      "cancellation_date": null,
+      "license_type": "일반",
+      "dosage_form": "액제",
+      "appearance": "황갈색의 투명한 액",
+      "ingredient_basis": "본제 1L 중",
+      "ingredients": [
+        {
+          "name": "독시사이클린하이클레이트수화물",
+          "amount": 100,
+          "unit": "GM"
+        },
+        {
+          "name": "구연산",
+          "amount": 10,
+          "unit": "GM"
+        },
+        {
+          "name": "프로필렌글리콜",
+          "amount": 300,
+          "unit": "GM"
+        },
+        {
+          "name": "정제수 등",
+          "amount": "적량",
+          "unit": null
+        }
+      ],
+      "contains_target_ingredient": true,
+      "is_combination": false,
+      "other_actives": [],
+      "efficacy": null,
+      "dosage": null,
+      "target_animals": [],
+      "packaging": null,
+      "storage": null,
+      "precautions": null,
+      "withdrawal_period": "돼지 7일, 닭 7일",
+      "manufacturing_method": "대한약전 제제총칙 중 액제제법에 따라 제조한다.",
+      "field_completeness": "efficacy/dosage/packaging/storage/precautions 미수집 (null)"
+    },
+    {
+      "product_name": "독시참(수출용)",
+      "product_name_en": null,
+      "product_number": "000091-N-0098",
+      "company": "(주)참신홀딩스",
+      "company_url": null,
+      "license_date": "2014-05-26",
+      "cancellation_date": null,
+      "license_type": "수출용",
+      "dosage_form": "산제",
+      "appearance": "흰색의 가루",
+      "ingredient_basis": "본제 1kg 중",
+      "ingredients": [
+        {
+          "name": "독시사이클린하이클레이트수화물",
+          "amount": 300,
+          "unit": "GM"
+        },
+        {
+          "name": "포도당 등",
+          "amount": "적량",
+          "unit": null
+        }
+      ],
+      "contains_target_ingredient": true,
+      "is_combination": false,
+      "other_actives": [],
+      "efficacy": null,
+      "dosage": null,
+      "target_animals": [],
+      "packaging": null,
+      "storage": null,
+      "precautions": null,
+      "withdrawal_period": "돼지 7일, 닭 7일",
+      "manufacturing_method": "대한민국약전 제제총칙 중 산제제법에 따라 제조한다.",
+      "field_completeness": "efficacy/dosage/packaging/storage/precautions 미수집 (null)"
+    },
+    {
+      "product_name": "수산용참신독시린",
+      "product_name_en": null,
+      "product_number": "000091-N-0006",
+      "company": "(주)참신홀딩스",
+      "company_url": null,
+      "license_date": "1997-12-05",
+      "cancellation_date": null,
+      "license_type": "수산용",
+      "dosage_form": "산제",
+      "appearance": "백색의 가루",
+      "ingredient_basis": "본제 1kg 중",
+      "ingredients": [
+        {
+          "name": "독시사이클린하이클레이트수화물",
+          "amount": 100,
+          "unit": "GM"
+        },
+        {
+          "name": "포도당 등",
+          "amount": "적량",
+          "unit": null
+        }
+      ],
+      "contains_target_ingredient": true,
+      "is_combination": false,
+      "other_actives": [],
+      "efficacy": null,
+      "dosage": null,
+      "target_animals": [],
+      "packaging": null,
+      "storage": null,
+      "precautions": null,
+      "withdrawal_period": "방어 20일",
+      "manufacturing_method": "대한민국약전 제제총칙 중 산제제법에 따라 제조한다.",
+      "field_completeness": "efficacy/dosage/packaging/storage/precautions 미수집 (null)"
+    },
+    {
+      "product_name": "독시솔-500 수용산(독시사이클린) (수출용)",
+      "product_name_en": null,
+      "product_number": "000009-N-0139",
+      "company": "(주)진우약품",
+      "company_url": null,
+      "license_date": "2024-12-13",
+      "cancellation_date": null,
+      "license_type": "수출용",
+      "dosage_form": "산제",
+      "appearance": "흰색 내지 미황색의 가루",
+      "ingredient_basis": "본제 1kg 중",
+      "ingredients": [
+        {
+          "name": "독시사이클린하이클레이트수화물",
+          "amount": 500,
+          "unit": "GM"
+        },
+        {
+          "name": "포도당 등",
+          "amount": "적량",
+          "unit": null
+        }
+      ],
+      "contains_target_ingredient": true,
+      "is_combination": false,
+      "other_actives": [],
+      "efficacy": null,
+      "dosage": null,
+      "target_animals": [],
+      "packaging": null,
+      "storage": null,
+      "precautions": null,
+      "withdrawal_period": "닭 5일, 칠면조 12일, 송아지 7일",
+      "manufacturing_method": "동물용의약품공정서 제제총칙 중 산제제법에 따라 제조한다.",
+      "field_completeness": "efficacy/dosage/packaging/storage/precautions 미수집 (null)"
+    },
+    {
+      "product_name": "푸른바다 독시신",
+      "product_name_en": null,
+      "product_number": "000036-F-0007",
+      "company": "(주)제이비바이오팜",
+      "company_url": null,
+      "license_date": "1998-01-19",
+      "cancellation_date": null,
+      "license_type": "수산용",
+      "dosage_form": "산제",
+      "appearance": "황색 내지 담황색의 가루",
+      "ingredient_basis": "본제 1kg 중",
+      "ingredients": [
+        {
+          "name": "독시사이클린염산염",
+          "amount": 200,
+          "unit": "GM"
+        },
+        {
+          "name": "포도당",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "유당 등",
+          "amount": "적량",
+          "unit": null
+        }
+      ],
+      "contains_target_ingredient": true,
+      "is_combination": false,
+      "other_actives": [],
+      "efficacy": null,
+      "dosage": null,
+      "target_animals": [],
+      "packaging": null,
+      "storage": null,
+      "precautions": null,
+      "withdrawal_period": "방어 20일",
+      "manufacturing_method": "대한약전 제제총칙 중 산제제법에 따라 제조한다.",
+      "field_completeness": "efficacy/dosage/packaging/storage/precautions 미수집 (null)"
+    },
+    {
+      "product_name": "이화 독시 500 수용산 (수출용)",
+      "product_name_en": null,
+      "product_number": "000018-N-0197",
+      "company": "(주)이화팜텍",
+      "company_url": null,
+      "license_date": "2023-09-19",
+      "cancellation_date": null,
+      "license_type": "수출용",
+      "dosage_form": "산제",
+      "appearance": "황백색 내지 황색의 분말",
+      "ingredient_basis": "본제 1kg 중",
+      "ingredients": [
+        {
+          "name": "독시사이클린하이클레이트수화물",
+          "amount": 500,
+          "unit": "GM"
+        },
+        {
+          "name": "포도당",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "유당 등",
+          "amount": "적량",
+          "unit": null
+        }
+      ],
+      "contains_target_ingredient": true,
+      "is_combination": false,
+      "other_actives": [],
+      "efficacy": null,
+      "dosage": null,
+      "target_animals": [],
+      "packaging": null,
+      "storage": null,
+      "precautions": null,
+      "withdrawal_period": "가금 7일, 돼지 8일, 송아지·양·염소 14일",
+      "manufacturing_method": "동물용의약품공정서 제제총칙 중 산제제법에 따라 제조한다.",
+      "field_completeness": "efficacy/dosage/packaging/storage/precautions 미수집 (null)"
+    },
+    {
+      "product_name": "아쿠아 하이독시",
+      "product_name_en": null,
+      "product_number": "000018-N-0080",
+      "company": "(주)이화팜텍",
+      "company_url": null,
+      "license_date": "2001-06-09",
+      "cancellation_date": null,
+      "license_type": "수산용",
+      "dosage_form": "산제",
+      "appearance": "황백색 내지 황색의 가루",
+      "ingredient_basis": "본제 1kg 중",
+      "ingredients": [
+        {
+          "name": "독시사이클린하이클레이트수화물",
+          "amount": 100,
+          "unit": "GM"
+        },
+        {
+          "name": "포도당",
+          "amount": "적량",
+          "unit": null
+        },
+        {
+          "name": "유당 등",
+          "amount": "적량",
+          "unit": null
+        }
+      ],
+      "contains_target_ingredient": true,
+      "is_combination": false,
+      "other_actives": [],
+      "efficacy": null,
+      "dosage": null,
+      "target_animals": [],
+      "packaging": null,
+      "storage": null,
+      "precautions": null,
+      "withdrawal_period": "방어 20일",
+      "manufacturing_method": "동물용의약품공정서 제제총칙 중 산제제법에 따라 제조한다.",
+      "field_completeness": "efficacy/dosage/packaging/storage/precautions 미수집 (null)"
+    },
+    {
+      "product_name": "사이언스 독시사이클린 정",
+      "product_name_en": null,
+      "product_number": "000115-N-0120",
+      "company": "(주)이엘티사이언스",
+      "company_url": null,
+      "license_date": "2007-03-28",
+      "cancellation_date": null,
+      "license_type": "일반",
+      "dosage_form": "정제",
+      "appearance": "분할선이 있는 황색의 장방형 정제",
+      "ingredient_basis": "본제 1kg 중 (페이지 표기)",
+      "ingredients": [
+        {
+          "name": "독시사이클린하이클레이트수화물",
+          "amount": 100,
+          "unit": "GM"
+        },
+        {
+          "name": "포도당 등",
+          "amount": "적량",
+          "unit": null
+        }
+      ],
+      "contains_target_ingredient": true,
+      "is_combination": false,
+      "other_actives": [],
+      "efficacy": null,
+      "dosage": null,
+      "target_animals": [],
+      "packaging": null,
+      "storage": null,
+      "precautions": null,
+      "withdrawal_period": "소 10일, 돼지 7일",
+      "manufacturing_method": "동물용의약품공정서 제제총칙 중 정제제법에 따라 제조한다.",
+      "field_completeness": "efficacy/dosage/packaging/storage/precautions 미수집 (null)"
+    },
+    {
+      "product_name": "독시티아",
+      "product_name_en": null,
+      "product_number": "000115-N-0117",
+      "company": "(주)이엘티사이언스",
+      "company_url": null,
+      "license_date": "2007-01-02",
+      "cancellation_date": null,
+      "license_type": "일반",
+      "dosage_form": "산제",
+      "appearance": "연황색내지황색의가루",
+      "ingredient_basis": "본제 1kg 중",
+      "ingredients": [
+        {
+          "name": "독시사이클린하이클레이트수화물",
+          "amount": 100,
+          "unit": "GM"
+        },
+        {
+          "name": "티아물린히드로겐푸마레이트",
+          "amount": 33,
+          "unit": "GM"
+        },
+        {
+          "name": "구아이페네신",
+          "amount": 70,
+          "unit": "GM"
+        },
+        {
+          "name": "아스코르브산",
+          "amount": 40,
+          "unit": "GM"
+        },
+        {
+          "name": "백당 등",
+          "amount": "적량",
+          "unit": null
+        }
+      ],
+      "contains_target_ingredient": true,
+      "is_combination": true,
+      "other_actives": [
+        "티아물린히드로겐푸마레이트",
+        "구아이페네신",
+        "아스코르브산"
+      ],
+      "efficacy": null,
+      "dosage": null,
+      "target_animals": [],
+      "packaging": null,
+      "storage": null,
+      "precautions": null,
+      "withdrawal_period": "돼지·닭 7일, 산란계 사용금지",
+      "manufacturing_method": "대한약전제제총칙중산제제법에따라제조한다.",
+      "field_completeness": "efficacy/dosage/packaging/storage/precautions 미수집 (null)"
+    },
+    {
+      "product_name": "독시 수용산 500g(독시사이클린 하이클레이트, 수출용)",
+      "product_name_en": null,
+      "product_number": "000020-N-0247",
+      "company": "(주)이글벳",
+      "company_url": null,
+      "license_date": "2016-03-21",
+      "cancellation_date": null,
+      "license_type": "수출용",
+      "dosage_form": "산제",
+      "appearance": "흰색의 가루",
+      "ingredient_basis": "본제 1kg 중",
+      "ingredients": [
+        {
+          "name": "독시사이클린하이클레이트수화물",
+          "amount": 500,
+          "unit": "GM"
+        },
+        {
+          "name": "유당 등",
+          "amount": "적량",
+          "unit": null
+        }
+      ],
+      "contains_target_ingredient": true,
+      "is_combination": false,
+      "other_actives": [],
+      "efficacy": null,
+      "dosage": null,
+      "target_animals": [],
+      "packaging": null,
+      "storage": null,
+      "precautions": null,
+      "withdrawal_period": "닭 10일, 돼지 10일, 송아지 14일",
+      "manufacturing_method": "대한약전 제제총칙 중 산제제법에 따라 제조한다.",
+      "field_completeness": "efficacy/dosage/packaging/storage/precautions 미수집 (null)"
+    },
+    {
+      "product_name": "독시 300 수용산(수출용)",
+      "product_name_en": null,
+      "product_number": "000020-N-0214",
+      "company": "(주)이글벳",
+      "company_url": null,
+      "license_date": "2022-04-08",
+      "cancellation_date": null,
+      "license_type": "수출용",
+      "dosage_form": "산제",
+      "appearance": "황색의 분말, 물에 녹이면 황색의 투명한 액",
+      "ingredient_basis": "본제 1kg 중",
+      "ingredients": [
+        {
+          "name": "독시사이클린하이클레이트(역가)",
+          "amount": 300,
+          "unit": "g"
+        },
+        {
+          "name": "구연산",
+          "amount": 10,
+          "unit": "g"
+        },
+        {
+          "name": "포도당",
+          "amount": 690,
+          "unit": "g"
+        }
+      ],
+      "contains_target_ingredient": true,
+      "is_combination": false,
+      "other_actives": [],
+      "efficacy": null,
+      "dosage": null,
+      "target_animals": [],
+      "packaging": null,
+      "storage": null,
+      "precautions": null,
+      "withdrawal_period": "닭·돼지 7일",
+      "manufacturing_method": "독시사이클린하이클레이트, 구연산, 포도당을 정확히 칭량한 후 혼합기에 넣고 30분 이상 균질하게 혼합한 후 미세분말로 하여 충진, 포장한다.",
+      "field_completeness": "efficacy/dosage/packaging/storage/precautions 미수집 (null)"
+    },
+    {
+      "product_name": "독시 200 수용산(수출용)",
+      "product_name_en": null,
+      "product_number": "000020-N-0213",
+      "company": "(주)이글벳",
+      "company_url": null,
+      "license_date": "2010-03-02",
+      "cancellation_date": null,
+      "license_type": "수출용",
+      "dosage_form": "산제",
+      "appearance": "황색의 분말",
+      "ingredient_basis": "본제 1kg 중",
+      "ingredients": [
+        {
+          "name": "독시사이클린하이클레이트",
+          "amount": 200,
+          "unit": "GM"
+        },
+        {
+          "name": "분말, 결정포도당",
+          "amount": "적량",
+          "unit": null
+        }
+      ],
+      "contains_target_ingredient": true,
+      "is_combination": false,
+      "other_actives": [],
+      "efficacy": null,
+      "dosage": null,
+      "target_animals": [],
+      "packaging": null,
+      "storage": null,
+      "precautions": null,
+      "withdrawal_period": "닭·돼지 10일, 송아지 14일",
+      "manufacturing_method": "동물용의약품공정서 제제총칙 중 산제 제법에 따라 제조한다.",
+      "field_completeness": "efficacy/dosage/packaging/storage/precautions 미수집 (null)"
+    },
+    {
+      "product_name": "유니 파워독시 200액",
+      "product_name_en": null,
+      "product_number": "000037-N-0199",
+      "company": "(주)유니바이오테크",
+      "company_url": null,
+      "license_date": "2019-09-03",
+      "cancellation_date": null,
+      "license_type": "일반",
+      "dosage_form": "액제",
+      "appearance": "황색내지 황갈색의 투명한 액제",
+      "ingredient_basis": "본제 1000ml 중",
+      "ingredients": [
+        {
+          "name": "독시사이클린하이클레이트(역가)",
+          "amount": 200,
+          "unit": "g"
+        },
+        {
+          "name": "프로필렌글리콜",
+          "amount": 100,
+          "unit": "ml"
+        },
+        {
+          "name": "폴리소르베이트 80",
+          "amount": 50,
+          "unit": "ml"
+        },
+        {
+          "name": "정제수",
+          "amount": "적량",
+          "unit": "ml"
+        }
+      ],
+      "contains_target_ingredient": true,
+      "is_combination": false,
+      "other_actives": [],
+      "efficacy": null,
+      "dosage": null,
+      "target_animals": [],
+      "packaging": null,
+      "storage": null,
+      "precautions": null,
+      "withdrawal_period": "돼지·닭 7일",
+      "manufacturing_method": "1. 제조용기에 정제수를 넣고 프로필렌글리콜과 폴리소르베이트 80을 넣은 후 교반한다. 2. 1항의 용액에 독시사이클린하이클레이트를 넣고 완전히 용해될 때까지 교반한다. 3. 2항의 용액에 정제수를 가하여 전량을 1000 ml로 맞추고 균질하게 교반한 후 여과하여 충진, 포장한다.",
+      "field_completeness": "efficacy/dosage/packaging/storage/precautions 미수집 (null)"
+    },
+    {
+      "product_name": "GD-독시",
+      "product_name_en": null,
+      "product_number": "000002-N-0093",
+      "company": "(주)우성양행",
+      "company_url": null,
+      "license_date": "2001-09-26",
+      "cancellation_date": null,
+      "license_type": "일반",
+      "dosage_form": "액제",
+      "appearance": "황색의 투명한 액",
+      "ingredient_basis": "본제 1L 중",
+      "ingredients": [
+        {
+          "name": "독시사이클린하이클레이트(역가)",
+          "amount": 100,
+          "unit": "g"
+        },
+        {
+          "name": "프로필렌글리콜",
+          "amount": 400,
+          "unit": "ml"
+        },
+        {
+          "name": "정제수",
+          "amount": "적량",
+          "unit": "ml"
+        }
+      ],
+      "contains_target_ingredient": true,
+      "is_combination": false,
+      "other_actives": [],
+      "efficacy": null,
+      "dosage": null,
+      "target_animals": [],
+      "packaging": null,
+      "storage": null,
+      "precautions": null,
+      "withdrawal_period": "닭·돼지 7일",
+      "manufacturing_method": "가. 정제수에 프로필렌글리콜을 넣고 교반한다. 나. 가항의 용액에 독시사이클린하이클레이트를 넣고 완전히 용해될 때까지 교반한다. 다. 나항의 용액에 정제수를 가하여 전량을 1L로 맞추고 균질하게 교반한다. 라. 다항의 용액을 여과하여 충진, 포장한다.",
+      "field_completeness": "efficacy/dosage/packaging/storage/precautions 미수집 (null)"
+    },
+    {
+      "product_name": "독시돈액",
+      "product_name_en": null,
+      "product_number": "000029-N-0164",
+      "company": "(주)에스에프",
+      "company_url": null,
+      "license_date": "2008-04-08",
+      "cancellation_date": null,
+      "license_type": "일반",
+      "dosage_form": "액제",
+      "appearance": "미황색 내지 황갈색의 액",
+      "ingredient_basis": "본제 1L 중",
+      "ingredients": [
+        {
+          "name": "독시싸이클린하이클레이트",
+          "amount": 100,
+          "unit": "GM"
+        },
+        {
+          "name": "브롬헥신염산염",
+          "amount": 10,
+          "unit": "GM"
+        },
+        {
+          "name": "부형제",
+          "amount": "적량",
+          "unit": null
+        }
+      ],
+      "contains_target_ingredient": true,
+      "is_combination": true,
+      "other_actives": [
+        "브롬헥신염산염"
+      ],
+      "efficacy": null,
+      "dosage": null,
+      "target_animals": [],
+      "packaging": null,
+      "storage": null,
+      "precautions": null,
+      "withdrawal_period": "닭 7일",
+      "manufacturing_method": "동물용의약품공정서 제제총칙 중 액제 제법에 따라 제조한다.",
+      "field_completeness": "efficacy/dosage/packaging/storage/precautions 미수집 (null)"
+    },
+    {
+      "product_name": "독시돈",
+      "product_name_en": null,
+      "product_number": "000029-N-0131",
+      "company": "(주)에스에프",
+      "company_url": null,
+      "license_date": "2000-03-10",
+      "cancellation_date": null,
+      "license_type": "일반",
+      "dosage_form": "산제",
+      "appearance": "미황색의 분말",
+      "ingredient_basis": "본제 1kg 중",
+      "ingredients": [
+        {
+          "name": "독시사이클린하이클레이트(역가)",
+          "amount": 50,
+          "unit": "GM"
+        },
+        {
+          "name": "염화콜린",
+          "amount": 100,
+          "unit": "GM"
+        },
+        {
+          "name": "부형제",
+          "amount": "적량",
+          "unit": null
+        }
+      ],
+      "contains_target_ingredient": true,
+      "is_combination": true,
+      "other_actives": [
+        "염화콜린"
+      ],
+      "efficacy": null,
+      "dosage": null,
+      "target_animals": [],
+      "packaging": null,
+      "storage": null,
+      "precautions": null,
+      "withdrawal_period": "닭 7일",
+      "manufacturing_method": "동물용의약품공정서 제제총칙 중 산제 제법에 따라 제조한다.",
+      "field_completeness": "efficacy/dosage/packaging/storage/precautions 미수집 (null)"
+    },
+    {
+      "product_name": "애드독시수용산500g(독시사이클린, 수출용)",
+      "product_name_en": null,
+      "product_number": "000118-N-0033",
+      "company": "(주)애드바이오텍",
+      "company_url": null,
+      "license_date": "2020-09-15",
+      "cancellation_date": null,
+      "license_type": "수출용",
+      "dosage_form": "산제",
+      "appearance": "황색의 분말, 물에 녹이면 황색의 투명한 액",
+      "ingredient_basis": "본제 1kg 중",
+      "ingredients": [
+        {
+          "name": "독시사이클린하이클레이트(역가)",
+          "amount": 500,
+          "unit": "g"
+        },
+        {
+          "name": "구연산",
+          "amount": 10,
+          "unit": "g"
+        },
+        {
+          "name": "포도당",
+          "amount": 490,
+          "unit": "g"
+        }
+      ],
+      "contains_target_ingredient": true,
+      "is_combination": false,
+      "other_actives": [],
+      "efficacy": null,
+      "dosage": null,
+      "target_animals": [],
+      "packaging": null,
+      "storage": null,
+      "precautions": null,
+      "withdrawal_period": "닭·돼지 7일",
+      "manufacturing_method": "전성분을 정확히 칭량한 후 혼합기에 넣고 30분 이상 균질하게 혼합한 후 미세분말로 하여 충진, 포장한다.",
+      "field_completeness": "efficacy/dosage/packaging/storage/precautions 미수집 (null)"
+    },
+    {
+      "product_name": "수산용 독시린 200",
+      "product_name_en": null,
+      "product_number": "000014-F-0005",
+      "company": "(주)성원",
+      "company_url": null,
+      "license_date": "2017-04-12",
+      "cancellation_date": null,
+      "license_type": "수산용",
+      "dosage_form": "산제",
+      "appearance": "황색의 분말, 물에 녹이면 황색의 투명한 액",
+      "ingredient_basis": "본제 1kg 중",
+      "ingredients": [
+        {
+          "name": "독시사이클린하이클레이트(역가)",
+          "amount": 200,
+          "unit": "g"
+        },
+        {
+          "name": "구연산",
+          "amount": 10,
+          "unit": "g"
+        },
+        {
+          "name": "포도당",
+          "amount": 790,
+          "unit": "g"
+        }
+      ],
+      "contains_target_ingredient": true,
+      "is_combination": false,
+      "other_actives": [],
+      "efficacy": null,
+      "dosage": null,
+      "target_animals": [],
+      "packaging": null,
+      "storage": null,
+      "precautions": null,
+      "withdrawal_period": "방어 20일",
+      "manufacturing_method": "상기 처방의 각 성분을 정확히 칭량한 후 혼합기에 넣고 30분 이상 균질하게 혼합한 후 미세분말로 하여 충진, 포장한다.",
+      "field_completeness": "efficacy/dosage/packaging/storage/precautions 미수집 (null)"
+    },
+    {
+      "product_name": "독시린 500(수출용)",
+      "product_name_en": null,
+      "product_number": "000014-N-0204",
+      "company": "(주)성원",
+      "company_url": null,
+      "license_date": "2021-11-25",
+      "cancellation_date": null,
+      "license_type": "수출용",
+      "dosage_form": "산제",
+      "appearance": "황색의 분말, 물에 녹이면 황색의 투명한 액",
+      "ingredient_basis": "본제 1kg 중",
+      "ingredients": [
+        {
+          "name": "독시사이클린하이클레이트(역가)",
+          "amount": 500,
+          "unit": "g"
+        },
+        {
+          "name": "구연산",
+          "amount": 10,
+          "unit": "g"
+        },
+        {
+          "name": "포도당",
+          "amount": 490,
+          "unit": "g"
+        }
+      ],
+      "contains_target_ingredient": true,
+      "is_combination": false,
+      "other_actives": [],
+      "efficacy": null,
+      "dosage": null,
+      "target_animals": [],
+      "packaging": null,
+      "storage": null,
+      "precautions": null,
+      "withdrawal_period": "닭·돼지 7일",
+      "manufacturing_method": "상기 처방의 각 성분을 정확히 칭량한 후 혼합기에 넣고 30분 이상 균질하게 혼합한 후 미세분말로 하여 충진, 포장한다.",
+      "field_completeness": "efficacy/dosage/packaging/storage/precautions 미수집 (null)"
+    },
+    {
+      "product_name": "독시린",
+      "product_name_en": null,
+      "product_number": "000014-N-0048",
+      "company": "(주)성원",
+      "company_url": null,
+      "license_date": "2001-07-26",
+      "cancellation_date": null,
+      "license_type": "일반",
+      "dosage_form": "산제",
+      "appearance": "연한 황색의 분말",
+      "ingredient_basis": "본제 1kg 중",
+      "ingredients": [
+        {
+          "name": "독시사이클린하이클레이트(역가)",
+          "amount": 100,
+          "unit": "GM"
+        },
+        {
+          "name": "유당",
+          "amount": "적량",
+          "unit": null
+        }
+      ],
+      "contains_target_ingredient": true,
+      "is_combination": false,
+      "other_actives": [],
+      "efficacy": null,
+      "dosage": null,
+      "target_animals": [],
+      "packaging": null,
+      "storage": null,
+      "precautions": null,
+      "withdrawal_period": "10일",
+      "manufacturing_method": "동물용의약품공정서 산제제법에 따라 제조한다.",
+      "field_completeness": "efficacy/dosage 등 미수집 (null), 일부 허가일자 미기록"
+    },
+    {
+      "product_name": "독시아쿠아",
+      "product_name_en": null,
+      "product_number": "000016-N-0146",
+      "company": "(주)삼우메디안",
+      "company_url": null,
+      "license_date": "2006-11-02",
+      "cancellation_date": null,
+      "license_type": "수산용",
+      "dosage_form": "산제",
+      "appearance": "미황색의 분말제",
+      "ingredient_basis": "본제 1kg 중",
+      "ingredients": [
+        {
+          "name": "독시사이클린하이클레이트(역가)",
+          "amount": 100,
+          "unit": "GM"
+        },
+        {
+          "name": "유당",
+          "amount": "적량",
+          "unit": null
+        }
+      ],
+      "contains_target_ingredient": true,
+      "is_combination": false,
+      "other_actives": [],
+      "efficacy": null,
+      "dosage": null,
+      "target_animals": [],
+      "packaging": null,
+      "storage": null,
+      "precautions": null,
+      "withdrawal_period": "20일",
+      "manufacturing_method": "동물용의약품공정서 산제제법에 따라 제조한다.",
+      "field_completeness": "efficacy/dosage 등 미수집 (null), 일부 허가일자 미기록"
+    },
+    {
+      "product_name": "독시벳 200 수용산(수출용)",
+      "product_name_en": null,
+      "product_number": "000010-N-0246",
+      "company": "(주)삼양애니팜",
+      "company_url": null,
+      "license_date": "2009-07-24",
+      "cancellation_date": null,
+      "license_type": "수출용",
+      "dosage_form": "산제",
+      "appearance": "미황갈색의 분말",
+      "ingredient_basis": "본제 1kg 중",
+      "ingredients": [
+        {
+          "name": "독시사이클린하이클레이트(역가)",
+          "amount": 200,
+          "unit": "GM"
+        },
+        {
+          "name": "포도당·유당수화물 적량",
+          "amount": "적량",
+          "unit": null
+        }
+      ],
+      "contains_target_ingredient": true,
+      "is_combination": false,
+      "other_actives": [],
+      "efficacy": null,
+      "dosage": null,
+      "target_animals": [],
+      "packaging": null,
+      "storage": null,
+      "precautions": null,
+      "withdrawal_period": "10일",
+      "manufacturing_method": "동물용의약품공정서 산제제법에 따라 제조한다.",
+      "field_completeness": "efficacy/dosage 등 미수집 (null), 일부 허가일자 미기록"
+    },
+    {
+      "product_name": "수산용 독시벨",
+      "product_name_en": null,
+      "product_number": "000010-N-0136",
+      "company": "(주)삼양애니팜",
+      "company_url": null,
+      "license_date": null,
+      "cancellation_date": null,
+      "license_type": "수산용",
+      "dosage_form": "산제",
+      "appearance": "미황색의 분말",
+      "ingredient_basis": "본제 1kg 중",
+      "ingredients": [
+        {
+          "name": "독시사이클린하이클레이트(역가)",
+          "amount": 100,
+          "unit": "GM"
+        },
+        {
+          "name": "유당수화물 적량",
+          "amount": "적량",
+          "unit": null
+        }
+      ],
+      "contains_target_ingredient": true,
+      "is_combination": false,
+      "other_actives": [],
+      "efficacy": null,
+      "dosage": null,
+      "target_animals": [],
+      "packaging": null,
+      "storage": null,
+      "precautions": null,
+      "withdrawal_period": "20일",
+      "manufacturing_method": "동물용의약품공정서 산제제법에 따라 제조한다.",
+      "field_completeness": "efficacy/dosage 등 미수집 (null), 일부 허가일자 미기록"
+    },
+    {
+      "product_name": "독시벨(수출용)",
+      "product_name_en": null,
+      "product_number": "000010-N-0121",
+      "company": "(주)삼양애니팜",
+      "company_url": null,
+      "license_date": null,
+      "cancellation_date": null,
+      "license_type": "수출용",
+      "dosage_form": "산제",
+      "appearance": "미황색의 분말",
+      "ingredient_basis": "본제 1kg 중",
+      "ingredients": [
+        {
+          "name": "독시사이클린하이클레이트(역가)",
+          "amount": 100,
+          "unit": "GM"
+        },
+        {
+          "name": "포도당·유당수화물 적량",
+          "amount": "적량",
+          "unit": null
+        }
+      ],
+      "contains_target_ingredient": true,
+      "is_combination": false,
+      "other_actives": [],
+      "efficacy": null,
+      "dosage": null,
+      "target_animals": [],
+      "packaging": null,
+      "storage": null,
+      "precautions": null,
+      "withdrawal_period": "10일",
+      "manufacturing_method": "동물용의약품공정서 산제제법에 따라 제조한다.",
+      "field_completeness": "efficacy/dosage 등 미수집 (null), 일부 허가일자 미기록"
+    },
+    {
+      "product_name": "독시맥스 500 (수출용)",
+      "product_name_en": null,
+      "product_number": "000003-N-0237",
+      "company": "대한뉴팜(주)",
+      "company_url": null,
+      "license_date": null,
+      "cancellation_date": null,
+      "license_type": "수출용",
+      "dosage_form": "산제",
+      "appearance": "황색의 분말",
+      "ingredient_basis": "본제 1kg 중",
+      "ingredients": [
+        {
+          "name": "독시사이클린하이클레이트(역가)",
+          "amount": 500,
+          "unit": "GM"
+        },
+        {
+          "name": "부형제 적량",
+          "amount": "적량",
+          "unit": null
+        }
+      ],
+      "contains_target_ingredient": true,
+      "is_combination": false,
+      "other_actives": [],
+      "efficacy": null,
+      "dosage": null,
+      "target_animals": [],
+      "packaging": null,
+      "storage": null,
+      "precautions": null,
+      "withdrawal_period": null,
+      "manufacturing_method": "동물용의약품공정서 산제제법에 따라 제조한다.",
+      "field_completeness": "efficacy/dosage 등 미수집 (null), 일부 허가일자 미기록"
+    },
+    {
+      "product_name": "수산용 독시 200",
+      "product_name_en": null,
+      "product_number": "000003-F-0160",
+      "company": "대한뉴팜(주)",
+      "company_url": null,
+      "license_date": null,
+      "cancellation_date": null,
+      "license_type": "수산용",
+      "dosage_form": "산제",
+      "appearance": "황색의 분말",
+      "ingredient_basis": "본제 1kg 중",
+      "ingredients": [
+        {
+          "name": "독시사이클린하이클레이트(역가)",
+          "amount": 200,
+          "unit": "GM"
+        },
+        {
+          "name": "유당 적량",
+          "amount": "적량",
+          "unit": null
+        }
+      ],
+      "contains_target_ingredient": true,
+      "is_combination": false,
+      "other_actives": [],
+      "efficacy": null,
+      "dosage": null,
+      "target_animals": [],
+      "packaging": null,
+      "storage": null,
+      "precautions": null,
+      "withdrawal_period": "20일",
+      "manufacturing_method": "동물용의약품공정서 산제제법에 따라 제조한다.",
+      "field_completeness": "efficacy/dosage 등 미수집 (null), 일부 허가일자 미기록"
+    },
+    {
+      "product_name": "독시 200",
+      "product_name_en": null,
+      "product_number": "000003-N-0159",
+      "company": "대한뉴팜(주)",
+      "company_url": null,
+      "license_date": null,
+      "cancellation_date": null,
+      "license_type": "일반",
+      "dosage_form": "산제",
+      "appearance": "황색의 분말",
+      "ingredient_basis": "본제 1kg 중",
+      "ingredients": [
+        {
+          "name": "독시사이클린하이클레이트(역가)",
+          "amount": 200,
+          "unit": "GM"
+        },
+        {
+          "name": "유당 적량",
+          "amount": "적량",
+          "unit": null
+        }
+      ],
+      "contains_target_ingredient": true,
+      "is_combination": false,
+      "other_actives": [],
+      "efficacy": null,
+      "dosage": null,
+      "target_animals": [],
+      "packaging": null,
+      "storage": null,
+      "precautions": null,
+      "withdrawal_period": "10일",
+      "manufacturing_method": "동물용의약품공정서 산제제법에 따라 제조한다.",
+      "field_completeness": "efficacy/dosage 등 미수집 (null), 일부 허가일자 미기록"
+    },
+    {
+      "product_name": "독시사이클린 10%-라몬",
+      "product_name_en": null,
+      "product_number": "100162-N-0003",
+      "company": "대양신약",
+      "company_url": null,
+      "license_date": null,
+      "cancellation_date": null,
+      "license_type": "일반",
+      "dosage_form": "산제",
+      "appearance": "미황색의 분말",
+      "ingredient_basis": "본제 1kg 중",
+      "ingredients": [
+        {
+          "name": "독시사이클린하이클레이트(역가)",
+          "amount": 100,
+          "unit": "GM"
+        },
+        {
+          "name": "부형제 적량",
+          "amount": "적량",
+          "unit": null
+        }
+      ],
+      "contains_target_ingredient": true,
+      "is_combination": false,
+      "other_actives": [],
+      "efficacy": null,
+      "dosage": null,
+      "target_animals": [],
+      "packaging": null,
+      "storage": null,
+      "precautions": null,
+      "withdrawal_period": null,
+      "manufacturing_method": "동물용의약품공정서 산제제법에 따라 제조한다.",
+      "field_completeness": "efficacy/dosage 등 미수집 (null), 일부 허가일자 미기록"
+    },
+    {
+      "product_name": "독시바이오 50% 수용산(수출용)",
+      "product_name_en": null,
+      "product_number": "000011-N-0255",
+      "company": "(주)대성미생물연구소",
+      "company_url": null,
+      "license_date": "2014-09-30",
+      "cancellation_date": null,
+      "license_type": "수출용",
+      "dosage_form": "산제",
+      "appearance": "미황색의 분말로 물에 잘 녹음",
+      "ingredient_basis": "본제 1kg 중",
+      "ingredients": [
+        {
+          "name": "독시사이클린하이클레이트",
+          "amount": 500,
+          "unit": "g"
+        }
+      ],
+      "ingredients_note": "부형제 기재 없음",
+      "contains_target_ingredient": true,
+      "is_combination": false,
+      "other_actives": [],
+      "efficacy": "소 폐렴, 파스튜렐라증, 대장균증, 살모넬라증, 마이코플라즈마증 및 호흡기 질병 예방과 치료",
+      "dosage": "체중1kg당 본제 20mg 1일 1회 7일간",
+      "target_animals": [],
+      "packaging": null,
+      "storage": null,
+      "precautions": null,
+      "withdrawal_period": "소 14일",
+      "manufacturing_method": "독시사이클린하이클레이트를 부형제와 혼합하여 제조"
+    },
+    {
+      "product_name": "수산용 하이독시 200 산",
+      "product_name_en": null,
+      "product_number": "000024-F-0011",
+      "company": "(주)다원케미칼",
+      "company_url": null,
+      "license_date": "2005-12-16",
+      "cancellation_date": null,
+      "license_type": "수산용",
+      "dosage_form": "산제",
+      "appearance": "연한 황색의 분말",
+      "ingredient_basis": "본제 1kg 중",
+      "ingredients": [
+        {
+          "name": "독시사이클린하이클레이트",
+          "amount": 200,
+          "unit": "g"
+        }
+      ],
+      "ingredients_note": "부형제 기재 없음",
+      "contains_target_ingredient": true,
+      "is_combination": false,
+      "other_actives": [],
+      "efficacy": "방어 연쇄구균증(Lactococcus garvieae)",
+      "dosage": "어체중1kg당 본제 0.5~1g 사료 혼합 1일 1회 5일간",
+      "target_animals": [],
+      "packaging": null,
+      "storage": null,
+      "precautions": null,
+      "withdrawal_period": "5일",
+      "manufacturing_method": "원료를 칭량하여 혼합기에 넣고 균일하게 혼합한 후 포장한다."
+    },
+    {
+      "product_name": "네오독시 수용산 500g(독시사이클린 하이클레이트, 수출용)",
+      "product_name_en": null,
+      "product_number": "000024-N-0219",
+      "company": "(주)다원케미칼",
+      "company_url": null,
+      "license_date": "2013-04-24",
+      "cancellation_date": null,
+      "license_type": "수출용",
+      "dosage_form": "산제",
+      "appearance": "미황색의 수용성 분말",
+      "ingredient_basis": "본제 1kg 중",
+      "ingredients": [
+        {
+          "name": "독시사이클린하이클레이트",
+          "amount": 500,
+          "unit": "g"
+        }
+      ],
+      "ingredients_note": "부형제 기재 없음",
+      "contains_target_ingredient": true,
+      "is_combination": false,
+      "other_actives": [],
+      "efficacy": "돼지 흉막폐렴 등 호흡기 질병 치료",
+      "dosage": "체중1kg당 본제 20mg 1일 1회 5일간",
+      "target_animals": [],
+      "packaging": null,
+      "storage": null,
+      "precautions": null,
+      "withdrawal_period": "닭·돼지 5일",
+      "manufacturing_method": "독시사이클린하이클레이트와 부형제를 혼합하여 제조한다."
+    },
+    {
+      "product_name": "네오독시액(수출용)",
+      "product_name_en": null,
+      "product_number": "000024-N-0172",
+      "company": "(주)다원케미칼",
+      "company_url": null,
+      "license_date": "2010-06-15",
+      "cancellation_date": null,
+      "license_type": "수출용",
+      "dosage_form": "액제",
+      "appearance": "황색의 투명한 액",
+      "ingredient_basis": "본제 1kg 중",
+      "ingredients": [
+        {
+          "name": "독시사이클린하이클레이트",
+          "amount": 100,
+          "unit": "g"
+        }
+      ],
+      "ingredients_note": "부형제 기재 없음",
+      "contains_target_ingredient": true,
+      "is_combination": false,
+      "other_actives": [],
+      "efficacy": "닭 호흡기 질병 치료",
+      "dosage": "체중1kg당 본제 0.2ml 음수 혼합 1일 1회 5일간",
+      "target_animals": [],
+      "packaging": null,
+      "storage": null,
+      "precautions": null,
+      "withdrawal_period": "닭 7일",
+      "manufacturing_method": "독시사이클린하이클레이트를 용제에 용해하여 제조한다."
+    },
+    {
+      "product_name": "네오독시% W.S.P수출용",
+      "product_name_en": null,
+      "product_number": "000024-N-0158",
+      "company": "(주)다원케미칼",
+      "company_url": null,
+      "license_date": "2009-07-21",
+      "cancellation_date": null,
+      "license_type": "수출용",
+      "dosage_form": "산제",
+      "appearance": "미황색의 수용성 분말",
+      "ingredient_basis": "본제 1kg 중",
+      "ingredients": [
+        {
+          "name": "독시사이클린하이클레이트",
+          "amount": 200,
+          "unit": "g"
+        }
+      ],
+      "ingredients_note": "부형제 기재 없음",
+      "contains_target_ingredient": true,
+      "is_combination": false,
+      "other_actives": [],
+      "efficacy": "닭, 돼지 호흡기 질병 치료",
+      "dosage": "체중1kg당 본제 50mg 1일 1회 5일간",
+      "target_animals": [],
+      "packaging": null,
+      "storage": null,
+      "precautions": null,
+      "withdrawal_period": "닭·돼지 5일",
+      "manufacturing_method": "독시사이클린하이클레이트와 부형제를 혼합하여 제조한다."
+    },
+    {
+      "product_name": "수산용하이독시",
+      "product_name_en": null,
+      "product_number": "000024-N-0078",
+      "company": "(주)다원케미칼",
+      "company_url": null,
+      "license_date": "2002-03-26",
+      "cancellation_date": null,
+      "license_type": "수산용",
+      "dosage_form": "산제",
+      "appearance": "연한 황색의 분말",
+      "ingredient_basis": "본제 1kg 중",
+      "ingredients": [
+        {
+          "name": "독시사이클린하이클레이트",
+          "amount": 100,
+          "unit": "g"
+        }
+      ],
+      "ingredients_note": "부형제 기재 없음",
+      "contains_target_ingredient": true,
+      "is_combination": false,
+      "other_actives": [],
+      "efficacy": "독시사이클린 감수성 세균성 질병 치료",
+      "dosage": "어체중1kg당 본제 1g 사료 혼합 1일 1회 5일간",
+      "target_animals": [],
+      "packaging": null,
+      "storage": null,
+      "precautions": null,
+      "withdrawal_period": "어류 5일",
+      "manufacturing_method": "원료를 칭량하여 혼합기에 넣고 균일하게 혼합한 후 포장한다."
+    },
+    {
+      "product_name": "수출용 타이로독시",
+      "product_name_en": null,
+      "product_number": "000364-N-0138",
+      "company": "녹십자수의약품(주)",
+      "company_url": null,
+      "license_date": "2011-11-08",
+      "cancellation_date": null,
+      "license_type": "수출용",
+      "dosage_form": "산제",
+      "appearance": "미황색의 분말",
+      "ingredient_basis": "본제 1kg 중",
+      "ingredients": [
+        {
+          "name": "타일로신인산염",
+          "amount": 100,
+          "unit": "g"
+        },
+        {
+          "name": "독시사이클린하이클레이트",
+          "amount": 100,
+          "unit": "g"
+        }
+      ],
+      "ingredients_note": "부형제 기재 없음",
+      "contains_target_ingredient": true,
+      "is_combination": true,
+      "other_actives": [
+        "타일로신인산염"
+      ],
+      "efficacy": "닭, 돼지 호흡기 질병 치료",
+      "dosage": "체중10kg당1kg 사료 혼합 1일 1회 5일간 (페이지 표기)",
+      "target_animals": [],
+      "packaging": null,
+      "storage": null,
+      "precautions": null,
+      "withdrawal_period": "닭·돼지 5일",
+      "manufacturing_method": "타일로신인산염과 독시사이클린하이클레이트를 부형제와 혼합하여 제조한다."
+    }
+  ],
+  "cross_check_55": {
+    "integrated": 57,
+    "az": 35
+  },
+  "caution": "공개된 허가 정보를 열람용으로 재구성한 것이며, 어떤 제품의 사용도 권하지 않습니다. 모든 제품은 동물용이고, 사람에게 사용하도록 허가된 것이 아닙니다.",
+  "included_count": 47,
+  "excluded": [
+    {
+      "product_name": "한풍-독시사이클린",
+      "product_number": "000110-N-0019",
+      "exclusion_reason": "원료약품 표에 독시사이클린 없음 (contains_target_ingredient=false)"
+    },
+    {
+      "product_name": "골든에독시퀸",
+      "product_number": "000002-N-0014",
+      "exclusion_reason": "원료약품 표에 독시사이클린 없음 (contains_target_ingredient=false)"
+    }
+  ],
+  "excluded_count": 2,
+  "cleanup_log": {
+    "date": "2026-12-22",
+    "by": "정합성 감사 후 데이터 정리 (재수집 아님)",
+    "original_products": 50,
+    "removed_duplicates": [
+      {
+        "product_number": "000014-N-0109",
+        "product_name": "수산용 독시린",
+        "reason": "동일 제품번호 중복 — 상세본을 채택하고 약식본을 제거"
+      }
+    ],
+    "moved_to_excluded": [
+      "한풍-독시사이클린",
+      "골든에독시퀸"
+    ],
+    "final_included": 47,
+    "pending_detail": [
+      "메가 독시 500 산(독시사이클린 하이클레이트)(수출용)",
+      "독시 50% 수용산(독시사이클린하이클레이트수화물)(수출용)",
+      "수산용 독시 200",
+      "메가 독시 500 산",
+      "독시 50% 수용산",
+      "애드독시겐타수용산(수출용)",
+      "한풍독시클린200액",
+      "네오독시 산제",
+      "한동 독시 20",
+      "슈퍼독시50산",
+      "독시-ONE"
+    ],
+    "judgeable_now": 36,
+    "known_gaps": {
+      "source_params": "전 건 미기록 — 원문 재조회 불가",
+      "target_animals": "전 건 미기록",
+      "cancellation_date": "전 건 null — 취소 없음인지 미확인인지 구분 불가",
+      "license_type": "9건 미기록",
+      "efficacy_dosage": "다수 미기록 (음성 대조군이라 우선순위 낮음)"
+    }
+  }
+}
