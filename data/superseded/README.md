@@ -11,4 +11,4 @@
 
 일치한 품목도 번호, 이름, 허가일만 맞춰 본 것이라 나머지 칸까지 맞다는 뜻은 아닙니다.
 
-**대신 [`../confirmed/products-286.json`](../confirmed/products-286.json)을 쓰십시오.** 협회 상세 페이지 원문을 그대로 담은 파일입니다.
+**대신 [`../confirmed/products.json`](../confirmed/products.json)을 쓰십시오.** 협회 상세 페이지 원문을 그대로 담은 파일입니다.
