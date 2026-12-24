@@ -6,16 +6,17 @@
 
 ## 폴더
 
-- `confirmed/products.json` · `products.csv` — 14개 성분 제품 515개. 협회 상세 페이지 원문을 그대로 담았습니다 (2026-12-21~24 수집). 펜벤다졸 62개도 여기에 들어 있습니다
+- `confirmed/2026-12-24-kahpa-veterinary-products-14-ingredients.json` · `2026-12-24-kahpa-veterinary-products-14-ingredients.csv` — 14개 성분 제품 515개. 협회 상세 페이지 원문을 그대로 담았습니다 (2026-12-21~24 수집). 펜벤다졸 62개도 여기에 들어 있습니다
 - `confirmed/fenbendazole.json` · `fenbendazole.md` — 펜벤다졸 62개 (2026-12-21 수집)
 - `superseded/` — 원문과 맞지 않는 값이 많아 쓰지 않는 옛 자료. **인용하지 마십시오**
 - `audit-2026-12-22.md` — 파일 간 형식·정합성을 기계적으로 대조한 기록
 - `redo-qia-summary.csv` — 조사 대상 성분 선별에 쓴 대조표
 
-## products 의 항목
+## 14개 성분 제품 자료의 항목
 
 - **원문 그대로:** `product_number` `product_name` `product_name_en` `company` `license_date` `ingredient_basis` `ingredients` `details`. `ingredient_basis`는 괄호와 “본제”, “중”을 떼고 적었고, 원문이 빈칸이면 빈 문자열입니다. 취소일자는 515개 모두 원문이 빈칸입니다.
 - **분류한 값:** `survey_ingredients`(조사 성분) `form_group`(제형 분류) `kinds`(수출용·수산용 등) `target_animals`(효능·용법에서 낱말을 찾아 붙인 대상 동물, 틀릴 수 있음)
+- `source` — 협회 상세 페이지를 여는 주소와 값. 협회 사이트는 제품번호를 POST로 보내야 페이지를 엽니다. 2026-12-21에 받은 62개는 수집할 때 기록한 값이고, 나머지는 같은 규칙으로 제품번호에서 만든 값입니다
 - `source_note` — 단위나 제형이 앞뒤가 맞지 않는 등 원문 표기를 한 번 더 보셔야 할 때만 적었습니다. 원문은 고치지 않았습니다.
 
 ## 펜벤다졸과 옛 자료의 항목

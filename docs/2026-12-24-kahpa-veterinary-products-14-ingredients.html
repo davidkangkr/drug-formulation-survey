@@ -96,6 +96,9 @@ pre.txt{margin:0;font-family:inherit;font-size:13px;line-height:1.6;color:var(--
 details.more{margin-top:7px}
 details.more summary{font-size:13px;color:var(--accent);cursor:pointer;padding:3px 0;font-weight:600}
 .src{font-size:12px;color:var(--ink3);margin-top:14px;padding-top:12px;border-top:1px solid var(--line2)}
+.srcf{margin:0 0 16px;font-size:12.5px;color:var(--ink3)}
+.srcf button{font:inherit;font-size:13px;font-weight:600;color:#fff;background:var(--accent);border:0;border-radius:6px;padding:7px 13px;cursor:pointer;margin-right:6px}
+.srcf a,footer a,.sub a{color:var(--accent);font-weight:600}
 .note-line{font-size:13px;color:var(--warn);background:var(--warn-soft);border-radius:5px;padding:8px 11px;margin:0 0 12px}
 .empty{text-align:center;padding:50px 20px;color:var(--ink3);font-size:14px;background:var(--panel);border:1px solid var(--line);border-radius:9px}
 .panel{background:var(--panel);border:1px solid var(--line);border-radius:9px;padding:20px 22px;margin:16px 0}
@@ -135,10 +138,11 @@ footer{margin:34px 0 50px;padding-top:18px;border-top:1px solid var(--line);font
 <div class="wrap">
   <a class="home" href="../index.html">← 용도변경 약물 제형 조사 첫 화면</a>
   <h1>국내 동물용의약품 515개 — 14개 성분 제품 데이터</h1>
-  <p class="sub">한국동물약품협회(KAHPA) 제품정보의 허가 원문 · 2026년 12월 21~24일 수집 · 허가일 <span id="yr"></span></p>
+  <p class="sub"><a href="http://www.kahpa.or.kr/Document/ProductSearch/PRODUCT_SEARCH_10L.asp" target="_blank" rel="noopener">한국동물약품협회(KAHPA) 제품정보</a>의 허가 원문 · 2026년 12월 21~24일 수집 · 허가일 <span id="yr"></span></p>
   <nav class="tabs" role="tablist">
     <button role="tab" aria-selected="true" data-tab="list">제품 515</button>
     <button role="tab" aria-selected="false" data-tab="about">자료 안내</button>
+    <button role="tab" aria-selected="false" data-tab="src">원본 자료</button>
     <button role="tab" aria-selected="false" data-tab="how">성분을 고른 과정</button>
   </nav>
 </div>
@@ -189,6 +193,23 @@ footer{margin:34px 0 50px;padding-top:18px;border-top:1px solid var(--line);font
 </section>
 
 <section id="tab-about" hidden></section>
+
+<section id="tab-src" hidden><div class="panel"><h2>원본 자료</h2>
+<h3>1. 제품 허가 원문 — 한국동물약품협회(KAHPA)</h3>
+<p><a href="http://www.kahpa.or.kr/Document/ProductSearch/PRODUCT_SEARCH_10L.asp" target="_blank" rel="noopener">협회 제품 검색</a></p>
+<p>목록에서 제품을 누르면 나오는 <b>“협회 원문 열기”</b> 버튼이 그 제품의 협회 상세 페이지로 연결됩니다. 협회 사이트는 제품마다 따로 주소를 주지 않고 제품번호를 보내야 페이지를 열어 줍니다. 그래서 주소를 복사하는 링크가 아니라 버튼으로 만들었습니다.</p>
+<p>협회 사이트가 보안 연결(https)을 쓰지 않아 브라우저가 “안전하지 않은 양식”이라는 안내를 띄울 수 있습니다. 버튼이 보내는 것은 제품번호뿐이고 개인정보는 보내지 않습니다.</p>
+<h3>2. 빠진 제품을 찾을 때 대조한 자료 — 농림축산검역본부</h3>
+<p><a href="https://data.mafra.go.kr/opendata/data/indexOpenDataDetail.do?data_id=20220214000000001883" target="_blank" rel="noopener">동물의약품 허가결과정보</a> (농림축산식품 공공데이터 포털) — “2023년 동물용의약품등 품목 등록현황” 파일입니다. 성분명이 들어 있어 제품명으로는 찾지 못한 제품을 확인하는 데 썼습니다.</p>
+<h3>3. 성분을 고를 때 참고한 자료</h3>
+<ul>
+<li><b>ReDO</b> — <a href="https://www.anticancerfund.org/nl/node/129" target="_blank" rel="noopener">Anticancer Fund의 ReDO_DB 소개 페이지</a>, <a href="https://ecancer.org/journal/12/full/886-redo_db-the-repurposing-drugs-in-oncology-database.php" target="_blank" rel="noopener">ReDO_DB 논문 (ecancer, 2018)</a></li>
+<li><b>DepMap</b> — <a href="https://depmap.org/repurposing" target="_blank" rel="noopener">DepMap 용도변경 약물 자료 (PRISM Repurposing)</a></li>
+<li><b>NCI(미국 국립암연구소)</b> — 어느 목록을 썼는지 주소가 기록에 남아 있지 않아 링크를 달지 못했습니다.</li>
+</ul>
+<h3>4. 이 페이지의 자료 파일</h3>
+<p><a href="../data/confirmed/2026-12-24-kahpa-veterinary-products-14-ingredients.csv">CSV</a> · <a href="../data/confirmed/2026-12-24-kahpa-veterinary-products-14-ingredients.json">JSON</a></p></div>
+</section>
 
 <section id="tab-how" hidden><div class="panel"><h2>성분을 고른 과정</h2>
 <p>동물용의약품은 검역본부 2023년 자료에 7,157개가 있습니다. 여기에는 그중 14개 성분이 든 제품만 있습니다. 성분은 네 가지 이유로 골랐습니다.</p>
@@ -324,11 +345,17 @@ function rowHTML(p){
 }
 function fld(k,v){return '<div><span>'+esc(k)+'</span>'+esc(v||'원문 빈칸')+'</div>'}
 function pre(s){return '<pre class="txt" tabindex="0">'+(s?hl(s):'원문 빈칸')+'</pre>'}
+var KS='http://www.kahpa.or.kr/Document/ProductSearch/PRODUCT_SEARCH_10L.asp',KV='http://www.kahpa.or.kr/Document/ProductSearch/PRODUCT_SEARCH_10V.asp';
+function srcForm(p){
+  var h=function(n,v){return '<input type="hidden" name="'+n+'" value="'+esc(v)+'">'};
+  return '<form class="srcf" method="post" action="'+KV+'" target="_blank" rel="noopener">'+h('dvMemNo',p.id.slice(0,6))+h('dvLiceGoGu',p.id.charAt(7))+h('dvProdCode',p.id.slice(8))
+   +'<button type="submit">협회 원문 열기 ↗</button> <span>열리지 않으면 <a href="'+KS+'" target="_blank" rel="noopener">협회 제품 검색</a>에서 제품명으로 찾으실 수 있습니다.</span></form>';
+}
 function detailHTML(p){
   var h='<div class="dwrap">';
   if(!p.targets.length) h+='<div class="note-line">제품명이 검색어에 걸려 함께 수집됐지만, 원료 표에 조사 대상 14개 성분이 없는 제품입니다.</div>';
   if(p.note) h+='<div class="note-line"><b>원문 표기 확인.</b> '+esc(p.note)+'</div>';
-  h+='<div class="dgrid">'+fld('제품번호',p.id)+fld('영문명',p.en)+fld('업체',p.co)+fld('허가일자',p.date)+fld('제형 (원문)',p.formRaw||'따로 적혀 있지 않음')+fld('함량 기준',p.basis?p.basis+' 중':'')+'</div>';
+  h+='<div class="dgrid">'+fld('제품번호',p.id)+fld('영문명',p.en)+fld('업체',p.co)+fld('허가일자',p.date)+fld('제형 (원문)',p.formRaw||'따로 적혀 있지 않음')+fld('함량 기준',p.basis?p.basis+' 중':'')+'</div>'+srcForm(p);
   h+='<h4 style="margin-top:0">원료약품 및 분량</h4>';
   if(p.ing.length) h+='<table class="ing"><thead><tr><th>원료명</th><th class="num">함량</th><th>단위</th></tr></thead><tbody>'
     +p.ing.map(function(g){return '<tr'+(g.t?' class="active"':'')+'><td>'+hl(g.n)+'</td><td class="num">'+esc(g.a)+'</td><td>'+esc(g.u)+'</td></tr>'}).join('')+'</tbody></table>';
@@ -336,7 +363,7 @@ function detailHTML(p){
   h+='<h4>성상</h4>'+pre(p.d['성상'])+'<h4>효능 및 효과</h4>'+pre(p.d['효능 및 효과'])
    +'<h4>용법 및 용량 (동물 기준)</h4>'+pre(p.d['용법 및 용량'])+'<h4>주의사항</h4>'+pre(p.d['주의사항']);
   h+='<details class="more"><summary>제조방법 · 포장단위 · 저장방법 · 비고</summary>'+pre(['제조방법','포장단위','저장방법 및 사용기간','비고'].map(function(k){return '['+k+']\n'+(p.d[k]||'원문 빈칸')}).join('\n\n'))+'</details>';
-  h+='<div class="src">원문 확인: 한국동물약품협회 제품정보에서 제품번호 '+esc(p.id)+' 또는 제품명으로 검색 · 수집 '+esc(p.at)+'</div>';
+  h+='<div class="src">한국동물약품협회 제품정보 · 제품번호 '+esc(p.id)+' · 수집 '+esc(p.at)+'</div>';
   return h+'</div>';
 }
 var current=[];
@@ -391,13 +418,13 @@ window.__csv=function(){return csvText(P.slice().sort(byName))};
 document.getElementById('csv').addEventListener('click',function(){
   var a=document.createElement('a');
   a.href=URL.createObjectURL(new Blob([csvText(current)],{type:'text/csv;charset=utf-8'}));
-  a.download='동물용의약품_14개성분_'+current.length+'개.csv';document.body.appendChild(a);a.click();a.remove();
+  a.download='2026-12-24-kahpa-veterinary-products-14-ingredients'+(current.length===P.length?'':'-'+current.length)+'.csv';document.body.appendChild(a);a.click();a.remove();
   setTimeout(function(){URL.revokeObjectURL(a.href)},1000);
 });
 document.querySelector('nav.tabs').addEventListener('click',function(e){
   var b=e.target.closest('button[data-tab]'); if(!b) return;
   document.querySelectorAll('nav.tabs button').forEach(function(x){x.setAttribute('aria-selected',x===b?'true':'false')});
-  ['list','about','how'].forEach(function(t){document.getElementById('tab-'+t).hidden=t!==b.dataset.tab});
+  ['list','about','src','how'].forEach(function(t){document.getElementById('tab-'+t).hidden=t!==b.dataset.tab});
 });
 function openHow(){document.querySelector('nav.tabs [data-tab=how]').click();document.querySelector('nav.tabs').scrollIntoView()}
 document.getElementById('tohow').addEventListener('click',function(e){e.preventDefault();openHow()});
