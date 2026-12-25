@@ -21,6 +21,10 @@
 
 - **[펜벤다졸로 보는 약 용어](https://davidkangkr.github.io/drug-formulation-survey/docs/2026-12-25-fenbendazole-drug-terms.html)**: 성분, 제형, 제제, 제품, 제조사, 용량이 어떻게 다른지 펜벤다졸 제품 사진으로 설명합니다.
 
+## 질문부터 보고 싶다면
+
+- **[동물용 제품 515개에서 나온 질문 27개](https://davidkangkr.github.io/drug-formulation-survey/docs/2026-12-25-27-questions-from-515-veterinary-products.html)**: 왜 이버멕틴 제품이 가장 많을까요? 제품 자료를 살펴보다 생긴 질문을 일곱 묶음으로 모았습니다. 하나만 고르고 싶은 분께는 세 개를 먼저 권합니다.
+
 ## 조사 내용은 이 순서로
 
 | 순서 | 문서 | 어떤 분께 |
