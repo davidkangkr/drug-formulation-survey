@@ -17,6 +17,10 @@
 - **[동물용의약품 515개 데이터 — 14개 성분](https://davidkangkr.github.io/drug-formulation-survey/docs/2026-12-24-kahpa-veterinary-products-14-ingredients.html)** — 이름, 성분, 제형으로 찾고 성분표와 허가 원문을 열어 보실 수 있습니다. CSV 내려받기도 됩니다.
 - [왜 이 14개 성분인가](https://davidkangkr.github.io/drug-formulation-survey/docs/2026-12-24-kahpa-veterinary-products-14-ingredients.html#고른과정) — 국내 동물용의약품을 모두 모은 목록이 아닙니다. 성분을 고른 기준과 그래서 생긴 한계를 적었습니다.
 
+## 용어부터 알고 싶다면
+
+- **[펜벤다졸로 보는 약 용어](https://davidkangkr.github.io/drug-formulation-survey/docs/2026-12-25-fenbendazole-drug-terms.html)**: 성분, 제형, 제제, 제품, 제조사, 용량이 어떻게 다른지 펜벤다졸 제품 사진으로 설명합니다.
+
 ## 조사 내용은 이 순서로
 
 | 순서 | 문서 | 어떤 분께 |
