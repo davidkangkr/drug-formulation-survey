@@ -1,0 +1,842 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>감염병 약 개발 연대기</title>
+<meta name="claude:search" content="약이라는 말을 성분·제제·제품으로 나눈 그림과 함께, 구충제·말라리아약, 항생제, 항진균제가 언제 어느 회사에서 나왔는지 1820년부터 지금까지 세 줄 연대기로 그린 페이지. 점 하나가 약 성분 하나이고, 사람 약과 가축 약이 모양으로 구분되며, 암 치료 용도변경 후보로 거론되는 약이 따로 표시된다. 아래에는 1940~70년대에 약이 몰린 배경(병원체 발견과 제조 기술의 시차, 겹친 다섯 가지), 감염과 약이 듣는 원리 설명, 동물용 제품 515개를 감염원·사는 곳·제형으로 센 결과와 숙주·감염원·약에 관한 다섯 가지 질문, 암과 이어진 약의 근거 단계와 참고 문헌, 약을 고른 기준, 10년 단위 목록, 병과 병원체의 정의, 암과 이어진 약 17개의 원래 용도, 독자가 스스로 물어볼 질문 10개가 있다. 약물 개발사 타임라인, 신약 역사 연표.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700;800&family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#070f26);--ink:light-dark(#0e1530,#e9ecf6);--mute:light-dark(#4d5672,#a9b1c9);
+--band:light-dark(#0b1f4b,#0d1d45);--bandink:#ffffff;--panel:light-dark(#f3f5fa,#0f1b3d);--line:light-dark(#d9deea,#22305a);
+--p:light-dark(#0f8a7e,#3cc6b6);--b:light-dark(#2f5fd0,#7fa2ff);--f:light-dark(#c47a00,#f2b544);--hot:#e0115f;--lA:#e0115f;--lB:light-dark(#2f5fd0,#5a86f0);--lC:light-dark(#8a5cc2,#a77ee0);--lD:light-dark(#6b7591,#7d88a6)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans KR","Red Hat Text",system-ui,sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:break-word}
+.band{padding-block:clamp(24px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1120px;margin:0 auto}
+header.band{background:var(--band);color:var(--bandink);padding-bottom:20px}
+h1{font:800 clamp(28px,4.6vw,46px)/1.12 "Red Hat Display","Noto Sans KR",sans-serif;margin:0 0 12px;letter-spacing:-.01em}
+header p{margin:0;color:#cfd8f0;font-size:17px}
+.figs{display:flex;flex-wrap:wrap;gap:12px 32px;margin-top:20px}
+.figs div{font-size:14px;color:#cfd8f0}
+.figs b{display:block;font:800 34px/1.05 "Red Hat Display",sans-serif;color:#fff}
+.figs .hot b{color:#ff5c98}
+.chartwrap{background:var(--band);padding:0 max(5vw,16px) 28px}
+.chartcard{max-width:1120px;margin:0 auto;background:var(--bg);border-radius:14px;padding:14px 14px 8px}
+.key{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--mute);margin:2px 4px 8px}
+.key span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:12px;height:12px;border-radius:50%;display:inline-block}
+.sq{width:11px;height:11px;display:inline-block;border:2.5px solid var(--mute);background:var(--bg)}
+.ring{width:14px;height:14px;border-radius:50%;border:2.5px solid var(--hot);display:inline-block}
+.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+#tl{display:block;min-width:960px;width:100%}
+#tl text{font-family:"Noto Sans KR",sans-serif}
+.hint{font-size:13px;color:var(--mute);margin:4px 4px 0}
+h2{font:800 clamp(24px,3.2vw,34px)/1.15 "Red Hat Display","Noto Sans KR",sans-serif;margin:0 0 14px}
+.obs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:14px}
+.obs div{background:var(--panel);border-radius:12px;padding:16px 18px}
+.obs h3{margin:0 0 6px;font-size:18px;line-height:1.35}
+.obs p{margin:0;color:var(--mute);font-size:15.5px}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.ctl button{font:500 15px "Noto Sans KR",sans-serif;min-height:44px;padding:0 16px;border-radius:22px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.ctl button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.ctl button:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.dec{display:grid;grid-template-columns:84px minmax(0,1fr);gap:4px 16px;border-top:1px solid var(--line);padding:14px 0}
+.dec>h3{margin:0;font:800 22px/1.2 "Red Hat Display",sans-serif}
+.dec>h3 small{display:block;font:500 13px "Noto Sans KR",sans-serif;color:var(--mute)}
+.items{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:10px}
+.it{background:var(--panel);border-radius:10px;padding:10px 14px 11px;border-left:5px solid var(--c)}
+.it.cand{box-shadow:inset 0 0 0 2px var(--hot)}
+.it .top{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 8px}
+.it .yr{font:800 17px "Red Hat Display",sans-serif}
+.it .nm{font-weight:700;font-size:17px}
+.it .en{font-size:13px;color:var(--mute)}
+.it .dev{font-size:14.5px;margin-top:2px}
+.it .note{font-size:14.5px;color:var(--mute);margin-top:3px}
+.tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:6px}
+.tag{font-size:13px;padding:1px 8px;border-radius:10px;background:var(--bg);border:1px solid var(--line)}
+.tag.h{border-color:var(--hot);color:var(--hot);font-weight:700}
+.tag.k{background:var(--hot);color:#fff;border-color:var(--hot);font-weight:700}
+.tag.v{border-color:var(--mute);font-weight:700}
+.lv{display:grid;gap:8px;margin:0 0 22px}
+.lv div{display:grid;grid-template-columns:9.5em minmax(0,1fr) 2em;align-items:center;gap:10px;font-size:15px}
+.lv i{display:block;height:18px;border-radius:4px;background:var(--c)}
+.lv b{font:800 18px "Red Hat Display",sans-serif;text-align:right}
+.ev{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:12px}
+.ev article{background:var(--panel);border-radius:12px;padding:14px 16px;border-top:5px solid var(--c)}
+.ev h3{margin:0 0 4px;font-size:18px;display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline}
+.ev .lvl{font-size:13px;font-weight:700;padding:1px 9px;border-radius:10px;color:#fff;background:var(--c)}
+.ev p{margin:4px 0 8px;font-size:15px}
+.ev ol{margin:0;padding-left:20px;font-size:14px;color:var(--mute)}
+.ev li{margin:3px 0}
+.ev a,.sel a,.it a{color:var(--b)}
+.it a{font-size:14px}
+.sel{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:14px}
+.sel div{background:var(--panel);border-radius:12px;padding:16px 18px}
+.sel h3{margin:0 0 8px;font-size:18px}
+.sel ol,.sel ul{margin:0;padding-left:20px;font-size:15.5px}
+.sel li{margin:4px 0}
+.germ{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px;margin-bottom:18px}
+.germ article{background:var(--panel);border-radius:12px;padding:14px 16px;border-top:5px solid var(--c)}
+.germ h3{margin:0 0 2px;font-size:19px}
+.germ .sub{font-size:14px;color:var(--mute);margin:0 0 8px}
+.near{display:grid;grid-template-columns:4.5em minmax(0,1fr);align-items:center;gap:8px;font-size:13px;color:var(--mute);margin:0 0 10px}
+.near span{display:block;height:10px;border-radius:5px;background:linear-gradient(90deg,var(--c) var(--w),var(--line) var(--w))}
+.germ p{margin:0 0 6px;font-size:15px}
+.germ ul{margin:0;padding-left:18px;font-size:15px}
+.germ li{margin:3px 0}
+.why{background:var(--panel);border-radius:12px;padding:16px 18px;border-left:5px solid var(--hot)}
+.why h3{margin:0 0 8px;font-size:19px}
+.why ul{margin:0 0 8px;padding-left:20px;font-size:15.5px}
+.why li{margin:5px 0}
+.lead{;margin:0 0 16px;font-size:16.5px}
+.q{border-top:1px solid var(--line);padding:22px 0 6px}
+.q>h3{font:800 clamp(20px,2.6vw,26px)/1.25 "Red Hat Display","Noto Sans KR",sans-serif;margin:0 0 6px}
+.q blockquote,.say{margin:6px 0 14px;padding:10px 16px;border-left:4px solid var(--hot);background:var(--panel);border-radius:0 10px 10px 0;font-size:16px}
+.say p{margin:3px 0}
+.ans{font-size:16.5px;margin:0 0 12px}
+.ans b{color:var(--hot)}
+.bars{display:grid;gap:7px;margin:8px 0 12px}
+.bars div{display:grid;grid-template-columns:minmax(7em,13em) minmax(0,1fr);gap:4px 12px;align-items:center;font-size:14.5px}
+.bars .t{font-weight:700}
+.bars .b{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.bars i{display:block;height:16px;border-radius:4px;background:var(--p);flex:none}
+.bars small{color:var(--mute);font-size:13.5px}
+.note{font-size:14px;color:var(--mute);margin:4px 0 10px}
+table.hb{border-collapse:collapse;width:100%;font-size:15px;margin:6px 0 12px}
+.hb th,.hb td{border-bottom:1px solid var(--line);padding:8px 8px;text-align:left;vertical-align:top}
+.hb th{font-size:13.5px;color:var(--mute);font-weight:500}
+.grad{display:grid;gap:8px;margin:8px 0 12px}
+.grad div{display:grid;grid-template-columns:7em minmax(0,1fr);gap:8px;align-items:center;font-size:14.5px}
+.chips{display:flex;flex-wrap:wrap;gap:5px}
+.chips span{padding:2px 9px;border-radius:11px;font-size:13.5px;background:var(--panel);border:1px solid var(--line)}
+.chips span.on{background:var(--p);border-color:var(--p);color:#fff}
+.paths{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:12px;margin:8px 0 12px}
+.paths div{background:var(--panel);border-radius:12px;padding:14px 16px}
+.paths h4{margin:0 0 6px;font-size:17px}
+.paths p{margin:0 0 6px;font-size:15px}
+.refs{font-size:14px;color:var(--mute);margin:4px 0 0;padding-left:18px}
+.refs a,.q a{color:var(--b)}
+.evl{display:grid;gap:10px;margin:8px 0 12px}
+.evl div{background:var(--panel);border-radius:12px;padding:12px 16px;border-left:5px solid var(--c)}
+.evl h4{margin:0 0 4px;font-size:16.5px;display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline}
+.evl h4 span{font-size:13px;color:#fff;background:var(--c);padding:1px 9px;border-radius:10px}
+.evl p{margin:0 0 4px;font-size:15px}
+.todo{list-style:none;padding:0;margin:6px 0;font-size:15.5px}
+.todo li{margin:6px 0;padding-left:1.7em;text-indent:-1.7em}
+.jump{flex:none;display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:22px;background:var(--panel);color:var(--ink);text-decoration:none;font-size:15px}.jump:focus-visible{outline:3px solid var(--hot)}
+footer.band{background:var(--panel);font-size:14.5px;color:var(--mute)}
+footer h2{color:var(--ink);font-size:22px}
+footer ul{margin:0;padding-left:20px}
+footer a{color:var(--b)}
+@media(max-width:600px){.dec{grid-template-columns:1fr}.dec>h3 small{display:inline;margin-left:8px}}
+.defs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px;margin-bottom:14px}
+.defs article{background:var(--panel);border-radius:12px;padding:16px 18px}
+.defs h3{margin:0 0 6px;font-size:21px}.defs h3 small{font-size:14px;font-weight:500;color:var(--mute);margin-left:4px}
+.defs p{margin:0;font-size:15.5px}.defs .df{font-size:18px;font-weight:700;line-height:1.5;margin-bottom:8px}
+#ask h2~h3{font:800 clamp(20px,2.6vw,25px)/1.3 "Red Hat Display","Noto Sans KR",sans-serif;margin:30px 0 2px}
+#ask .ty{margin:0 0 10px;color:var(--mute);font-size:15.5px}
+.asks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:12px;align-items:start}
+.asks article{background:var(--panel);border-radius:12px;padding:16px 18px}
+.asks .fact{margin:0 0 8px;font-size:15px;color:var(--mute)}
+.asks .ask{margin:0 0 6px;font-size:17.5px;font-weight:700;line-height:1.5}
+.asks .ask span{color:var(--hot);margin-right:5px}
+.asks summary{cursor:pointer;min-height:44px;display:flex;align-items:center;gap:8px;font-size:15px;color:var(--b);font-weight:500}
+.asks summary::before{content:"+";font-weight:800}.asks details[open] summary::before{content:"\2212"}
+.asks summary:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.asks details p,.asks details ul{margin:0 0 8px;font-size:15px}.asks details ul{padding-left:20px}
+#ask a{color:var(--b)}
+.wt{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:12px;margin:18px 0 14px;align-items:start}
+.wt article{background:var(--panel);border-radius:12px;padding:16px 18px}
+.wt h3{margin:0 0 8px;font-size:19px;line-height:1.35}
+.wt p,.fold p{margin:0 0 10px;font-size:15.5px}
+.wt p b,.fold p b{display:table;font-size:13px;line-height:1.5;padding:1px 9px;border-radius:10px;margin-bottom:4px;border:1.5px solid var(--mute)}
+.wt .k1,.fold .k1{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.wt .k3,.fold .k3{border-style:dashed}
+.wt a,.fold a{color:var(--b);overflow-wrap:anywhere}
+.wt ul{margin:0;padding-left:20px;font-size:15.5px}.wt li{margin:0 0 8px}.wt p:has(+ul){margin:0}
+.guess{border:2px dashed var(--hot);border-radius:12px;padding:16px 18px;margin:0 0 22px}
+.guess h3{margin:0 0 4px;font-size:19px}.guess p{margin:0 0 10px;font-size:15.5px;color:var(--mute)}
+.guess div{display:flex;flex-wrap:wrap;gap:8px}
+.guess label{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:22px;background:var(--panel);font-size:15.5px;cursor:pointer}
+.guess input{width:18px;height:18px;margin:0;accent-color:var(--hot)}
+.preq{max-width:1120px;margin:0 auto;padding:0 0 18px;color:#fff;font-size:18px;line-height:1.55}.preq b{color:#ff8fb8}
+.wh{font-size:19px;margin:22px 0 8px}
+.wq>h3{font:800 clamp(20px,2.6vw,26px)/1.3 "Red Hat Display","Noto Sans KR",sans-serif;margin:0 0 6px}
+.lag{;display:grid;gap:9px;margin:10px 0 4px;font-size:14.5px}
+.lag i{display:block;position:relative;height:14px;border-radius:4px;background:var(--panel);margin-top:3px}
+.lag u{position:absolute;top:0;bottom:0;border-radius:4px}
+.lag .ax{display:flex;justify-content:space-between;font-size:13px;color:var(--mute);margin-top:-5px}
+.fold{display:grid;gap:8px}
+.fold details{background:var(--panel);border-radius:12px;padding:0 18px}
+.fold summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:12px;padding:13px 0;min-height:44px}
+.fold summary::-webkit-details-marker{display:none}
+.fold summary::after{content:"+";margin-left:auto;font:800 22px/1 "Red Hat Display",sans-serif;color:var(--b)}
+.fold details[open] summary::after{content:"\2212"}
+.fold summary:focus-visible{outline:3px solid var(--hot);outline-offset:2px;border-radius:12px}
+.fold summary b{display:block;font-size:17.5px;line-height:1.4}.fold summary small{display:block;font-size:14.5px;color:var(--mute)}
+.fold .refs{margin-bottom:16px}
+.dc{}.dc td{font-variant-numeric:tabular-nums}.dc tr.g td{background:color-mix(in srgb,var(--hot) 8%,transparent)}
+.tree{margin:0 0 16px;border:2px dashed var(--mute);border-radius:16px;padding:14px}
+.ly{display:flex;gap:12px;align-items:flex-start}.ly p{margin:0;font-size:15px;color:var(--mute);line-height:1.5}
+.em{font-size:28px;line-height:1.2;flex:none}
+.ly .nm4{color:var(--ink);display:flex;flex-wrap:wrap;gap:0 9px;align-items:baseline}.nm4 b{font-size:20px}.nm4 span{font-size:14.5px;color:var(--mute)}
+.node{background:var(--panel);border-radius:12px;padding:12px 14px;margin-top:12px;display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:space-between;align-items:center}
+.node .big{margin:0;font-size:16px;font-weight:700;padding-left:40px}.big b{font:800 26px/1 "Red Hat Display",sans-serif;color:var(--p)}
+.arm{margin-left:14px;border-left:3px solid var(--p);padding-left:16px}
+.arm>*{position:relative}.arm>.node::before,.fm::before{content:"";position:absolute;left:-16px;top:24px;width:16px;border-top:3px solid var(--p)}
+.how{font-size:14px;color:var(--mute);margin:12px 0 2px}
+.fm{display:grid;grid-template-columns:3em minmax(0,1fr);gap:8px;padding:8px 0;border-bottom:1px solid var(--line)}.fm:last-child{border:0}
+.fm::before{top:20px;width:12px}.fm>b{font-size:15.5px}
+.fm ul{list-style:none;margin:0;padding:0;display:grid;gap:5px}
+.fm li{display:grid;grid-template-columns:3.6em minmax(0,1fr) 1.6em;gap:6px;align-items:center;font-size:14.5px}
+.dots{display:flex;flex-wrap:wrap;gap:3px}.dots i{width:10px;height:10px;border-radius:2px;background:var(--p)}
+.fm .n{text-align:right;font-weight:700}
+.see{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:8px;font-size:16px}.see li{padding-left:32px;position:relative}.see li>span{position:absolute;left:0}.see b{margin-right:5px}
+.say2{;margin:0 0 10px;padding:12px 16px;border-left:4px solid var(--hot);background:var(--panel);border-radius:0 10px 10px 0;font-size:16px}
+#layers a{color:var(--b)}
+.dec{grid-template-columns:108px minmax(0,1fr)}.dec>h3{white-space:nowrap}.near{grid-template-columns:max-content minmax(0,1fr)}
+@media(max-width:600px){.dec{grid-template-columns:1fr}}
+h1,h2{text-wrap:balance}
+.sn{font:800 1em/1.4 "Red Hat Display","Noto Sans KR",sans-serif;color:var(--p);font-variant-numeric:tabular-nums}
+.sum30{background:var(--panel)}.sum30 ul{margin:0;padding-left:1.4em;font-size:17.5px}.sum30 li{margin:0 0 10px;padding-left:4px}.sum30 a{color:var(--b)}
+.tocnav{border-block:1px solid var(--line);padding:clamp(24px,4vw,40px) max(5vw,16px)}
+.toc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px 28px}
+.toc h3{font-size:15px;color:var(--mute);margin:10px 0 2px}.toc ul{list-style:none;margin:0;padding:0}
+.toc a{display:flex;gap:8px;align-items:center;min-height:44px;color:var(--ink);text-decoration:none;border-top:1px solid var(--line);line-height:1.4;padding:6px 0}.toc a:hover{color:var(--b)}
+.toc a:focus-visible,.more:focus-visible{outline:3px solid var(--hot);outline-offset:2px}.toc .sn{flex:0 0 2em}
+.chartwrap{padding-top:clamp(24px,4vw,48px)}.chartwrap>h2{max-width:1120px;margin:0 auto 8px;color:#fff}.chartwrap>h2 .sn{color:#3cc6b6}
+.more{display:flex;align-items:center;gap:14px;background:#ffd60a;color:#111!important;border-radius:14px;padding:14px 20px;margin:0 0 20px;text-decoration:none;font-size:28px;line-height:1.3}
+.more b{display:block;font-size:20px;text-decoration:underline;text-underline-offset:4px}.more small{display:block;font-size:15px;margin-top:2px}.more:hover{background:#ffe45c}
+@media(max-width:900px){.toc{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.toc{grid-template-columns:minmax(0,1fr)}}
+.claim{font-size:clamp(21px,2.8vw,28px);font-weight:800;line-height:1.45;margin:0 0 14px}
+#purpose p{margin-top:0}#purpose a{color:var(--b)}
+.path{list-style:none;counter-reset:p;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:18px 0 26px;padding:0}
+.path li{counter-increment:p;background:var(--panel);border-radius:12px;padding:12px 16px;border-top:4px solid var(--line)}
+.path li.now{border-top-color:var(--hot)}.path li::before{content:counter(p);font:800 20px/1 "Red Hat Display",sans-serif;color:var(--p)}
+.path b,.path small{display:block}.path small{font-size:15px;color:var(--mute)}
+h2.hlp{font-size:22px;margin:0 0 8px}.help{margin:0 0 14px;padding-left:1.3em;font-size:17px}.help li{margin:0 0 6px}
+.limit{padding:12px 16px;border-left:4px solid var(--hot);background:var(--panel);border-radius:0 10px 10px 0}.by{text-align:right;color:var(--mute);margin:0}
+.part{background:var(--panel);padding:clamp(24px,4vw,40px) max(5vw,16px);border-top:6px solid var(--p)}
+.part .in{max-width:1120px;margin:0 auto}.part p{margin:0;font-size:17px}.part .pt{font:800 clamp(24px,3.6vw,36px)/1.3 "Red Hat Display","Noto Sans KR",sans-serif;margin:0 0 6px;text-wrap:balance}
+.turn{background:var(--band);color:#fff;border-top-color:#ff5c98;padding-block:clamp(36px,6vw,64px)}.turn p{margin:0 0 12px;color:#dbe3f7}.turn .pt{color:#fff;margin-bottom:14px}.turn b{color:#fff}
+.band.pf{padding-block:8px}.turn+.pf{padding-top:28px}
+.big{background:var(--panel);border-radius:14px}.big>summary{cursor:pointer;list-style:none;display:flex;gap:14px;align-items:center;padding:16px 20px}
+.big>summary::-webkit-details-marker{display:none}.big>summary::after{content:"+";margin-left:auto;font:800 30px/1 "Red Hat Display",sans-serif;color:var(--b)}
+.big[open]>summary::after{content:"\2212"}.big>summary:focus-visible{outline:3px solid var(--hot);outline-offset:2px;border-radius:14px}
+.big>summary h2{margin:0;font-size:clamp(19px,2.4vw,24px)}.big>summary small{display:block;font-size:15px;color:var(--mute);margin-top:3px}
+.big[open]{background:none}.big[open]>summary{background:var(--panel);border-radius:14px}.bd{padding:18px 0 28px}
+.ori .u{font-weight:700}.ori small{color:var(--mute)}.ori a{color:var(--ink);border-left:5px solid var(--c);padding-left:8px}
+.see b{margin-right:0}
+.claim{text-wrap:balance}.ori td:last-child a{display:inline-block}
+@media(max-width:700px){.ori thead{display:none}.ori,.ori tbody,.ori tr,.ori td{display:block;width:auto;min-width:0}.ori tr{border-bottom:1px solid var(--line);padding:12px 0}.ori td{border:0!important;padding:2px 0!important;display:flex;gap:10px}.ori td:nth-child(n+2)::before{flex:0 0 5.2em;color:var(--mute);font-weight:400;font-size:14.5px}.ori td:nth-child(2)::before{content:"원래 용도"}.ori td:nth-child(3)::before{content:"처음에는"}.ori td:nth-child(4)::before{content:"암에서는"}}
+@media(max-width:700px){.path{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header class="band"><div class="in">
+<h1>감염병 약은 1940~70년대에 몰려 나왔고, 구충제는 가축 약이 먼저였다</h1>
+<p>구충제·말라리아약, 항생제, 항진균제 주요 약을 나온 해 순서로 세 줄에 놓았습니다. 점 하나가 약 성분 하나입니다. 분홍 테두리는 암 용도변경 후보이거나 실제 항암제가 된 약이고, 아래에 약마다 근거 문헌을 붙였습니다.</p>
+<div class="figs" id="figs"></div>
+</div></header>
+
+<section class="band" id="purpose"><div class="in">
+<p class="claim">이 연대기는 "이 약이 암에 듣나?"에 답해 주지 않습니다. 대신 그 질문을 제대로 할 수 있게 해 줍니다.</p>
+<p>용도변경된 약을 이야기하는 커뮤니티에서 활동하다 보니, 약의 <b>원래 용도</b>와 <b>나중에 붙은 용도</b>를 헷갈려 하는 분이 많았습니다. 그래서 원래 용도부터 보여 드립니다.</p>
+<ol class="path">
+<li class="now"><b>원래 무엇에 쓰던 약인가</b><small>이 글</small></li>
+<li><b>어떤 모양으로 만들어졌나</b><small><a href="https://davidkangkr.github.io/drug-formulation-survey/docs/2026-12-25-fenbendazole-drug-terms.html" target="_blank" rel="noopener">약 용어 문서 (새 창)</a></small></li>
+<li><b>왜 암에서 다시 불려 나왔나</b><small>다음 글</small></li>
+</ol>
+<h2 class="hlp"><span aria-hidden="true">🌱</span> 이 글이 도움이 되는 것</h2>
+<ul class="help">
+<li>약이 처음에 무엇에 맞춰 만들어졌는지 알게 됩니다.</li>
+<li>"승인이 없다"를 "효과가 없다"나 "숨겼다"로 바로 읽지 않게 됩니다.</li>
+<li>용도변경은 별난 일이 아니지만, 끝까지 성공한 약은 드물다는 것을 알게 됩니다.</li>
+<li>왜 하필 이 약들인지 질문할 단서가 생깁니다.</li>
+</ul>
+<p class="limit"><b>알 수 없는 것:</b> 어떤 약을 먹을지, 효과가 있을지는 이 글로 알 수 없습니다.</p>
+<p class="by">꿈많은사람2</p>
+</div></section>
+
+<section class="band sum30" id="summary"><div class="in">
+<h2><span aria-hidden="true">⏱️</span> 30초 요약</h2>
+<ul>
+<li>구충제·말라리아약, 항생제, 항진균제의 주요 <b>약 성분 66개</b>를 나온 해 순서로 놓은 그림입니다. 점 하나가 성분 하나입니다.</li>
+<li><b>66개 중 36개</b>가 1940~70년대에 몰려 있습니다. 왜 이때였는지는 <a href="#timeline">그림을 보며 먼저 짐작해 보고</a>, 3번에서 견주어 보세요.</li>
+<li>동물 약으로 시작한 구충제 성분은 11개이고, 그중 <b>6개</b>는 나중에 사람 약으로도 승인됐습니다.</li>
+<li>나중에 암과 이어진 성분은 17개입니다. <a href="#origin">17개의 원래 용도</a>를 표로 모았습니다. 그중 실제 항암 치료로 승인된 것은 <b>3개</b>이고, 펜벤다졸의 사람 근거는 사례 보고뿐입니다.</li>
+<li>1부는 용도변경되기 전의 이야기, 2부는 같이 고민해 볼 질문입니다.</li>
+</ul>
+</div></section>
+<nav class="tocnav" aria-labelledby="toc"><div class="in"><h2 id="toc"><span aria-hidden="true">📑</span> 목차</h2><div class="toc"><div><h3>1부. 용도변경되기 전</h3><ul><li><a href="#layers"><span class="sn">1</span><span aria-hidden="true">💬</span>약이라는 말</a></li><li><a href="#timeline"><span class="sn">2</span><span aria-hidden="true">📈</span>연대기 그림</a></li><li><a href="#why-then"><span class="sn">3</span><span aria-hidden="true">🤔</span>왜 하필 이때였을까</a></li><li><a href="#define"><span class="sn">4</span><span aria-hidden="true">🦠</span>병과 병원체</a></li></ul></div><div><h3>1부 이어서</h3><ul><li><a href="#infection"><span class="sn">5</span><span aria-hidden="true">🔬</span>감염과 약의 원리</a></li><li><a href="#flow"><span class="sn">6</span><span aria-hidden="true">🌊</span>그림에서 보이는 흐름</a></li><li><a href="#decades"><span class="sn">7</span><span aria-hidden="true">🗓️</span>10년 단위로 보기</a></li><li><a href="#origin"><span class="sn">8</span><span aria-hidden="true">🏷️</span>17개의 원래 용도</a></li></ul></div><div><h3>2부. 같이 고민해 봅시다</h3><ul><li><a href="#cand"><span class="sn">9</span><span aria-hidden="true">🔎</span>왜 암 후보로 거론되나</a></li><li><a href="#questions"><span class="sn">10</span><span aria-hidden="true">❓</span>숙주, 감염원, 약</a></li><li><a href="#evidence"><span class="sn">11</span><span aria-hidden="true">🎗️</span>암 근거는 어디까지</a></li><li><a href="#ask"><span class="sn">12</span><span aria-hidden="true">💭</span>스스로 질문해 보기</a></li></ul></div><div><h3>다음 조사, 기준과 출처</h3><ul><li><a href="#next"><span class="sn">13</span><span aria-hidden="true">🧭</span>다음에 더 조사할 것</a></li><li><a href="#select"><span class="sn">14</span><span aria-hidden="true">🧺</span>약 성분을 고른 기준</a></li><li><a href="#sources"><span class="sn">15</span><span aria-hidden="true">📎</span>연도와 출처</a></li></ul></div></div></div></nav>
+<div class="part" id="part1"><div class="in"><p class="pt">1부. 용도변경되기 전</p><p>이 약들은 언제, 누구를 위해, 무엇을 상대하려고 나왔을까요?</p></div></div>
+<section class="band" id="layers"><div class="in">
+<h2><span class="sn">1</span> <span aria-hidden="true">💬</span> "약"은 무엇을 가리키는 말일까</h2>
+<p class="lead">"약"이라는 한마디에는 세 가지가 섞여 있습니다. 국내 동물용 펜벤다졸로 그려 보면 하나에서 여럿으로 갈라집니다.</p>
+<a class="more" href="https://davidkangkr.github.io/drug-formulation-survey/docs/2026-12-25-fenbendazole-drug-terms.html" target="_blank" rel="noopener"><span aria-hidden="true">📖</span><span><b>더 자세히 알려면 여기를 클릭하세요</b><small>사진으로 보는 약 용어: 성분, 제형, 제제, 제품, 제조사, 용량 (새 창)</small></span></a>
+<figure class="tree" aria-label="펜벤다졸 성분 1가지가 제제 12가지, 제품 70개로 갈라지는 그림">
+<figcaption class="ly"><span class="em" aria-hidden="true">💬</span><div><p class="nm4"><b>약</b> <span lang="zh-Hant">藥</span> <span lang="en">Medicine, Drug</span></p><p>아래 셋을 구분하지 않고 부르는 일상어</p></div></figcaption>
+<div class="node"><div class="ly "><span class="em" aria-hidden="true">🧪</span><div><p class="nm4"><b>성분</b> <span lang="zh-Hant">成分</span> <span lang="en">Active ingredient</span></p><p>몸이나 기생충에 실제로 작용하는 물질</p></div></div><p class="big">펜벤다졸 <b>1</b></p></div>
+<div class="arm">
+<div class="node"><div class="ly "><span class="em" aria-hidden="true">💊</span><div><p class="nm4"><b>제제</b> <span lang="zh-Hant">製劑</span> <span lang="en">Formulation</span></p><p>성분에 모양과 양을 정해 쓸 수 있게 만든 것</p></div></div><p class="big">모양과 함량 <b>12</b>가지</p></div>
+<div class="node"><div class="ly "><span class="em" aria-hidden="true">📦</span><div><p class="nm4"><b>제품</b> <span lang="zh-Hant">製品</span> <span lang="en">Product</span></p><p>회사가 허가받아 이름을 붙여 파는 것</p></div></div><p class="big">회사 32곳, <b>70</b>개</p></div>
+<p class="how">한 줄이 💊 제제 한 가지, 네모 하나가 📦 제품 하나입니다.</p>
+<div class="fm"><b>가루</b><ul><li><span class="st">4%</span><span class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="n">21</span></li><li><span class="st">0.8%</span><span class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="n">19</span></li><li><span class="st">10%</span><span class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="n">12</span></li><li><span class="st">5%</span><span class="dots" aria-hidden="true"><i></i><i></i></span><span class="n">2</span></li></ul></div><div class="fm"><b>액제</b><ul><li><span class="st">10%</span><span class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="n">7</span></li><li><span class="st">5%</span><span class="dots" aria-hidden="true"><i></i></span><span class="n">1</span></li></ul></div><div class="fm"><b>알약</b><ul><li><span class="st">250mg</span><span class="dots" aria-hidden="true"><i></i><i></i></span><span class="n">2</span></li><li><span class="st">500mg</span><span class="dots" aria-hidden="true"><i></i><i></i></span><span class="n">2</span></li><li><span class="st">50mg</span><span class="dots" aria-hidden="true"><i></i></span><span class="n">1</span></li></ul></div><div class="fm"><b>과립</b><ul><li><span class="st">22.2%</span><span class="dots" aria-hidden="true"><i></i></span><span class="n">1</span></li><li><span class="st">4%</span><span class="dots" aria-hidden="true"><i></i></span><span class="n">1</span></li><li><span class="st">0.8%</span><span class="dots" aria-hidden="true"><i></i></span><span class="n">1</span></li></ul></div>
+</div>
+</figure>
+<ul class="see">
+<li><span aria-hidden="true">🧪</span><b>성분만 보면</b> "펜벤다졸은 폐충에도 듣는다"에서 끝납니다.</li>
+<li><span aria-hidden="true">💊</span><b>제제까지 보면</b> 12가지 모두 먹이는 것이고, 주사나 바르는 것은 없다는 점이 보입니다. 성분이 같아도 제제가 다르면 몸에 흡수되고 닿는 정도가 달라질 수 있습니다.</li>
+<li><span aria-hidden="true">📦</span><b>제품까지 세면</b> 회사 32곳이 같은 12가지를 나누어 만든다는 점이 보입니다.</li>
+</ul>
+<p class="say2"><b>이 문서의 숫자는 이렇게 읽어 주세요.</b> 연대기의 점 66개는 🧪 성분이고, 국내 조사의 515개는 📦 제품입니다. 글에서는 읽기 쉽게 "약"이라고도 쓰지만, 숫자를 셀 때는 둘을 구분했습니다.</p>
+<p class="note">모양과 유효성분 함량이 같으면 한 가지 제제로 셌고, 함께 넣은 첨가제의 차이는 나누지 않았습니다. 여기 적은 함량은 제품에 든 양이고, 쓰는 양이 아닙니다. 물고기용 가운데 4개는 물에 풀어 몸을 담그는 방법도 함께 적혀 있습니다. 펜벤다졸로 등록된 것은 모두 71개지만, 1개는 다른 제품을 만드는 98% 원료라서 뺐습니다. 자료: <a href="https://davidkangkr.github.io/drug-formulation-survey/docs/2026-12-24-kahpa-veterinary-products-14-ingredients.html">국내 동물용의약품 515개 조사</a>. 성분과 제품의 구분은 <a href="https://www.law.cornell.edu/cfr/text/21/314.3">미국 연방규정 21 CFR 314.3</a>의 정의와도 견주었습니다.</p>
+</div></section>
+
+<div class="chartwrap" id="timeline"><h2><span class="sn">2</span> <span aria-hidden="true">📈</span> 연대기 그림</h2><p class="preq"><b id="preq"></b> 왜 하필 이때였을까요? 그림을 보면서 먼저 짐작해 보세요.</p><div class="chartcard">
+<div class="key">
+<span><i class="sw" style="background:var(--p)"></i>구충제·원충약</span>
+<span><i class="sw" style="background:var(--b)"></i>항생제</span>
+<span><i class="sw" style="background:var(--f)"></i>항진균제</span>
+<span><i class="sw" style="background:var(--mute)"></i>사람 약으로 시작</span>
+<span><i class="sq"></i>가축·동물 약으로 시작</span>
+<span><i class="ring"></i>암 용도변경 후보</span>
+</div>
+<div class="scroll" id="sc"><svg id="tl" role="img" aria-label="세 계열 약 개발 연대기"></svg></div>
+<p class="hint">휴대폰에서는 그림을 옆으로 밀어 보세요. 퀴닌(1820)은 왼쪽 끝 화살표로 표시했습니다. <a href="#why-then" style="color:var(--b)">짐작해 보셨다면, 배경 읽기</a></p>
+</div></div>
+
+
+<section class="band" id="why-then"><div class="in">
+<h2><span class="sn">3</span> <span aria-hidden="true">🤔</span> 왜 하필 이때였을까</h2>
+<div class="guess"><h3><span aria-hidden="true">☝️</span> 읽기 전에 먼저 골라 보세요</h3><p>무엇이 가장 큰 몫을 했을까요? 여러 개를 골라도 됩니다. 고른 것은 저장되지 않습니다.</p>
+<div><label><input type="checkbox">병원체를 발견하는 기술</label><label><input type="checkbox">약을 찾고 만드는 기술</label><label><input type="checkbox">전쟁</label><label><input type="checkbox">비어 있던 자리</label><label><input type="checkbox">낮은 허가 문턱</label><label><input type="checkbox">가축이라는 고객</label><label><input type="checkbox">이 그림이 만든 착시</label></div></div>
+<p class="lead">1940~70년대에는 여러 일이 겹쳤습니다. 어느 하나가 원인이라고 밝혀진 것은 아닙니다. 확인된 사실과 해석을 나누어 적었으니, 스스로 추정해 보세요.</p>
+<div class="wq">
+<h3>병원체를 발견하는 기술 덕분일까, 약을 만드는 기술 덕분일까?</h3>
+<p class="ans">시간 순서로 보면 <b>만드는 기술</b> 쪽이 더 가깝습니다. 병원체는 약이 몰리기 수십 년 전에 이미 많이 알려져 있었습니다.</p>
+<div class="lag"><div><span><b>세균 병원체 발견</b> 1873~1906</span><i><u style="left:10.8%;width:27.5%;background:var(--b)"></u></i></div><div><span><b>병원체만 고르는 약을 찾자는 생각</b> 1891~1935</span><i><u style="left:25.8%;width:36.7%;background:var(--f)"></u></i></div><div><span><b>많이 찾고 많이 만드는 기술</b> 1939~1946</span><i><u style="left:65.8%;width:5.8%;background:var(--p)"></u></i></div><div><span><b>이 그림에서 약이 몰린 때</b> 1940~1979</span><i><u style="left:66.7%;width:33.3%;background:var(--hot)"></u></i></div><div class="ax"><span>1860</span><span>1900</span><span>1940</span><span>1980</span></div></div>
+<div class="wt"><article>
+<p><b class="k1">확인된 사실</b></p><ul>
+<li><b>발견이 먼저였습니다.</b> 결핵균은 1882년, 콜레라균은 1883년, 장티푸스균은 1880년에 보고됐습니다. 회충과 촌충은 고대 기록에도 나옵니다. 그런데 이 그림에서 1930년 전에 나온 약은 퀴닌, 살바르산, 페니실린 셋뿐입니다.</li>
+<li><b>그 사이에 생각이 바뀌었습니다.</b> 에를리히는 1891년부터 병원체만 골라 작용하는 물질을 찾았고, 600가지가 넘는 화합물을 시험해 살바르산을 얻었습니다. 도마크가 1932년에 찾아 1935년에 발표한 프론토실은 합성한 물질로 몸속 세균 감염을 치료할 수 있음을 보였습니다.</li>
+<li><b>만드는 기술은 더 늦게 왔습니다.</b> 페니실린은 1928년에 발견됐지만 많은 환자에게 쓸 만큼 만든 것은 1943년 무렵부터입니다. 깊은 통에 공기를 넣어 곰팡이를 키우는 발효법이 열쇠였습니다. 1회분 값은 1943년 7월 20달러에서 3년 뒤 0.55달러로 떨어졌습니다. 1945년 무렵에는 페니실린의 구조가 밝혀져, 구조를 고친 후속 약의 길도 열렸습니다.</li>
+</ul></article><article>
+<p><b class="k2">해석</b>병원체를 아는 것은 필요했지만, 그것만으로 약이 나오지는 않았습니다. 모자랐던 것은 찾는 방법과 만드는 능력이었다고 볼 수 있습니다. 구충제도 비슷합니다. 기생충은 오래전부터 알았고, 남은 문제는 약을 찾아 만들고 팔 곳이었습니다.</p>
+<p><b class="k3">걸리는 점</b>둘은 깨끗이 나뉘지 않습니다. 병원체를 찾아 길러 내는 기술이 있어야 후보 물질을 그 병원체에 시험할 수 있습니다. 또 순서가 앞뒤로 이어진다고 해서 원인이라고 증명된 것은 아닙니다.</p>
+<ol class="refs"><li><a href="https://www.victorianweb.org/victorian/science/biology/bacteriology/chronology.html">세균학 연표: 병원체별 발견 연도</a></li><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC126866/">사람 기생충학의 역사 (Cox 2002)</a></li><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2790789">Bosch·Rosich 2008: 에를리히와 화학요법</a></li><li><a href="https://openstax.org/books/microbiology/pages/14-1-history-of-chemotherapy-and-antimicrobial-discovery">OpenStax 미생물학 교과서: 항미생물제 발견의 역사</a></li><li><a href="https://www.ars.usda.gov/midwest-area/peoria-il/national-center-for-agricultural-utilization-research/docs/penicillin-opening-the-era-of-antibiotics/">미국 농무부: 페니실린 대량 생산과 값</a></li></ol></article></div></div>
+<h3 class="wh">함께 겹친 다섯 가지 (눌러서 펼치기)</h3>
+<div class="fold">
+<details><summary><span><b>1. 찾는 방법이 생겼다 <span aria-hidden="true">🔎</span></b><small>흙 속 미생물을 차례로 시험하는 방법이 1940년대에 퍼졌습니다.</small></span></summary>
+<p><b class="k1">확인된 사실</b>왁스먼 연구실은 1939년 항생물질 연구팀을 꾸려 흙 속 방선균(실처럼 자라는 세균)을 하나하나 길러 시험했습니다. 여기서 악티노마이신(1940)과 스트렙토마이신(1943)이 나왔고, 이 방법을 여러 회사가 따라 했습니다. 30여 년 뒤 이버멕틴도 오무라 사토시가 일본 흙에서 기른 균에서 시작됐습니다.</p>
+<p><b class="k2">해석</b>우연히 발견하는 대신, 많이 모아 차례로 시험하는 길이 열렸습니다.</p>
+<p><b class="k3">걸리는 점</b>합성약인 벤즈이미다졸 구충제와 아졸 항진균제는 이 방법으로 설명되지 않습니다.</p>
+<ol class="refs"><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3911012">스트렙토마이신 발견의 역사: 왁스먼 연구실의 흙 미생물 시험</a></li><li><a href="https://www.nobelprize.org/prizes/medicine/2015/press-release/">노벨상 위원회, 2015년 생리의학상 발표문</a></li></ol></details>
+<details><summary><span><b>2. 전쟁이 수요와 돈을 만들었다 <span aria-hidden="true">⚔️</span></b><small>페니실린 공장과 말라리아약 연구가 2차대전 때 크게 늘었습니다.</small></span></summary>
+<p><b class="k1">확인된 사실</b>미국 정부는 2차대전 때 페니실린 공장 6곳을 760만 달러에 지었고, 전쟁이 끝난 뒤 운영하던 회사들에 340만 달러에 팔았습니다. 민간 공장 16곳에는 2,260만 달러가 들어갔습니다. 퀴닌 공급이 끊기자 말라리아약 후보도 1만 4천 가지 넘게 시험했고, 클로로퀸이 이때 다시 평가됐습니다.</p>
+<p><b class="k2">해석</b>전쟁 때 쌓은 설비와 경험이 이후 항생제 개발의 밑천이 됐다고 보는 연구자들이 있습니다.</p>
+<p><b class="k3">걸리는 점</b>정부가 공장을 다 지어 준 것은 아닙니다. 공장 건설비의 약 75%는 민간 회사가 냈고, 정부는 세금을 줄여 도왔습니다. 1970년대에 나온 약까지 2차대전으로 설명하기도 어렵습니다. 다만 아르테미시닌은 다른 전쟁과 이어집니다. 북베트남이 말라리아 문제로 도움을 청하자 중국이 1967년 523 프로젝트를 시작했습니다.</p>
+<ol class="refs"><li><a href="https://www.nber.org/system/files/working_papers/w27909/revisions/w27909.rev1.pdf">Gross·Sampat, NBER 2021: 2차대전 연구 동원과 그 뒤 (건설비 비율, 말라리아약 시험 수)</a></li><li><a href="https://en.wikipedia.org/wiki/History_of_penicillin">위키백과, 페니실린의 역사 (공장 수와 금액, Hobby 1985 인용)</a></li><li><a href="https://www.astmh.org/ASTMH/media/Documents/Presidential%20Addresses/1962-G-Robert-Coatney.pdf">Coatney 1962: 클로로퀸이 다시 발견된 과정</a></li><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4674626">아르테미시닌(칭하오수)의 짧은 역사, 2015</a></li></ol></details>
+<details><summary><span><b>3. 들어갈 자리가 비어 있었다 <span aria-hidden="true">🪑</span></b><small>약이 드물던 때라 새로 찾으면 새 계열이 되기 쉬웠습니다.</small></span></summary>
+<p><b class="k1">확인된 사실</b>항생제 계열의 거의 3분의 2가 1940년대 초에서 1960년대 중반 사이에 나왔습니다. 1970년 이후 승인된 새 계열은 2023년까지 8개입니다. 흙 미생물을 뒤지는 방법은 나중에 이미 아는 물질이 되풀이해 나오는 문제에 부딪혔습니다.</p>
+<p><b class="k2">해석</b>세균에 듣는 약이 드물던 때라 새로 찾은 물질이 곧 새 계열이 되기 쉬웠고, 자리가 차면서 어려워졌다고 볼 수 있습니다.</p>
+<p><b class="k3">걸리는 점</b>뒤에 줄어든 이유가 자리만은 아닙니다. 회사들이 오래 먹는 만성병 약으로 옮겨 간 점과, 새 항생제는 아껴 써야 해서 많이 팔기 어렵다는 점도 함께 꼽힙니다.</p>
+<ol class="refs"><li><a href="https://ourworldindata.org/golden-age-antibiotics">Our World in Data: 항생제의 황금기와 그 뒤</a></li><li><a href="https://pubs.rsc.org/en/content/articlehtml/2021/np/d1np00044f">Nat Prod Rep 2021: 같은 물질이 되풀이해 나오는 문제</a></li></ol></details>
+<details><summary><span><b>4. 허가 문턱이 지금보다 낮았다 <span aria-hidden="true">🚪</span></b><small>미국에서 효과 입증이 의무가 된 것은 1962년부터입니다.</small></span></summary>
+<p><b class="k1">확인된 사실</b>미국에서는 1938년부터 안전성 자료를 내야 했고, 효과까지 입증해야 하게 된 것은 1962년 법 개정부터입니다. 미국의 새 약 성분은 한 해 평균 41.5개(1951~62년)에서 16.1개(1963~70년)로 줄었습니다. 이것은 감염병 약만이 아니라 모든 약을 센 값입니다.</p>
+<p><b class="k2">해석</b>문턱이 낮을 때 더 많은 약이 더 빨리 나왔을 수 있습니다.</p>
+<p><b class="k3">걸리는 점</b>다섯 가지 가운데 이 그림과 가장 덜 맞습니다. 1940~70년대 약 성분 36개 중 19개가 1963년 이후에 나왔습니다. 미국 밖 회사의 약이 많고, 법이 줄어든 원인인지도 학자마다 다르게 봅니다. 비슷한 때 영국에서도 새 약을 찾는 효율이 떨어졌습니다.</p>
+<ol class="refs"><li><a href="https://www.fda.gov/about-fda/histories-product-regulation/promoting-safe-effective-drugs-100-years">미국 FDA: 약 규제 100년</a></li><li><a href="https://www.gwern.net/doc/statistics/decision/1973-peltzman.pdf">Peltzman 1973: 1962년 개정이 새 약을 줄였다는 분석</a></li><li><a href="https://reference.findlaw.com/lawandeconomics/5880-the-pharmaceutical-industry.pdf">Danzon: 다른 원인과 영국 비교를 함께 다룬 검토</a></li></ol></details>
+<details><summary><span><b>5. 구충제에는 가축이라는 고객이 있었다 <span aria-hidden="true">🐄</span></b><small>최근 추정치로 보면 동물약 쪽이 개발비는 적고 시장은 큽니다.</small></span></summary>
+<p><b class="k1">확인된 사실</b>한 검토 논문은 사람 구충제 대부분이 동물약 연구에서 넘어왔고, 연구를 이끈 것은 동물약 쪽의 상업적 필요였다고 적습니다. 개발비 추정치는 동물약 5천만~1억 달러, 사람 약 25억 달러 이상입니다. 구충제 시장도 동물 쪽 110억 달러, 사람 쪽 5억 달러로 차이가 큽니다.</p>
+<p><b class="k2">해석</b>기생충 약이 가장 필요한 사람들은 값을 치르기 어려웠고, 가축 주인은 살 수 있었습니다. 누가 고객이었나가 순서를 정했을 수 있습니다.</p>
+<p><b class="k3">걸리는 점</b>비용과 시장 이야기는 자료가 받쳐 주지만, "가축은 시험이 쉽다"는 말은 절반만 맞습니다. 소·양 기생충은 숙주 동물 안에서 길러야 해서 오히려 돈이 많이 듭니다. 또 위 금액은 최근 추정치이고, 1960~70년대 금액은 찾지 못했습니다.</p>
+<ol class="refs"><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7452592">구충제 발굴 검토: 개발비, 동물약에서 사람 약으로</a></li><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3732103">구충제 시장 규모와 개발 동기</a></li><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3111745">사람 구충제 후보 검토: 사람 쪽은 돈이 안 되고 동물 쪽은 된다</a></li></ol></details>
+</div>
+<h3 class="wh">그림을 10년씩 세어 보면 (성분 수)</h3>
+<table class="hb dc"><thead><tr><th>시기</th><th>구충제·원충약</th><th>항생제</th><th>항진균제</th><th>합계</th></tr></thead><tbody id="decrows"></tbody></table>
+<p class="ans">같은 황금기라도 몰린 때가 다릅니다. 항생제는 성분 12개 중 7개가 1940~50년대에, 구충제·원충약은 성분 15개 중 11개가 1960~70년대에 나왔습니다. 그래서 한 가지 이유로 모두 설명하기는 어렵습니다.</p>
+<div class="why"><h3><span aria-hidden="true">🪞</span> 그림이 만든 착시일 수도 있습니다</h3><ul>
+<li><b>뺀 약:</b> 1990년 이후가 비어 보이는 데에는 저희가 같은 계열의 후속 약을 많이 뺀 탓도 있습니다. 황금기의 후속 약도 함께 빠졌으므로, 실제 차이가 얼마나 되는지는 이 그림으로 알 수 없습니다.</li>
+<li><b>넣은 약:</b> 벤즈이미다졸은 일부러 거의 다 넣었습니다. 1970년대 성분 13개 중 5개가 벤즈이미다졸입니다.</li>
+<li><b>연도:</b> 발견한 해와 승인된 해가 섞여 있어 10년 경계에서는 자리가 바뀔 수 있습니다.</li>
+</ul><p style="margin:0;font-size:15.5px"><b>스스로 물어보기:</b> 위에 적은 배경 중 하나를 빼도 이 그림이 나왔을까요? 항생제와 구충제에서 답이 같을까요?</p></div>
+</div></section>
+
+<section class="band" id="define" style="padding-top:0"><div class="in">
+<h2><span class="sn">4</span> <span aria-hidden="true">🦠</span> "병"과 "병원체"는 무엇을 가리키는 말일까</h2>
+<p class="lead">기생충, 세균, 곰팡이, 바이러스는 <b>무엇이냐</b>를 가리키는 이름입니다. 병원체는 숙주와 만나 <b>어떤 일이 생기느냐</b>를 가리키는 이름입니다. 둘은 같은 말이 아닙니다.</p>
+<div class="defs">
+<article><h3>병 <small>감염에서 말하는 병</small></h3><p class="df">숙주와 미생물이 만난 결과로 숙주에 생긴 손상이 겉으로 드러난 것.</p><p>미생물이 몸에 있다는 사실만으로는 병이 아닙니다. 들어와 자리 잡는 것은 "감염"이라 하고, 감염되어도 손상이 없거나 드러나지 않을 수 있습니다.</p></article>
+<article><h3>병원체</h3><p class="df">숙주에게 손상을 일으킬 수 있는 미생물.</p><p>"일으킬 수 있는"이지 "언제나 일으키는"이 아닙니다. 같은 미생물이 한 숙주에서는 탈 없이 함께 살고, 다른 숙주에서는 병원체가 되기도 합니다.</p></article>
+</div>
+<div class="why"><h3>같은 미생물, 다른 결과</h3>
+<ul>
+<li><b>칸디다(곰팡이):</b> 몸속 미생물 군집이 온전한 사람에게는 함께 사는 미생물입니다. 면역이 억제된 사람, 항생제를 쓴 사람, 신생아에게는 병을 일으킬 수 있습니다.</li>
+<li><b>황색포도상구균(세균):</b> 약 30%의 사람이 코에 지니고 있고, 대부분은 해를 끼치지 않습니다. 그러나 때로는 감염을 일으킵니다.</li>
+</ul>
+<p style="margin:0 0 8px;font-size:15.5px">그래서 이 문서에 나오는 이름들은 "반드시 죽여야 할 것"의 목록이 아닙니다. 물어볼 것은 "무엇이 있나"와 함께 <b>"이 숙주에게 지금 어떤 손상이 생기고 있나"</b>입니다. 손상이 생겼거나 생길 위험이 클 때는 치료가 필요하므로, 그냥 두어도 된다는 뜻도 아닙니다.</p>
+<ol class="refs"><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC97744">Casadevall·Pirofski, Infection and Immunity 2000: 병, 병원체, 감염의 정의와 칸디다 예</a> (위 정의는 이 논문의 정의를 우리말로 옮긴 것)</li><li><a href="https://pubmed.ncbi.nlm.nih.gov/25483864/">"병원체란 무엇인가", Virulence 2014: 병을 일으키는 성질은 숙주와 미생물 사이 상호작용의 변하는 특징</a></li><li><a href="https://www.cdc.gov/staphylococcus-aureus/about">미국 CDC, 황색포도상구균</a></li></ol>
+</div>
+</div></section>
+<section class="band" id="infection" style="padding-top:0"><div class="in">
+<h2><span class="sn">5</span> <span aria-hidden="true">🔬</span> 감염과 약이 듣는 원리</h2>
+<p class="lead">감염 약은 모두 같은 원리로 듣습니다. 병원체에는 있고 우리 몸 세포에는 없거나 다르게 생긴 부분에 골라 작용합니다. 그래서 병원체가 우리 세포와 닮을수록 약을 만들기 어렵습니다. 실제로도 곰팡이약은 항생제보다 종류가 훨씬 적고, 곰팡이가 사람처럼 핵이 있는 세포라 골라 칠 표적이 적다는 점이 이유로 꼽힙니다(<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7460292" style="color:var(--b)">Wall·Lopez-Ribot 2020</a>, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8911111" style="color:var(--b)">Ivanov 등 2022</a>). 위 그림은 후속 항생제를 많이 빼고 그린 것이라 이 차이가 보이지 않습니다.</p>
+<div class="germ">
+<article style="--c:var(--b)"><h3><span aria-hidden="true">🦠</span> 세균</h3><p class="sub">핵이 없는 아주 작은 세포 하나 (결핵균, 포도상구균 등)</p>
+<div class="near">우리와 닮음<span style="--w:20%"></span></div>
+<p>우리 세포와 차이가 커서 약의 표적이 많습니다.</p>
+<ul><li>페니실린: 세균만 가진 세포벽을 못 만들게 함</li><li>테트라사이클린·독시사이클린, 클래리스로마이신: 세균의 단백질 공장(리보솜)을 막음</li><li>퀴놀론: 세균 DNA를 푸는 효소를 막음</li></ul></article>
+<article style="--c:var(--p)"><h3><span aria-hidden="true">🫧</span> 원충</h3><p class="sub">핵이 있는 세포 하나짜리 생물 (말라리아, 트리코모나스 등)</p>
+<div class="near">우리와 닮음<span style="--w:65%"></span></div>
+<p>우리처럼 핵이 있는 세포라 차이가 적습니다. 원충만의 살림살이를 노립니다.</p>
+<ul><li>클로로퀸: 말라리아 원충이 핏속 헤모글로빈을 먹고 남는 독성 찌꺼기를 처리하지 못하게 함</li><li>아르테미시닌: 원충 안의 철과 만나 원충을 손상시킴</li></ul></article>
+<article style="--c:var(--f)"><h3><span aria-hidden="true">🍄</span> 진균 (곰팡이)</h3><p class="sub">핵이 있는 세포, 효모나 실 모양 (칸디다, 아스페르길루스 등)</p>
+<div class="near">우리와 닮음<span style="--w:70%"></span></div>
+<p>사람 세포와 꽤 닮아서 약이 적고 늦게 나왔습니다. 세포막 재료가 다른 점을 노립니다.</p>
+<ul><li>아졸(이트라코나졸 등): 곰팡이 세포막 재료인 에르고스테롤을 못 만들게 함 (우리는 콜레스테롤을 씀)</li><li>암포테리신 B: 에르고스테롤에 붙어 막에 구멍을 냄</li><li>에키노칸딘: 곰팡이 세포벽을 막음</li></ul></article>
+<article style="--c:var(--p)"><h3><span aria-hidden="true">🪱</span> 기생충 (연충)</h3><p class="sub">세포가 아주 많은 동물 (회충, 요충, 촌충, 흡충 등)</p>
+<div class="near">우리와 닮음<span style="--w:85%"></span></div>
+<p>우리와 같은 동물이라 차이가 가장 적습니다. 기생충 쪽에서 미세하게 다른 부품을 노립니다.</p>
+<ul><li>벤즈이미다졸(메벤다졸, 알벤다졸, 펜벤다졸 등): 세포 뼈대를 만드는 튜불린에 붙어 뼈대 조립을 막음. 기생충 튜불린에 훨씬 더 잘 붙음</li><li>이버멕틴: 기생충 신경·근육에만 있는 통로를 열어 마비시킴</li><li>프라지콴텔: 흡충·촌충의 겉껍질을 망가뜨림</li></ul></article>
+</div>
+</div></section>
+
+<section class="band" id="flow"><div class="in">
+<h2><span class="sn">6</span> <span aria-hidden="true">🌊</span> 그림에서 보이는 흐름</h2>
+<div class="obs">
+<div><h3><span aria-hidden="true">🏆</span> 황금기는 1940~70년대</h3><p>세 계열 모두 새 약이 이 40년에 가장 많이 나왔습니다. 1990년 이후 새 계열을 연 사람 약은 이 목록에서 리네졸리드(2000), 에키노칸딘(2001), 답토마이신(2003), 이브렉사펀저프(2021) 정도로 드뭅니다.</p></div>
+<div><h3><span aria-hidden="true">🐄</span> 구충제는 가축이 먼저, 사람은 나중</h3><p>티아벤다졸, 피란텔, 알벤다졸, 이버멕틴, 트리클라벤다졸, 목시덱틴은 가축 시장에서 먼저 팔렸고, 사람 승인은 몇 년에서 수십 년 뒤였습니다. 늦은 사람 승인은 대개 기부, WHO, NIH, 비영리단체가 밀어 주었습니다. 펜벤다졸은 2024년 검토 논문 기준으로 미국 FDA와 유럽 EMA의 승인을 받지 않았습니다(<a href="https://pubmed.ncbi.nlm.nih.gov/39197912/" style="color:var(--b)">Anticancer Research 2024</a>). 승인 신청이 있었는지는 확인하지 못했습니다.</p></div>
+<div><h3><span aria-hidden="true">🏢</span> 같은 회사가 계속 나온다</h3><p>얀센은 레바미솔·메벤다졸·플루벤다졸에서 케토코나졸·이트라코나졸까지, 바이엘은 설파제·클로로퀸·니클로사마이드·프라지콴텔, 훽스트는 살바르산·펜벤다졸·시클로피록스를 냈습니다.</p></div>
+<div><h3><span aria-hidden="true">🔀</span> 약은 계열을 넘나든다</h3><p>플루사이토신은 항암 후보로 합성됐다가 곰팡이약이 됐고, 레바미솔은 구충제에서 1990년 미국 대장암 보조요법 약이 됐습니다. 라파마이신은 곰팡이약으로 찾았다가 면역억제제와 항암제 계열로 갔습니다.</p></div>
+</div>
+<p class="hint" style="margin-top:12px">위 네 가지는 연도와 회사 기록을 늘어놓았을 때 보이는 모양입니다. 회사의 의도를 보여 주는 증거는 아닙니다.</p>
+</div></section>
+
+<section class="band" id="decades" style="padding-top:0"><div class="in">
+<h2><span class="sn">7</span> <span aria-hidden="true">🗓️</span> 10년 단위로 보기</h2>
+<div class="ctl" id="ctl">
+<button id="f-all" data-f="all" aria-pressed="true">전체</button>
+<button id="f-p" data-f="p" aria-pressed="false">구충제·원충약</button>
+<button id="f-b" data-f="b" aria-pressed="false">항생제</button>
+<button id="f-f" data-f="f" aria-pressed="false">항진균제</button>
+<button id="f-c" data-f="c" aria-pressed="false">암 후보만</button>
+<button id="f-v" data-f="v" aria-pressed="false">가축 먼저만</button>
+</div>
+<div id="list" style="scroll-margin-top:80px"></div>
+</div></section>
+
+<section class="band" id="origin" style="padding-top:0"><div class="in">
+<h2><span class="sn">8</span> <span aria-hidden="true">🏷️</span> 암과 이어진 17개, 원래는 무엇에 쓰던 약일까</h2>
+<p class="lead">"원래 용도"는 이 약이 태어난 이유이고, "암에서는"은 나중에 붙은 이야기입니다. 둘은 같은 말이 아닙니다.</p>
+<div class="scroll"><table class="hb stack ori"><thead><tr><th>약 성분</th><th>원래 용도</th><th>누구의 약으로 시작했나</th><th>암에서는 지금 어디까지</th></tr></thead><tbody id="orirows"></tbody></table></div>
+<p class="note" style="margin-top:12px">원래 용도는 널리 알려진 쓰임을 한 줄로 줄인 것입니다. "사람 임상시험"은 시험이 등록되거나 결과가 나왔다는 뜻이고, 효과가 증명됐다는 뜻은 아닙니다. 단계를 누르면 근거 문헌으로 갑니다.</p>
+</div></section>
+
+<div class="part turn" id="part2"><div class="in">
+<p class="pre">여기까지가 태어난 이야기입니다.</p>
+<p class="pt">그런데 왜 암에서 다시 불려 나왔을까요?</p>
+<p>약 자체의 힘일까요, 몸속 미생물과 숙주의 관계일까요? 저는 두 가지 눈으로 이 질문을 따라가고 있습니다. 아직 가설입니다.</p>
+<p><b>2부. 같이 고민해 봅시다.</b> 답을 정해 놓은 글이 아닙니다. 끌리는 질문만 눌러서 펼쳐 보세요.</p>
+</div></div>
+<section class="band pf" id="cand"><div class="in"><details class="big"><summary><span><h2><span class="sn">9</span> <span aria-hidden="true">🔎</span> 이 약들은 왜 암 후보로 거론되나</h2><small>지금까지 나온 설명: 튜불린, 미토콘드리아, 그 밖의 작용</small></span></summary>
+<div class="bd"><div class="why">
+<ul>
+<li><b>튜불린:</b> 암세포는 빨리 나뉘고, 나뉠 때 튜불린 뼈대가 꼭 필요합니다. 빈크리스틴·탁솔 같은 항암제도 튜불린을 노립니다. 벤즈이미다졸이 사람 튜불린에도 약하게 붙는다는 점이 후보가 된 이유입니다.</li>
+<li><b>미토콘드리아:</b> 세포 속 에너지 공장인 미토콘드리아는 아주 오래전 세균에서 왔다고 봅니다. 그래서 미토콘드리아의 리보솜이 세균 것과 닮았고, 독시사이클린·클래리스로마이신이 여기에도 영향을 줍니다. 니클로사마이드는 미토콘드리아의 에너지 생산을 흩뜨립니다.</li>
+<li><b>그 밖의 작용:</b> 이트라코나졸은 곰팡이 효소 말고도 혈관 생성과 헤지호그 신호를 막고, 클로로퀸은 세포의 자기소화(오토파지)를 막습니다.</li>
+</ul>
+<p style="margin:0;font-size:14.5px;color:var(--mute)">이것은 후보가 된 이유일 뿐이고, 사람에서 효과가 증명됐다는 뜻은 아닙니다. 약마다 근거가 어디까지 왔는지는 <a href="#evidence" style="color:var(--b)">근거 섹션</a>에 있습니다.</p>
+</div>
+</div></details></div></section>
+<section class="band pf" id="questions"><div class="in"><details class="big"><summary><span><h2><span class="sn">10</span> <span aria-hidden="true">❓</span> 숙주, 감염원, 약: 다섯 가지 질문</h2><small>감염원별 제품 수, 사는 곳, 발견의 순서, 왜 이들만 문제인가, 누구의 불편함인가</small></span></summary>
+<div class="bd"><p class="ans" style="color:var(--mute)">2026년 12월 25일 아침 대화에서 나온 질문을 정리했습니다. 출발점은 <a href="https://davidkangkr.github.io/drug-formulation-survey/docs/2026-12-24-kahpa-veterinary-products-14-ingredients.html">국내 동물용의약품 515개, 성분 14개 조사</a>입니다. 대화에서 추정으로 남겼던 부분은 그 조사의 원자료(515개 제품의 효능·효과 원문)로 실제로 세어 보았습니다.</p>
+<div class="say">
+<p>병은 미생물만의 성질이 아니라 <b>숙주와의 관계</b>에서 생긴다.</p>
+<p>약은 그 관계만으로 나오지 않고, <b>만드는 사업자와 사는 고객</b>이 있어야 나온다.</p>
+<p>제형은 이 둘이 만나는 자리다.</p>
+</div>
+
+<div class="q"><h3 id="q1"><span class="sn">10-1</span> <span aria-hidden="true">🧭</span> 감염원별로 정리하면 어떤 모습일까?</h3>
+<blockquote>"목표하는 대상 즉 기생충 종류별 또는 감염원인 별로 정리하면 어떤 모습이 보일까?"</blockquote>
+<p class="ans">세어 보니 추정이 대체로 맞았습니다. 다만 장 속 선충은 "여러 성분이 경쟁"한다기보다 <b>이버멕틴 제품이 347개 중 220개</b>로 앞서 있었고, 추정표에 없던 <b>폐충</b>이 242개로 두 번째로 많았습니다.</p>
+<div class="bars" id="qbars"></div>
+<p class="note">515개 중 감염과 무관한 16개(사이클로스포린 안약·아토피약, 비타민 K3 등)를 뺀 499개를 나눴습니다. 한 제품이 여러 감염원을 적으면 여러 줄에 들어가서 합계가 499를 넘습니다. 성분 14개만 고른 조사라서, 줄이 짧다고 실제 시장이 작다는 뜻은 아닙니다. 효능 문구를 자동으로 나눈 결과이고, 일부를 뽑아 원문과 대조하는 검토는 아직 하지 않았습니다.</p>
+</div>
+
+<div class="q"><h3 id="q2"><span class="sn">10-2</span> <span aria-hidden="true">🏠</span> 감염원이 사는 곳으로도 정리되나?</h3>
+<blockquote>"감염원 사는 곳으로 정리도 되나요?"</blockquote>
+<p class="ans">됩니다. 사는 곳은 약이 가야 할 곳이라 제형과 바로 이어집니다. 추정했던 제형은 대부분 맞았습니다. 피부·몸 밖은 주사와 붓는 약, 심장사상충은 먹는 알약, 물고기는 가루와 물에 푸는 액제였습니다.</p>
+<div class="scroll"><table class="hb stack">
+<thead><tr><th>사는 곳</th><th>제품 수</th><th>많이 쓰인 제형</th><th>주요 성분</th></tr></thead>
+<tbody id="habrows"></tbody></table></div>
+<p class="note" style="margin-top:10px">"혈액·심장"은 심장사상충 성충이 사는 곳을 따라 붙인 이름입니다. 먹는 이버멕틴 예방약은 <a href="https://www.heartwormsociety.org/preventives" style="color:var(--b)">미국심장사상충학회 표</a>에서 "조직 단계 유충" 칸에 표시되고, "혈액 속 미세사상충" 칸에는 표시가 없습니다. 그러니 이 줄은 약이 핏속이나 심장의 성충에 듣는다는 뜻이 아닙니다.</p>
+<p class="ans" style="margin-top:14px">확인하려던 가설, "흡수가 적은 펜벤다졸은 장 속 줄에 몰려 있을 것"은 <b>절반만 맞았습니다.</b> 성분마다 효능 문구가 닿는 곳을 늘어놓으면 단계가 보입니다.</p>
+<div class="grad" id="grad"></div>
+<p class="note">펜벤다졸 제품은 71개 중 64개가 장 밖(돼지·소 폐충 45개, 물고기 아가미흡충 19개)도 효능에 적었습니다. 그런데 다른 제품을 만드는 원료 가루 1개를 뺀 70개가 모두 먹이는 약(가루 54, 액제 8, 알약 5, 과립 3)이고 주사나 붓는 약은 하나도 없습니다. 몸 깊은 곳과 피부까지 가는 주사·붓는 약은 이버멕틴(주사 75, 붓는 약 19)에 몰려 있습니다. 효능 문구는 허가된 주장이지 몸속 농도를 잰 값이 아니라는 점은 감안해야 합니다.</p>
+</div>
+
+<div class="q"><h3 id="q3"><span class="sn">10-3</span> <span aria-hidden="true">⏱️</span> 감염원이 먼저 발견되어야 약이 나오나?</h3>
+<blockquote>"감염원이 앞서 발견되어야 약들이 나오나요?"</blockquote>
+<p class="ans">꼭 그렇지는 않습니다. 세 가지 길이 있었습니다.</p>
+<div class="paths">
+<div><h4>원인을 모르고 약부터</h4><p>페루 리마에서 1631년 총독의 말라리아를 기나나무 껍질 가루로 고쳤다는 연구가 있고(널리 알려진 총독 부인 이야기는 전설로 봅니다), 껍질은 1620년대 말에서 1630년대 초에 유럽으로 건너갔습니다. 말라리아 원충은 1880년 11월 6일 라브랑이 알제리 군 병원에서 처음 봤습니다. 약이 원인보다 약 250년 앞섰습니다.</p>
+<ol class="refs"><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9833075">Miller 등, 퀴닌 발견의 역사 기록 (2022)</a></li><li><a href="https://www.cdc.gov/malaria/about/history/laveran.html">미국 CDC, 라브랑과 말라리아 원충 발견</a></li></ol></div>
+<div><h4>감염원을 알고 약을 찾음</h4><p>오무라 사토시 팀(일본 기타사토연구소)이 흙에서 키운 미생물을 머크로 보냈고, 머크는 배양액을 사료에 섞어, 기생충에 감염시킨 쥐에게 한 마리씩 거의 일주일 동안 먹여 시험했습니다. 캠벨이 강연에서 "1975년 5월 9일"의 쥐로 소개한 한 마리에서 기생충이 사라졌고, 이것이 이버멕틴의 시작입니다.</p>
+<ol class="refs"><li><a href="https://www.nobelprize.org/uploads/2018/06/campbell-lecture.pdf">캠벨 노벨상 강연 (2015)</a></li></ol></div>
+<div><h4>약이 먼저, 쓰임이 넓어짐</h4><p>이미 있는 약의 쓰임이 다른 병으로 넓어지는 길입니다. 위의 레바미솔(구충제에서 대장암)과 용도변경 후보 약들이 여기에 속합니다.</p></div>
+</div>
+<p class="ans">감염원을 아는 것과 약이 듣는 원리를 아는 것도 별개입니다. 벤즈이미다졸은 1961년 티아벤다졸부터 쓰였지만, 기생충의 미세소관이 사라진다는 관찰은 1975년, 튜불린에 붙는다는 실험은 1978년 무렵부터 나왔습니다.</p>
+<ol class="refs"><li><a href="https://pubmed.ncbi.nlm.nih.gov/1171646/">Borgers 등, 1975: 메벤다졸과 선충 장 세포의 미세소관</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/728472/">Friedman·Platzer, 1978: 벤즈이미다졸과 소 뇌 튜불린</a></li><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9771835">Gibson 등, 2022: 벤즈이미다졸 작용 연구로 1979년(Ireland 등), 1980년(Laclette 등)부터 인용</a></li></ol>
+</div>
+
+<div class="q"><h3 id="q4"><span class="sn">10-4</span> <span aria-hidden="true">🧫</span> 수많은 미생물 중 왜 이들만 문제를 일으키나?</h3>
+<blockquote>"수많은 미생물들이 있는데, 왜 이들만 문제를 일으키죠?"</blockquote>
+<p class="ans">사람에게 병을 일으킨다고 알려진 종은 <b>1,407종</b>입니다(2005년 집계: 세균 538, 곰팡이 317, 기생충 287, 바이러스 208, 원충 57). 이 가운데 58%는 동물에게서 사람으로 옮는 종입니다. 사람약과 동물약의 경계가 흐린 이유이기도 합니다. 전체 미생물 종 수는 추정치가 크게 갈려서, "1%에도 못 미친다"는 비율은 정확한 값이 아니라 크기를 가늠한 말로 봐야 합니다.</p>
+<ol class="refs"><li><a href="https://wwwnc.cdc.gov/eid/article/11/12/05-0997_article.htm">Woolhouse·Gowtage-Sequeria, Emerging Infectious Diseases 2005</a></li></ol>
+<p class="ans" style="margin-top:10px">대부분은 다음 관문을 모두 넘지 못합니다.</p>
+<ol style="font-size:15.5px;margin:0 0 8px;padding-left:22px"><li>체온과 산소 등 몸속 환경에서 살아남기</li><li>피부, 위산, 면역을 통과하기</li><li>몸속에서 양분을 얻어 늘어나기</li><li>다른 숙주로 옮겨 가기</li></ol>
+<p class="note">피해는 대개 먹고 번식하는 과정에서 생깁니다. 평소 해가 없는 균도 면역이 약해지거나 자리를 옮기면 병을 일으킬 수 있습니다.</p>
+</div>
+
+<div class="q"><h3 id="q5"><span class="sn">10-5</span> <span aria-hidden="true">🙋</span> 문제란 인간 숙주의 불편함인가?</h3>
+<blockquote>"여기서 문제란 인간 숙주의 불편함이죠?"</blockquote>
+<p class="ans">일부만 맞습니다. 증상이 없어도 장기가 상하거나 남에게 옮기면 문제입니다. 동물약에서는 누구의 문제인지가 갈립니다.</p>
+<div class="scroll"><table class="hb stack"><thead><tr><th>대상</th><th>문제의 내용</th><th>돈을 내는 이유</th></tr></thead><tbody>
+<tr><td>가축·양식 물고기</td><td>덜 자라고 죽음</td><td>주인의 경제적 손실</td></tr>
+<tr><td>개·고양이</td><td>동물의 고통</td><td>보호자의 걱정</td></tr>
+<tr><td>사람에게 옮는 기생충</td><td>사람의 감염</td><td>사람의 건강</td></tr></tbody></table></div>
+<p class="ans">515개 제품이 겨냥하는 동물을 세면 돼지 221, 소 197, 개 142, 어류 84, 닭 63, 고양이 60, 양·염소 50, 말 26개입니다(한 제품에 여러 동물). 가축과 양식이 앞섭니다. 약이 있는 감염원 목록은 해로운 순서라기보다 <b>누군가 돈을 내고 해결하려 한 문제의 목록</b>에 가깝습니다.</p>
+</div>
+
+<div class="q"><h3><span aria-hidden="true">💡</span> 꿈많은사람2의 관점</h3>
+<blockquote>"약이라는 개발과 생산은 돈이 들어가는 과정이라, 사업자와 고객입장을 배경에 깔고 있어야 한다는것이 맞았어요. 그리고 숙주와의 관계가 내가 계속 보고 있는 지점입니다."</blockquote>
+<ul style="font-size:16px;margin:0;padding-left:22px"><li><b>숙주와의 관계</b>는 약이 몸의 어디까지 가야 하는지를 정한다.</li><li><b>사업자와 고객의 사정</b>은 그런 약이 실제로 만들어지는지를 정한다.</li></ul>
+</div>
+
+<div class="q" id="microbiome"><h3>마이크로바이옴과 암 브리핑과 만나는 곳</h3>
+<p class="ans"><a href="https://davidkangkr.github.io/microbiome-cancer-briefings/">마이크로바이옴과 암 브리핑</a>의 목록과 요약을 읽고 이은 것입니다.</p>
+<div class="scroll"><table class="hb stack"><thead><tr><th>질문</th><th>이어지는 브리핑</th><th>이어지는 이유</th></tr></thead><tbody>
+<tr><td>10-2. 어디에 사는가</td><td><a href="https://davidkangkr.github.io/microbiome-cancer-briefings/briefings/2026-11-15_cao_tumor-microbe-microenvironment.html">Cao 2026, 종양 속 미생물과 미세환경</a></td><td>사는 곳에 "종양 안"이 더해진다</td></tr>
+<tr><td>10-4. 왜 이들만 문제인가</td><td><a href="https://davidkangkr.github.io/microbiome-cancer-briefings/briefings/2026-12-03_hu_gut-klebsiella-distant-cancer.html">Hu 2026, 장내 클렙시엘라와 먼 폐암</a></td><td>항생제 뒤 늘어난 장내 세균이 먼 폐암에 영향을 준다는 연구. 인과는 쥐 실험이고 사람 자료는 상관관계</td></tr>
+<tr><td>숙주와의 관계</td><td><a href="https://davidkangkr.github.io/microbiome-cancer-briefings/briefings/2026-11-24_verma_microbiome-modulation-cancer-therapies.html">Verma 2026, 항암 치료를 조절하는 마이크로바이옴</a></td><td>미생물이 약물 노출, 면역, 내약성을 바꾸는 길</td></tr>
+</tbody></table></div>
+<p class="ans" style="margin-top:12px">두 조사를 잇는 새 질문, <b>구충제나 항생제는 목표한 감염원만이 아니라 숙주의 미생물 군집도 바꾸는가?</b> 문헌을 찾아보니 항생제와 구충제의 답이 달랐습니다.</p>
+<div class="evl">
+<div style="--c:var(--lA)"><h4>항생제는 사람 장내 세균 군집을 바꾼다<span>사람 연구, 근거 강함</span></h4><p>사람 3명이 시프로플록사신을 5일씩 두 번 먹는 동안 10개월간 대변을 50번 넘게 분석했습니다. 며칠 만에 세균 다양성이 줄었고, 회복은 불완전해서 끝내 처음과 다른 모습으로 자리 잡았습니다. 같은 결과가 여러 연구에서 반복됩니다.</p><ol class="refs"><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3063582">Dethlefsen·Relman, PNAS 2011</a></li></ol></div>
+<div style="--c:var(--lB)"><h4>항생제와 면역항암제 효과<span>사람은 관찰, 원인은 쥐 실험</span></h4><p>폐·신장·방광암 환자 249명에서 면역항암제 전후 항생제를 쓴 사람의 생존이 더 나빴습니다. 반응이 좋은 환자의 장내 세균을 무균 쥐에 옮기면 쥐도 반응이 좋아졌습니다. 사람 자료는 관계를 보여 줄 뿐 원인을 증명하지 않습니다.</p><ol class="refs"><li><a href="https://pubmed.ncbi.nlm.nih.gov/29097494/">Routy 등, Science 2018</a></li><li><a href="https://presse.inserm.fr/en/?p=57870">프랑스 국립보건의학연구소(Inserm) 요약</a></li></ol></div>
+<div style="--c:var(--lD)"><h4>구충제(알벤다졸)와 장내 세균<span>사람 연구, 결과 엇갈림</span></h4><p>인도네시아 위약 대조 시험(150명)에서는 약 자체가 군집을 바꾼 직접 효과는 보이지 않았고, 감염이 남은 사람들에서만 차이가 났습니다. 가나 연구(53명)에서는 완치된 사람에서만 군집이 바뀌어, 약보다 기생충이 빠진 결과일 수 있다고 저자들이 말합니다. 펜벤다졸·메벤다졸·이버멕틴의 사람 연구는 이번에 확인하지 못했습니다.</p><ol class="refs"><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6084808/">Martin 등, PLoS NTD 2018</a></li><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10338455/">Appiah-Twum 등, Sci Rep 2023</a></li></ol></div>
+</div>
+<p class="note">그래서 항생제에서 숙주 미생물 군집으로 가는 선은 그릴 수 있지만, 구충제 쪽 선은 아직 점선입니다. 브리핑 주제 지도에서 "항암제 내성과 용도변경 약물"을 잇는 선을 근거가 없어 지운 것과 같은 기준입니다.</p>
+</div>
+
+<div class="q"><h3>암으로 이어지는 지점</h3>
+<p class="ans">기생충은 우리와 같은 동물이라 차이가 적지만, 그래도 기생충 쪽 부품을 골라 칠 수 있습니다. 암은 <b>숙주 자신의 세포</b>라 그 차이가 더 작고, 약이 장 속이 아니라 종양까지 가야 합니다. 구충제로 충분했던 제형이 암에서는 부족할 수 있는 이유입니다. 다만 먹는 약이냐 아니냐로 갈리지는 않습니다. 먹는 이버멕틴 심장사상충 약도 장 밖 조직에 있는 유충에 듣습니다(<a href="https://www.heartwormsociety.org/preventives" style="color:var(--b)">미국심장사상충학회 표</a>). 핵심은 <b>얼마나 흡수되어 그곳까지 닿느냐</b>입니다. 펜벤다졸은 빈속의 개에게 먹이는 양을 늘려도 흡수된 양이 뚜렷하게 늘지 않았습니다(<a href="https://uhra.herts.ac.uk/handle/2299/13222" style="color:var(--b)">개 6마리 연구</a>). 사람 종양에 얼마나 닿는지는 이 문서에서 확인하지 못했습니다.</p>
+<p class="note">이 자료는 약의 효과를 입증하거나 사용을 권하는 것이 아닙니다.</p>
+</div>
+
+</div></details></div></section>
+<section class="band pf" id="evidence"><div class="in"><details class="big"><summary><span><h2><span class="sn">11</span> <span aria-hidden="true">🎗️</span> 암과 이어진 약 성분 17개, 근거는 어디까지 왔나</h2><small>약마다 가장 높은 근거 단계와 참고 문헌</small></span></summary>
+<div class="bd"><p style="color:var(--mute);margin:0 0 16px">약마다 지금까지 나온 근거 가운데 가장 높은 단계를 표시했습니다. "사람 임상시험"은 시험이 등록되거나 결과가 나왔다는 뜻이고, 효과가 증명됐다는 뜻은 아닙니다. 용량은 일부러 적지 않았습니다.</p>
+<div class="lv" id="lv"></div>
+<div class="ev" id="ev"></div>
+</div></details></div></section>
+<section class="band pf" id="ask"><div class="in"><details class="big"><summary><span><h2><span class="sn">12</span> <span aria-hidden="true">💭</span> 독자 스스로 질문해 보기</h2><small>사라진 것, 사업자와 고객, 도달과 제형, 숙주, 내성, 근거의 끝</small></span></summary>
+<div class="bd"><p class="lead">여기까지의 숫자와 기록을 보고 스스로 물어볼 만한 질문 10개입니다. 답은 적지 않았습니다. 질문을 읽고 먼저 자기 생각을 정한 다음, 아래를 펼쳐 견주어 보세요.</p>
+<h3><span aria-hidden="true">🕳️</span> 사라진 것</h3><p class="ty">여기에 없는 것은 무엇이고, 왜 없을까요?</p>
+<div class="asks">
+<article><p class="fact">이 연대기의 66개는 주요 약 성분으로 골라 넣은 것입니다. 개발하다 그만둔 약은 따로 모으지 않았습니다.</p><p class="ask"><span>1.</span>기생충에는 들었는데 끝내 쓰이지 못한 약은 무엇일까요? 그만둔 까닭은 독성이었을까요, 돈이었을까요?</p><details><summary>가능한 설명과 찾아볼 자료</summary><ul><li>사람이나 가축에게 해로워서</li><li>효과는 있어도 팔릴 시장이 작아서</li></ul><p><b>찾아볼 자료:</b> 개발 중단 기록, 허가 취소 목록.</p></details></article>
+<article><p class="fact">펜벤다졸은 미국 FDA와 유럽 EMA의 승인을 받지 않았습니다(<a href="https://pubmed.ncbi.nlm.nih.gov/39197912/">2024년 검토 논문</a>). 왜 없는지는 이 문서에서 확인하지 못했습니다.</p><p class="ask"><span>2.</span>"승인이 없다"는 말만 보고, 거절된 것과 아무도 신청하지 않은 것을 구분할 수 있을까요?</p><details><summary>가능한 설명과 찾아볼 자료</summary><ul><li>심사를 받았지만 통과하지 못했다</li><li>신청한 곳이 없었다</li><li>개발하다 중간에 멈췄다</li></ul><p><b>찾아볼 자료:</b> 규제기관의 허가·반려 기록, 특허 기록.</p></details></article>
+</div>
+<h3><span aria-hidden="true">🏭</span> 사업자와 고객</h3><p class="ty">누가 돈을 내고, 누가 밀어 주었을까요?</p>
+<div class="asks">
+<article><p class="fact">이 연대기에서 동물 약으로 시작한 구충제 성분은 11개입니다. 그중 티아벤다졸, 피란텔, 알벤다졸, 이버멕틴, 트리클라벤다졸, 목시덱틴 6개가 사람 약으로도 승인됐습니다.</p><p class="ask"><span>3.</span>건너간 약과 건너가지 못한 약을 가른 것은 약의 성질일까요, 후원자가 있고 없고일까요?</p><details><summary>가능한 설명과 찾아볼 자료</summary><ul><li>흡수나 안전성 같은 약의 성질</li><li>WHO, 기부 사업, 비영리단체 같은 후원자</li></ul><p><b>찾아볼 자료:</b> 11개 성분마다 사람 시험 비용을 누가 냈는지.</p></details></article>
+<article><p class="fact">옥스펜다졸은 펜벤다졸이 몸속에서 바뀐 물질인데, 사람 시험까지 갔습니다. 미국 국립보건원 산하 두 기관(NIAID, NCATS)이 지원했고, 같은 용량으로 맞춘 사람의 몸속 노출량이 알벤다졸의 약 27배로 보고됐습니다(<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8765237">Bach 등 2022</a>).</p><p class="ask"><span>4.</span>왜 펜벤다졸이 아니라 옥스펜다졸이었을까요?</p><details><summary>가능한 설명과 찾아볼 자료</summary><ul><li>몸에 더 잘 흡수되어서</li><li>먼저 연구비를 받고 자료를 쌓아서</li></ul><p><b>찾아볼 자료:</b> 옥스펜다졸 시험 계획서. 위 27배는 알벤다졸과 비교한 값이고, 펜벤다졸과 사람에서 직접 비교한 값은 찾지 못했습니다.</p></details></article>
+</div>
+<h3><span aria-hidden="true">💊</span> 도달과 제형</h3><p class="ty">약이 가야 할 곳에 정말 닿았을까요?</p>
+<div class="asks">
+<article><p class="fact">국내 펜벤다졸 제품 70개(원료 1개 제외)는 모두 먹이는 약인데, 45개가 폐충에도 듣는다고 적었습니다. (<a href="#q2">10-2</a>)</p><p class="ask"><span>5.</span>약이 폐에 충분히 닿은 것일까요, 아니면 폐충이 적은 양에도 약한 것일까요?</p><details><summary>가능한 설명과 찾아볼 자료</summary><ul><li>흡수된 약이 폐까지 충분히 갔다</li><li>조금만 닿아도 폐충에는 넉넉했다</li></ul><p><b>찾아볼 자료:</b> 폐 조직 속 농도와 폐충에 필요한 농도. 둘째가 맞다면 "폐충에 듣는다"를 "폐의 다른 병에도 충분히 닿는다"로 넓혀 읽을 수 없습니다.</p></details></article>
+</div>
+<h3><span aria-hidden="true">🐟</span> 숙주와의 관계</h3><p class="ty">문제는 누구의 것이고, 숙주가 바뀌면 결과도 바뀔까요?</p>
+<div class="asks">
+<article><p class="fact">515개 제품이 겨냥한 동물은 돼지 221, 소 197, 개 142 순입니다. 같은 약도 동물마다 흡수와 분해가 다를 수 있습니다.</p><p class="ask"><span>6.</span>한 동물에서 된다는 사실은 다른 동물이나 사람에게 어디까지 말해 줄까요?</p><details><summary>가능한 설명과 찾아볼 자료</summary><ul><li>기생충이 같으면 결과도 비슷하다</li><li>숙주의 몸이 다르면 결과도 달라진다</li></ul><p><b>찾아볼 자료:</b> 같은 약을 여러 동물과 사람에게 쓴 흡수·분해 비교.</p></details></article>
+<article><p class="fact">가나 연구에서는 기생충이 사라진 사람에게서만 장내 세균 군집이 바뀌었습니다. (<a href="#microbiome">미생물 군집</a>)</p><p class="ask"><span>7.</span>기생충이 사라지면 숙주의 면역도 달라질까요? 그렇다면 암 연구에서 본 변화는 약의 직접 작용일까요, 숙주가 바뀐 결과일까요?</p><details><summary>가능한 설명과 찾아볼 자료</summary><ul><li>약이 암세포에 직접 작용했다</li><li>숙주의 면역이나 미생물 군집이 먼저 바뀌었다</li></ul><p><b>찾아볼 자료:</b> 구충 뒤 면역 연구, 기생충이 없는 동물로 한 암 실험.</p></details></article>
+</div>
+<h3><span aria-hidden="true">⏳</span> 시간과 내성</h3><p class="ty">오래 쓰면 상대는 어떻게 바뀔까요?</p>
+<div class="asks">
+<article><p class="fact">벤즈이미다졸 구충제는 1961년부터 쓰였습니다. 이 연대기에서 1990년부터 나온 구충제는 목시덱틴, 에모뎁사이드, 모네판텔 셋뿐입니다.</p><p class="ask"><span>8.</span>새 구충제가 드문 동안 기생충의 내성은 어디까지 왔을까요? 암세포의 내성과 닮은 점이 있을까요?</p><details><summary>가능한 설명과 찾아볼 자료</summary><ul><li>약이 붙는 자리(튜불린 등)가 바뀌었다</li><li>약을 밖으로 내보내거나 분해하게 됐다</li></ul><p><b>찾아볼 자료:</b> <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6198092/table/T1">구충제와 내성 연표</a>, 튜불린 변이 연구.</p></details></article>
+</div>
+<h3><span aria-hidden="true">📋</span> 근거의 끝</h3><p class="ty">시작한 것 말고, 끝까지 간 것은 무엇일까요?</p>
+<div class="asks">
+<article><p class="fact">암과 이어진 약 성분 17개 가운데 13개가 "사람 임상시험" 단계입니다. 시험이 등록만 된 것도 들어 있습니다. (<a href="#evidence">암 근거</a>)</p><p class="ask"><span>9.</span>13개 중 끝까지 가서 좋은 결과가 나온 것은 몇 개이고, 멈춘 것은 왜 멈췄을까요?</p><details><summary>가능한 설명과 찾아볼 자료</summary><ul><li>효과가 없어서</li><li>부작용 때문에</li><li>환자나 연구비가 모자라서</li></ul><p><b>찾아볼 자료:</b> 임상시험 등록부(ClinicalTrials.gov)의 진행 상태와 결과 칸.</p></details></article>
+<article><p class="fact">항암 치료로 승인까지 간 것은 레바미솔, 악티노마이신, 라파마이신 계열 셋입니다. (<a href="#evidence">암 근거</a>)</p><p class="ask"><span>10.</span>이 셋은 나머지와 무엇이 달랐을까요?</p><details><summary>가능한 설명과 찾아볼 자료</summary><ul><li>암에 작용하는 힘이 더 뚜렷했다</li><li>큰 시험을 끝까지 치를 회사나 기관이 있었다</li><li>함께 쓸 약이나 고친 물질을 찾았다</li></ul><p><b>찾아볼 자료:</b> 세 약의 승인 기록과 승인 근거가 된 시험.</p></details></article>
+</div>
+<h3><span aria-hidden="true">✏️</span> 이제 내 질문 만들기</h3><p class="ty">문서에서 눈에 걸린 숫자나 문장 하나를 고르고, 아래처럼 물어보세요.</p>
+<div class="why"><ul>
+<li>여기에 <b>없는 것</b>은 무엇인가?</li>
+<li>이 약은 <b>누가 돈을 내서</b> 나왔나?</li>
+<li>약이 그곳에 <b>닿았다는 증거</b>는 무엇인가?</li>
+<li>이것은 <b>누구에게 생긴 손상</b>인가? 숙주가 달라도 같은 일이 생기나?</li>
+<li>설명이 <b>둘 이상</b> 있다면, 무엇을 보면 갈라낼 수 있나?</li>
+</ul><p style="margin:0;font-size:14.5px;color:var(--mute)">가능한 설명은 서로 견주어 보라고 적은 것이고, 어느 쪽이 맞는지는 이 문서에서 확인하지 않았습니다. 약의 사용을 권하는 것도 아닙니다.</p></div>
+</div></details></div></section>
+<section class="band" id="next"><div class="in">
+<h2><span class="sn">13</span> <span aria-hidden="true">🧭</span> 다음에 더 조사할 것</h2>
+<p class="lead">아래 질문은 아직 답을 찾지 못했습니다. 조사하는 대로 다음 글에서 이어 가겠습니다. 다른 질문이나 알고 계신 자료가 있으면 함께 나눠 주세요.</p>
+<ul class="see">
+<li><span aria-hidden="true">💊</span>먹는 약은 장 밖의 목표까지 얼마나 닿을까요?</li>
+<li><span aria-hidden="true">🦠</span>구충제도 몸속 미생물 군집을 바꿀까요?</li>
+<li><span aria-hidden="true">📋</span>사람 임상시험 단계인 13개는 어디까지 갔고, 멈춘 것은 왜 멈췄을까요?</li>
+</ul>
+</div></section>
+
+<section class="band" id="select"><div class="in">
+<h2><span class="sn">14</span> <span aria-hidden="true">🧺</span> 약 성분 66개를 고른 기준과 과정</h2>
+<div class="sel">
+<div><h3>왜 이 약들인가</h3><ol>
+<li>출발점은 벤즈이미다졸 구충제가 감염병 약 전체 흐름 어디에 있는지 보려는 것이었습니다. 그래서 벤즈이미다졸 사람·가축 주요 약은 거의 다 넣었습니다.</li>
+<li>세 계열 각각에서 새 계열을 처음 연 약을 넣었습니다. 예: 첫 화학요법제 살바르산, 첫 설파제, 첫 퀴놀론, 첫 에키노칸딘.</li>
+<li>가축 약으로 시작해 사람에게 넘어간 길이 보이는 약을 넣었습니다. 예: 이버멕틴, 목시덱틴, 티아물린과 레파물린.</li>
+<li>우리 카페와 용도변경 연구(ReDO 등)에서 암 후보로 다루는 감염병 약, 그리고 실제 항암제가 된 감염병 약을 넣었습니다.</li>
+</ol></div>
+<div><h3>어떻게 골랐나</h3><ol>
+<li>약리학 교과서의 계열 목록에서 계열별 첫 약과 대표 약을 뽑았습니다.</li>
+<li>이 채널에서 이야기한 벤즈이미다졸 순서와 제형 특허 조사 대상 약(메벤다졸, 니클로사마이드, 이버멕틴, 이트라코나졸, 독시사이클린)을 더했습니다.</li>
+<li>암 후보는 <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6345075">ReDO_DB(용도변경 항암 후보 데이터베이스, 2018)</a>와 사람 대상 시험 등록 여부로 다시 걸렀습니다.</li>
+<li>연도와 회사는 WHO, FDA 관련 기록, 논문으로 확인할 수 있는 것은 확인했고, 나머지는 교과서 값에 "무렵"을 붙였습니다.</li>
+</ol></div>
+<div><h3>뺀 것과 한계</h3><ul>
+<li>백신, 항바이러스제, 소독제는 뺐습니다. 디술피람·메트포르민·시메티딘처럼 감염병 약이 아닌 용도변경 후보도 범위 밖입니다.</li>
+<li>항생제는 같은 계열의 후속 약(세팔로스포린 대부분, 결핵약 이소니아지드·리팜피신 등)을 많이 뺐습니다. 그래서 그림에서 항생제 수는 실제보다 훨씬 적게 보입니다.</li>
+<li>파벤다졸·캄벤다졸·옥시벤다졸 같은 가축용 중간 단계 벤즈이미다졸은 그림이 붐벼서 뺐습니다.</li>
+<li>암 후보 표시는 판단이 들어간 것입니다. 니타족사나이드처럼 연구는 있지만 표시하지 않은 약도 있습니다.</li>
+</ul></div>
+</div>
+</div></section>
+
+<footer class="band" id="sources"><div class="in">
+<h2><span class="sn">15</span> <span aria-hidden="true">📎</span> 연도와 출처에 대해</h2>
+<ul>
+<li>연도는 처음 만들거나 발견한 해를 쓴 약과 처음 승인되거나 팔린 해를 쓴 약이 섞여 있습니다. 반코마이신, 독시사이클린, 이미페넴과 1990년 이후 약은 대개 승인·판매 연도입니다. 두 해가 크게 다르면 설명에 적은 것도 있습니다. "무렵"이 붙은 연도는 자료마다 1~3년씩 다릅니다.</li>
+<li>알벤다졸: WHO는 1972년 합성, 사람 사용 1981년으로 적고, 미국 FDA 승인은 1996년입니다. 1975년 발견, 1982년 사람 승인으로 적은 자료도 있어 WHO 기록을 따랐습니다.</li>
+<li>"암 후보" 표시는 우리 카페와 용도변경 연구에서 자주 거론된다는 뜻이고, 효과가 증명됐다는 뜻이 아닙니다. "암 약이 됨"은 실제 항암 치료에 승인된 경우입니다. 약마다 근거는 <a href="#evidence">근거 섹션</a>에 있습니다.</li>
+<li>확인한 자료: <a href="https://www.who.int/news-room/feature-stories/detail/from-animal-use-to-a-mainstay-treatment-against-intestinal-worms-in-humans">WHO 알벤다졸 이야기</a>, <a href="https://tdr.who.int/newsroom/news/item/14-06-2018-first-new-treatment-for-river-blindness-approved-by-u-s-fda-in-20-years">WHO TDR 목시덱틴 승인</a>, <a href="https://pink.pharmaintelligence.informa.com/PS017663/JANSSENs-ERGAMISOL-LEVAMISOLE-APPROVED-AS-ADJUVANT-IN-DUKES-C-COLON-CANCER-WITH-5FU-AFTER-712-MONTH">레바미솔 대장암 승인 보도</a>, <a href="https://en.wikipedia.org/wiki/Praziquantel">프라지콴텔</a>, <a href="https://en.wikipedia.org/wiki/Moxidectin">목시덱틴</a>, <a href="https://en.wikipedia.org/wiki/Sporanox">이트라코나졸</a>, <a href="https://pubmed.ncbi.nlm.nih.gov/12742462/">라파마이신 발견</a>, <a href="https://cdn.clinicaltrials.gov/large-docs/70/NCT02234570/Prot_000.pdf">옥스펜다졸 1상(NCT02234570)</a>. 구충제 판매 연도는 <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6198092/table/T1">구충제와 내성 연표</a>와도 견주었습니다. 2026년 12월 25일에 고친 연도의 출처: <a href="https://en.wikipedia.org/wiki/Mepacrine">메파크린</a>, <a href="https://en.wikipedia.org/wiki/Vancomycin">반코마이신</a>, <a href="https://en.wikipedia.org/wiki/Minocycline">미노사이클린</a>, <a href="https://en.wikipedia.org/wiki/Clarithromycin">클래리스로마이신</a>, <a href="https://en.wikipedia.org/wiki/Retapamulin">레타파물린</a>. 나머지 연도는 약리학 교과서에 널리 실린 값입니다.</li>
+</ul>
+</div></footer>
+
+<script>
+{
+// [연도, 계열, 이름, 영문, 개발, 시작(h 사람 / a 동물만 / va 동물 먼저→사람 / b 사람·동물 함께), 설명, 암태그(0 없음 / 1 후보 / 2 암 약이 됨), 대략]
+const D=[
+[1820,'p','퀴닌','Quinine','펠티에·카방투 (프랑스)','h','기나나무 껍질에서 뽑아냄. 껍질 자체는 1600년대부터 씀',0,0],
+[1931,'p','메파크린','Mepacrine','바이엘','h','2차대전 때 군 말라리아약',0,0],
+[1934,'p','클로로퀸','Chloroquine','바이엘 합성, 미국이 재발견','h','1947년 무렵 널리 보급',1,0],
+[1939,'p','페노티아진(구충용)','Phenothiazine','미국 농무부 연구진 등','a','가축 구충제로 먼저 씀',0,1],
+[1947,'p','디에틸카바마진','DEC','레덜리','h','사상충 약',0,0],
+[1952,'p','피리메타민','Pyrimethamine','버로스 웰컴','h','말라리아·톡소플라스마',0,0],
+[1953,'p','피페라진(구충용)','Piperazine','여러 회사','b','회충·요충',0,1],
+[1959,'p','니클로사마이드','Niclosamide','바이엘','h','원래 달팽이 퇴치제로 개발, 사람 촌충약',1,1],
+[1960,'p','메트로니다졸','Metronidazole','롱프랑 (프랑스)','h','원충(트리코모나스) 약으로 시작, 나중에 세균에도',0,0],
+[1961,'p','티아벤다졸','Thiabendazole','머크','va','첫 벤즈이미다졸 구충제. 사람은 1960년대 후반',0,0],
+[1966,'p','레바미솔','Levamisole','얀센','b','1990년 미국에서 대장암 보조요법(5-FU와 함께) 승인',2,0],
+[1966,'p','피란텔','Pyrantel','화이자','va','가축 먼저, 나중에 사람 요충약',0,1],
+[1971,'p','메벤다졸','Mebendazole','얀센','h','사람 구충제로 개발. 미국 승인 1974',1,0],
+[1972,'p','알벤다졸','Albendazole','스미스클라인 동물약 부문','va','1972 합성, 가축 먼저, 사람 1981 (미국 FDA 1996)',1,0],
+[1972,'p','아르테미시닌','Artemisinin','투유유, 중국 523 프로젝트','h','개똥쑥에서 찾음. 2015 노벨상',1,0],
+[1974,'p','펜벤다졸','Fenbendazole','훽스트','a','가축·동물 약. 미국 FDA와 유럽 EMA의 승인은 없음(2024년 검토 논문)',1,1],
+[1975,'p','프라지콴텔','Praziquantel','바이엘·머크 (독일)','b','동물·사람 모두. 미국 사람 승인 1982',0,1],
+[1975,'p','옥스펜다졸','Oxfendazole','신텍스','va','펜벤다졸이 몸속에서 바뀐 물질. NIH 지원 사람 1상을 마치고 2상 진행 중',0,1],
+[1976,'p','플루벤다졸','Flubendazole','얀센','b','메벤다졸 가까운 친척',1,1],
+[1981,'p','이버멕틴','Ivermectin','머크 (오무라 사토시 흙 속 균, 1975)','va','가축 1981, 사람 1987 (머크 무상 기증). 2015 노벨상',1,0],
+[1983,'p','트리클라벤다졸','Triclabendazole','시바가이기','va','가축 먼저. 사람은 1990년대 WHO 권고, 미국 승인 2019',0,1],
+[1984,'p','니타족사나이드','Nitazoxanide','로시뇰 (파스퇴르 연구소), 로마크','h','원충·기생충. 미국 승인 2002',0,1],
+[1990,'p','목시덱틴','Moxidectin','아메리칸 사이아나미드','va','가축 1990 (아르헨티나), 사람 2018 (비영리단체 MDGH)',0,0],
+[2005,'p','에모뎁사이드','Emodepside','바이엘','a','동물약. 사람 임상 진행 중',0,1],
+[2009,'p','모네판텔','Monepantel','노바티스 동물약','a','양 구충제. 호주 회사가 사람 암 초기 임상을 시도',1,0],
+[2018,'p','타페노퀸','Tafenoquine','GSK·미군 연구소','h','재발 말라리아',0,0],
+
+[1910,'b','살바르산','Salvarsan','에를리히·훽스트','h','첫 화학요법제, 매독',0,0],
+[1928,'b','페니실린','Penicillin','플레밍 발견','h','대량 생산은 1941~44년 미국 제약사들',0,0],
+[1935,'b','프론토실(첫 설파제)','Prontosil','도마크·바이엘','h','1932 합성, 1935 발표',0,0],
+[1940,'b','악티노마이신','Actinomycin','왁스먼 연구실','h','항생물질로 찾았다가 항암제가 됨',2,0],
+[1943,'b','스트렙토마이신','Streptomycin','왁스먼 연구실·머크','h','첫 결핵 치료제',0,0],
+[1947,'b','클로람페니콜','Chloramphenicol','파크데이비스','h','',0,0],
+[1948,'b','클로르테트라사이클린','Chlortetracycline','레덜리','b','첫 테트라사이클린. 1950년대부터 가축 성장촉진제로도',0,0],
+[1952,'b','에리스로마이신','Erythromycin','일라이 릴리','h','',0,0],
+[1958,'b','반코마이신','Vancomycin','일라이 릴리','h','1950년대 발견(자료마다 1953~57), 1958 승인',0,0],
+[1959,'b','메티실린','Methicillin','비첨','h','',0,0],
+[1962,'b','날리딕산','Nalidixic acid','스털링','h','첫 퀴놀론',0,0],
+[1963,'b','젠타마이신','Gentamicin','쉐링','h','',0,0],
+[1967,'b','독시사이클린','Doxycycline','화이자','b','사람·동물 모두',1,0],
+[1971,'b','미노사이클린','Minocycline','레덜리','h','특허 1961, 승인 1971',0,0],
+[1979,'b','티아물린','Tiamulin','산도즈','a','돼지·닭 항생제',0,1],
+[1980,'b','아지트로마이신','Azithromycin','플리바 (크로아티아)','h','화이자가 들여와 1991년부터 판매',0,0],
+[1983,'b','시프로플록사신','Ciprofloxacin','바이엘','h','미국 승인 1987',0,0],
+[1980,'b','클래리스로마이신','Clarithromycin','다이쇼 (일본)','h','일본·미국 판매 1991',1,0],
+[1985,'b','이미페넴','Imipenem','머크','h','',0,0],
+[2000,'b','리네졸리드','Linezolid','파마시아','h','수십 년 만의 새 계열',0,0],
+[2003,'b','답토마이신','Daptomycin','큐비스트','h','',0,0],
+[2019,'b','레파물린','Lefamulin','나브리바','h','티아물린과 같은 계열. 바르는 레타파물린(2007)이 먼저 사람에게 왔고, 먹거나 주사하는 약은 처음',0,0],
+
+[1939,'f','그리세오풀빈','Griseofulvin','영국 연구진 (라이스트릭)','va','식물 병·동물 실험 먼저, 사람 1958~59',0,0],
+[1950,'f','니스타틴','Nystatin','뉴욕주 보건부 헤이즌·브라운','h','첫 항진균 항생물질. 승인 1954',0,0],
+[1955,'f','암포테리신 B','Amphotericin B','스퀴브','h','승인 1958 무렵',0,0],
+[1957,'f','플루사이토신','Flucytosine','로슈','h','항암 후보로 합성됐지만 효과가 없었고, 1968년부터 곰팡이 감염에 씀',3,0],
+[1969,'f','클로트리마졸','Clotrimazole','바이엘','h','바르는 약',0,0],
+[1969,'f','미코나졸','Miconazole','얀센','h','',0,0],
+[1972,'f','라파마이신','Rapamycin','에이어스트 (캐나다)','h','이스터섬 흙 속 균. 면역억제제(1999)와 항암 유도체로 감',2,0],
+[1975,'f','시클로피록스','Ciclopirox','훽스트','h','바르는 약',1,1],
+[1977,'f','케토코나졸','Ketoconazole','얀센','h','첫 먹는 아졸. 미국 1981. 전립선암에 쓰인 적 있음',1,0],
+[1978,'f','이트라코나졸','Itraconazole','얀센','h','특허 1978, 미국 승인 1992',1,0],
+[1981,'f','플루코나졸','Fluconazole','화이자','h','미국 승인 1990',0,0],
+[1991,'f','테르비나핀','Terbinafine','산도즈','h','무좀·손발톱',0,1],
+[2001,'f','카스포펀진','Caspofungin','머크','h','새 계열 (에키노칸딘)',0,0],
+[2002,'f','보리코나졸','Voriconazole','화이자','h','',0,0],
+[2006,'f','포사코나졸','Posaconazole','쉐링플라우','h','',0,0],
+[2015,'f','이사부코나졸','Isavuconazole','바실리아','h','',0,0],
+[2021,'f','이브렉사펀저프','Ibrexafungerp','사이넥시스','h','새 계열',0,0],
+[2023,'f','레자펀진','Rezafungin','시다라','h','',0,0]
+].map(r=>({y:r[0],l:r[1],n:r[2],e:r[3],d:r[4],u:r[5],t:r[6],c:r[7],a:r[8]}));
+
+const LN={p:'구충제·원충약',b:'항생제',f:'항진균제'};
+const US={h:'사람 약으로 시작',a:'동물 약',va:'동물 먼저 → 사람',b:'사람·동물 함께'};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+const nC=D.filter(x=>x.c>0&&x.c<3).length, nV=D.filter(x=>x.u==='va'||x.u==='a').length;
+const gold=D.filter(x=>x.y>=1940&&x.y<1980).length;
+document.getElementById('figs').innerHTML=
+`<div><b>${D.length}</b>약 성분</div><div><b>${gold}</b>1940~70년대에 나온 성분</div><div><b>${nV}</b>동물 약으로 시작한 성분</div><div class="hot"><b>${nC}</b>암과 이어진 성분</div>`;
+
+document.getElementById('preq').textContent=`약 성분 ${D.length}개 중 ${gold}개가 1940~70년대에 몰려 있습니다.`;
+
+const svg=document.getElementById('tl'), NS='http://www.w3.org/2000/svg';
+const X0=1900,X1=2026;
+function draw(){
+  const W=Math.max(svg.clientWidth,960), L=118, R=100, top=26;
+  const x=y=>L+(Math.max(y,X0)-X0)/(X1-X0)*(W-L-R);
+  let h='', yOff=top;
+  // 황금기 배경
+  const gx0=x(1940),gx1=x(1980);
+  const lanes=['p','b','f'];
+  const laid={};
+  for(const l of lanes){
+    const items=D.filter(d=>d.l===l).sort((a,b)=>a.y-b.y);
+    const ends=[];
+    for(const it of items){
+      const cx=x(it.y), w=12+it.n.replace(/\(.*\)/,'').length*13+6;
+      let r=0; while(ends[r]!==undefined && ends[r]>cx-6) r++;
+      ends[r]=cx+w; it.r=r; it.cx=cx;
+    }
+    laid[l]={items,rows:Math.max(ends.length,1)};
+  }
+  const RH=21;
+  let total=top;
+  for(const l of lanes) total+=laid[l].rows*RH+22;
+  const H=total+26;
+  h+=`<rect x="${gx0}" y="${top-12}" width="${gx1-gx0}" height="${H-top-14}" fill="var(--hot)" opacity=".07"/>`;
+  h+=`<text x="${(gx0+gx1)/2}" y="${top-1}" text-anchor="middle" font-size="13" font-weight="700" fill="var(--hot)">새 약이 몰린 1940~70년대</text>`;
+  for(let y=1900;y<=2020;y+=10){const xx=x(y);h+=`<line x1="${xx}" x2="${xx}" y1="${top+4}" y2="${H-22}" stroke="var(--line)"/><text x="${xx}" y="${H-6}" text-anchor="middle" font-size="13" fill="var(--mute)">${y}</text>`}
+  yOff=top+12;
+  for(const l of lanes){
+    const {items,rows}=laid[l]; const lh=rows*RH;
+    h+=`<text x="4" y="${yOff+14}" font-size="14" font-weight="700" fill="var(--${l})">${LN[l]}</text>`;
+    h+=`<line x1="${L-6}" x2="${W-16}" y1="${yOff+lh+8}" y2="${yOff+lh+8}" stroke="var(--line)" stroke-dasharray="3 4"/>`;
+    for(const it of items){
+      const cy=yOff+it.r*RH+10, cx=it.cx, col=`var(--${l})`;
+      const animal=it.u==='a'||it.u==='va';
+      if(it.c>0&&it.c<3) h+=`<circle cx="${cx}" cy="${cy}" r="8.5" fill="none" stroke="var(--hot)" stroke-width="2.5"/>`;
+      if(it.y<X0) h+=`<path d="M${cx+5} ${cy-6} L${cx-3} ${cy} L${cx+5} ${cy+6}" fill="none" stroke="${col}" stroke-width="2.5"/>`;
+      else if(animal) h+=`<rect x="${cx-5}" y="${cy-5}" width="10" height="10" fill="var(--bg)" stroke="${col}" stroke-width="3"/>`;
+      else h+=`<circle cx="${cx}" cy="${cy}" r="5.5" fill="${col}"/>`;
+      const lab=it.n.replace(/\(.*\)/,'')+(it.y<X0?' 1820':'');
+      h+=`<text x="${cx+11}" y="${cy+4.5}" font-size="13" ${it.c>0&&it.c<3?'font-weight="700" fill="var(--hot)"':'fill="var(--ink)"'}><title>${esc(it.y+' '+it.n+' · '+it.d)}</title>${esc(lab)}</text>`;
+    }
+    yOff+=lh+22;
+  }
+  svg.setAttribute('viewBox',`0 0 ${W} ${H}`); svg.setAttribute('height',H); svg.innerHTML=h;
+}
+let rafId=0;
+const ro=new ResizeObserver(()=>{ if(rafId) return; rafId=requestAnimationFrame(()=>{ rafId=0; draw(); }); });
+ro.observe(document.getElementById('sc'));
+draw();
+
+
+const LV={A:['승인된 항암 치료','var(--lA)'],B:['사람 임상시험','var(--lB)'],C:['사람 사례 보고만','var(--lC)'],D:['세포·동물 연구만','var(--lD)']};
+const E=[
+['레바미솔','A','구충제였던 약이 1990년 미국 FDA에서 3기 대장암 수술 후 5-FU와 함께 쓰는 보조요법으로 승인됐습니다. 나중에 더 나은 요법으로 바뀌었습니다.',[['FDA 승인 보도 (Pink Sheet, 1990)','https://pink.pharmaintelligence.informa.com/PS017663/JANSSENs-ERGAMISOL-LEVAMISOLE-APPROVED-AS-ADJUVANT-IN-DUKES-C-COLON-CANCER-WITH-5FU-AFTER-712-MONTH'],['Moertel 등, NEJM 1990: 레바미솔과 5-FU 대장암 보조요법','https://scilit.com/publications/abe51a66d629445b0691b17b7f311e38'],['메이오 클리닉: 이 시험의 환자 자료 설명','https://www.mayo.edu/research/documents/colonhtml/doc-10027976']]],
+['악티노마이신','A','흙 속 균에서 얻은 항생물질로 찾았지만, 사람 항생제로는 독성이 커서 닥티노마이신이라는 이름의 소아암(윌름스 종양 등) 항암제가 됐습니다.',[['미국 FDA 코스메겐(닥티노마이신) 제품 설명서','https://webarchive.library.unt.edu/web/20081028120628/http:/www.fda.gov/MEDWATCH/SAFETY/2004/nov_PI/Cosmegen_PI.pdf']]],
+['라파마이신','A','1975년 곰팡이 잡는 항생물질로 처음 보고됐습니다. 이후 면역억제제가 됐고, 같은 계열 템시롤리무스가 2007년 신장암 약으로 승인됐습니다.',[['Sehgal·Baker·Vézina, J Antibiot 1975: 새 항진균 항생물질 라파마이신 (2편)','https://pubmed.ncbi.nlm.nih.gov/1102509/'],['템시롤리무스(토리셀) FDA 승인 이력','https://drugs.com/history/torisel.html']]],
+['클로로퀸','B','교모세포종 환자 30명 정도의 작은 무작위 시험(멕시코, 2006)에서 표준 치료에 더했습니다. 세포의 자기소화(오토파지)를 막는 약으로 여러 암에서 연구됩니다.',[['ReDO 검토 논문: 클로로퀸·하이드록시클로로퀸 (2017)','https://pmc.ncbi.nlm.nih.gov/articles/PMC5718030'],['교모세포종 클로로퀸 시험 등록 NCT00224978','https://clinicaltrials.gov/study/NCT00224978']]],
+['니클로사마이드','B','전립선암에서 엔잘루타마이드와 함께 쓴 1상 시험이 있었습니다. 먹는 약은 핏속 농도가 충분히 오르지 않았고, 이것이 제형 연구가 필요한 이유가 됐습니다.',[['Schweizer 등, PLoS One 2018: 전립선암 1상','https://pmc.ncbi.nlm.nih.gov/articles/PMC5983471'],['시험 등록 NCT02532114','https://clinicaltrials.gov/study/NCT02532114']]],
+['메벤다졸','B','세포·동물 연구가 많고, 고등급 뇌종양(신경교종)에서 테모졸로마이드와 함께 쓰는 사람 시험이 등록됐습니다. 사례 보고도 몇 건 있습니다.',[['ReDO 검토 논문: 메벤다졸 (2014)','https://pmc.ncbi.nlm.nih.gov/articles/PMC4096024'],['신경교종 시험 등록 NCT01729260 (존스홉킨스)','https://clinicaltrials.gov/study/NCT01729260']]],
+['알벤다졸','B','치료가 듣지 않는 고형암 환자를 대상으로 한 1상 시험이 호주에서 있었습니다.',[['Pourgholami 등, Cancer Chemother Pharmacol 2010: 1상','https://link.springer.com/doi/10.1007/s00280-009-1157-8']]],
+['아르테미시닌','B','유도체 아르테수네이트로 대장암 수술 전 환자 20여 명을 대상으로 한 무작위 위약 대조 소규모 시험이 있었습니다.',[['Krishna 등, EBioMedicine 2015','https://pubmed.ncbi.nlm.nih.gov/26137537/']]],
+['이버멕틴','B','세포·동물 연구가 대부분이고, 전이성 유방암에서 면역항암제와 함께 쓰는 사람 시험이 등록돼 있습니다.',[['검토 논문, Am J Cancer Res 2018','https://pmc.ncbi.nlm.nih.gov/articles/PMC5835698'],['유방암 시험 등록 NCT05318469','https://clinicaltrials.gov/study/NCT05318469']]],
+['모네판텔','B','치료가 듣지 않는 고형암 1상 시험(호주)이 있었지만 맛과 위장 부작용으로 일찍 끝났습니다. 저자들도 근거를 초기 단계로 봅니다.',[['Mislang 등, Cancer Chemother Pharmacol 2020','https://ahro.austin.org.au/austinjspui/handle/1/24943']]],
+['독시사이클린','B','눈 주변 림프종(MALT형)에서 원인균으로 의심되는 클라미디아를 없애려는 1차 치료 2상 시험이 있습니다. 암 줄기세포 쪽 연구도 있습니다.',[['2상 시험 등록 NCT01820910','https://clinicaltrials.gov/study/NCT01820910']]],
+['클래리스로마이신','B','다발골수종에서 레날리도마이드·덱사메타손과 함께 쓰는 병용(BiRd)이 여러 시험에서 다뤄졌습니다.',[['ReDO 검토 논문: 클래리스로마이신 (2015)','https://pmc.ncbi.nlm.nih.gov/articles/PMC4341996'],['BiRd 대 Rd 시험 등록 NCT02516696','https://clinicaltrials.gov/study/NCT02516696']]],
+['시클로피록스','B','재발하거나 치료가 듣지 않는 혈액암 환자에게 먹는 시클로피록스를 쓴 1상 시험이 있었습니다.',[['시험 등록 NCT00990587','https://clinicaltrials.gov/study/NCT00990587']]],
+['케토코나졸','B','남성호르몬 생성을 막는 성질 때문에 전립선암 2차 호르몬 치료로 허가 외로 쓰였고, 3상 시험(CALGB 9583)도 있었습니다.',[['Small 등, J Clin Oncol 2004: 항안드로겐 중단 단독 또는 케토코나졸 병용','https://profiles.wustl.edu/en/publications/antiandrogen-withdrawal-alone-or-in-combination-with-ketoconazole/']]],
+['이트라코나졸','B','전립선암 무작위 2상 시험(2013) 등 여러 사람 시험이 있습니다. 혈관 생성과 헤지호그 신호를 막는 작용이 연구됩니다.',[['ReDO 검토 논문: 이트라코나졸 (2015)','https://pmc.ncbi.nlm.nih.gov/articles/PMC4406527'],['Antonarakis 등, Oncologist 2013: 전립선암 2상','https://pubmed.ncbi.nlm.nih.gov/23340005/']]],
+['플루벤다졸','B','백혈병·골수종 세포와 동물 이식 종양에서 미세소관을 막아 성장을 늦췄습니다. 사람 시험은 고등급 뇌종양(신경교종)에서 표준 치료에 더하는 시험 하나가 이집트에서 등록됐습니다. 2026년 12월 25일 확인한 등록 정보로는 아직 환자 모집 전이라 결과가 없습니다.',[['신경교종 시험 등록 NCT07847476 (아시우트 대학교)','https://clinicaltrials.gov/study/NCT07847476'],['Spagnuolo 등, Blood 2010','https://pesquisa.bvsalud.org/bvseps/resource/pt/mdl-20348394']]],
+['펜벤다졸','C','세포·생쥐 연구가 있고, 사람 근거는 사례 보고뿐입니다. 환자 3명 사례 묶음(2025)은 2026년 1월 저자의 이해관계 미공개로 철회됐고, 스스로 먹은 폐암 환자의 간 손상 사례(2021)가 있습니다. 등록된 사람 임상시험은 찾지 못했습니다.',[['Dogra 등, Sci Rep 2018: 세포·생쥐','https://pmc.ncbi.nlm.nih.gov/articles/PMC6085345'],['환자 3명 사례 묶음 (2025, 철회됨)','https://pmc.ncbi.nlm.nih.gov/articles/PMC12215191/'],['철회 공지 (Case Rep Oncol, 2026)','https://karger.com/cro/article/19/1/169/941881/Retraction-StatementPaper-by-William-Makis-Ilyes'],['폐암 환자 간 손상 사례 (Case Rep Oncol, 2021)','https://doaj.org/article/35082cf3258d48249057ff134cfc5710']],'효능 사례 묶음은 철회됨'],
+['플루사이토신','R','반대 방향 사례입니다. 1957년 항암 후보로 합성됐지만 암에는 효과가 없었고, 곰팡이를 잡는 성질이 나중에 발견돼 1968년부터 사람 곰팡이 감염에 쓰였습니다.',[['Delma 등, J Fungi 2021: 5-플루오로사이토신 내성 검토','https://www.mdpi.com/2309-608x/7/11/909']]]
+];
+const order={A:0,B:1,C:2,D:3,R:4};
+const LN2=n=>{const d=D.find(x=>x.n===n);return d?d.l:'p'};
+const slug=n=>'ev-'+D.findIndex(x=>x.n===n);
+const evh=E.map(([n,l,t,r,x])=>{const d=D.find(x=>x.n===n);const lab=l==='R'?['반대 방향','var(--f)']:LV[l];
+return `<article id="${slug(n)}" style="--c:${lab[1]}"><h3>${esc(n)}<span class="en">${esc(d?d.e:'')}</span><span class="lvl">${lab[0]}${x?` · ${esc(x)}`:''}</span></h3><p>${esc(t)}</p><ol>${r.map(([a,u])=>`<li><a href="${esc(u)}">${esc(a)}</a></li>`).join('')}</ol></article>`}).join('');
+document.getElementById('ev').innerHTML=evh;
+const cnt=k=>E.filter(e=>e[1]===k).length, mx=Math.max(...['A','B','C','D'].map(cnt));
+document.getElementById('lv').innerHTML=['A','B','C','D'].map(k=>`<div><span>${LV[k][0]}</span><i style="--c:${LV[k][1]};width:${cnt(k)?Math.max(cnt(k)/mx*100,4):0}%"></i><b>${cnt(k)}</b></div>`).join('');
+const hasEv=n=>E.some(e=>e[0]===n);
+const USE={"클로로퀸": "말라리아", "니클로사마이드": "촌충 감염. 처음에는 달팽이 퇴치제", "레바미솔": "회충 같은 선충 감염", "메벤다졸": "요충, 회충 등 장 속 기생충 감염", "알벤다졸": "가축의 기생충 감염, 이어서 사람의 기생충 감염", "아르테미시닌": "말라리아", "펜벤다졸": "가축과 개·고양이 등 동물의 기생충 감염", "플루벤다졸": "사람과 가축의 장 속 기생충 감염", "이버멕틴": "가축의 몸속·몸 밖 기생충, 이어서 사람의 회선사상충증", "모네판텔": "양의 위장 속 선충 감염", "악티노마이신": "세균을 잡는 항생물질로 발견. 독성이 커서 항생제로는 쓰지 못함", "독시사이클린": "세균 감염", "클래리스로마이신": "호흡기 감염 등 세균 감염", "라파마이신": "곰팡이를 잡는 항생물질로 발견", "시클로피록스": "피부 곰팡이 감염 (바르는 약)", "케토코나졸": "곰팡이 감염", "이트라코나졸": "곰팡이 감염"};
+document.getElementById('orirows').innerHTML=['p','b','f'].map(l=>D.filter(d=>d.l===l&&d.c>0&&d.c<3).sort((a,b)=>a.y-b.y).map(d=>{const v=LV[E.find(e=>e[0]===d.n)[1]];return `<tr><td><b style="color:var(--${l})">${esc(d.n)}</b> <small>${d.y}</small></td><td class="u">${esc(USE[d.n])}</td><td>${US[d.u]}</td><td><a href="#${slug(d.n)}" style="--c:${v[1]}">${v[0]}</a></td></tr>`}).join('')).join('');
+function openTo(){const t=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1)));if(!t)return;const d=t.closest('details')||t.querySelector(':scope > .in > details.big');if(d&&!d.open){d.open=true;t.scrollIntoView()}}
+addEventListener('hashchange',openTo);
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(a&&a.hash===location.hash)openTo()});
+setTimeout(openTo,0);
+
+const QG=[['장 속 선충 (회충 등)',347,'이버멕틴 220 · 펜벤다졸 50 · 프라지콴텔 복합제 49 · 알벤다졸 21'],['폐충',242,'이버멕틴 169 · 펜벤다졸 45 · 알벤다졸 20'],['몸 밖 기생충 (옴·이·진드기)',168,'이버멕틴 167 (거의 독점)'],['조충 (촌충)',84,'프라지콴텔 47 · 펜벤다졸 17 · 알벤다졸 14 · 플루벤다졸 12'],['세균',73,'독시사이클린 60 (사실상 혼자)'],['물고기 아가미·피부 흡충',70,'프라지콴텔 41 · 펜벤다졸 19 · 알벤다졸 10'],['심장사상충',52,'이버멕틴 47 · 프라지콴텔 복합제 5 (개·고양이 예방약)'],['간질 등 몸속 흡충',44,'이버멕틴 24 (22개는 클로르설론 복합제) · 알벤다졸 20'],['원충',15,'물고기 원충 복합제 등'],['곰팡이',4,'이트라코나졸 3']];
+document.getElementById('qbars').innerHTML=QG.map(([n,c,t])=>`<div><span class="t">${n}</span><span class="b"><i style="width:${(c/347*60).toFixed(1)}%"></i><b>${c}</b><small>${t}</small></span></div>`).join('');
+const HB=[['장 속',351,'가루 114 · 알약 102 · 주사 75 · 붓는 약 21','이버멕틴 220 · 프라지콴텔 53 · 펜벤다졸 50'],['폐',242,'가루 98 · 주사 71 · 과립 23 · 붓는 약 20','이버멕틴 169 · 펜벤다졸 45 · 알벤다졸 20'],['간·담관 등 몸속',44,'주사 23 · 알약 10 · 과립 7 · 액제 4','이버멕틴 24 · 알벤다졸 20'],['혈액·심장',52,'알약·씹는 알약 51 · 바르는 액 1','이버멕틴 47 · 프라지콴텔 복합제 5'],['피부·몸 밖',168,'주사 75 · 가루 52 · 붓는 약 20 · 과립 14','이버멕틴 167'],['물고기 아가미·피부',70,'가루 39 · 물에 푸는 액제 30','프라지콴텔 41 · 펜벤다졸 19 · 알벤다졸 10']];
+document.getElementById('habrows').innerHTML=HB.map(r=>`<tr><td><b>${r[0]}</b></td><td>${r[1]}</td><td>${r[2]}</td><td>${r[3]}</td></tr>`).join('');
+const HS=['장 속','폐','간·몸속','혈액·심장','피부·몸 밖','물고기 아가미'];
+const GR=[['메벤다졸 13',['장 속']],['옥시벤다졸 7',['장 속']],['플루벤다졸 13',['장 속','폐']],['펜벤다졸 71',['장 속','폐','물고기 아가미']],['알벤다졸 31',['장 속','폐','간·몸속','물고기 아가미']],['이버멕틴 222',['장 속','폐','간·몸속','혈액·심장','피부·몸 밖']]];
+document.getElementById('grad').innerHTML=GR.map(([n,on])=>`<div><b>${n}</b><span class="chips">${HS.map(h=>`<span class="${on.includes(h)?'on':''}">${h}</span>`).join('')}</span></div>`).join('');
+document.getElementById('decrows').innerHTML=[1930,1940,1950,1960,1970,1980,1990,2000,2010].map(k=>{const g=D.filter(d=>d.y>=k&&d.y<k+10),n=l=>g.filter(d=>d.l===l).length;return `<tr${k>=1940&&k<1980?' class="g"':''}><td><b>${k}년대</b></td><td>${n('p')}</td><td>${n('b')}</td><td>${n('f')}</td><td><b>${g.length}</b></td></tr>`}).join('');
+const list=document.getElementById('list');
+function render(f){
+  const ok=d=>f==='all'||d.l===f||(f==='c'&&d.c>0&&d.c<3)||(f==='v'&&(d.u==='va'||d.u==='a'));
+  const rows=D.filter(ok).sort((a,b)=>a.y-b.y||a.l.localeCompare(b.l));
+  const groups={};
+  for(const d of rows){const k=d.y<1900?1800:Math.floor(d.y/10)*10;(groups[k]=groups[k]||[]).push(d)}
+  list.innerHTML=Object.keys(groups).sort((a,b)=>a-b).map(k=>{
+    const g=groups[k];
+    const head=k==1800?'1800년대':k+'년대';
+    return `<div class="dec"><h3>${head}<small>성분 ${g.length}개</small></h3><div class="items">${g.map(d=>`
+<div class="it${d.c>0&&d.c<3?' cand':''}" style="--c:var(--${d.l})">
+<div class="top"><span class="yr">${d.y}${d.a?' 무렵':''}</span><span class="nm">${esc(d.n)}</span><span class="en">${esc(d.e)}</span></div>
+<div class="dev">${esc(d.d)}</div>
+${d.t?`<div class="note">${esc(d.t)}</div>`:''}
+<div class="tags"><span class="tag" style="color:var(--${d.l});border-color:var(--${d.l})">${LN[d.l]}</span><span class="tag${d.u==='va'||d.u==='a'?' v':''}">${US[d.u]}</span>${d.c===1?'<span class="tag h">암 후보</span>':''}${d.c===2?'<span class="tag k">암 약이 됨</span>':''}${d.c===3?'<span class="tag">항암 후보였던 약</span>':''}</div>
+${hasEv(d.n)?`<div style="margin-top:6px"><a href="#${slug(d.n)}">근거 문헌 보기</a></div>`:''}
+</div>`).join('')}</div></div>`}).join('') || '<p>해당하는 약이 없습니다.</p>';
+}
+render('all');
+document.getElementById('ctl').addEventListener('click',e=>{
+  const b=e.target.closest('button'); if(!b) return;
+  for(const x of document.querySelectorAll('#ctl button')) x.setAttribute('aria-pressed',x===b);
+  render(b.dataset.f);
+});
+}
+</script>
+</body>
+</html>
