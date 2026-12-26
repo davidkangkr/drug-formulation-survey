@@ -33,9 +33,9 @@
 
 - **[공개적으로는 부정, 기관은 특허 — 펜벤다졸 기록을 읽는 법](https://davidkangkr.github.io/drug-formulation-survey/docs/2026-12-14-fenbendazole-public-denial-institutional-patents.html)**: 사람 허가가 없는 동물용 구충제 펜벤다졸에 한국 대학·병원 재단이 제형 특허를 낸 기록을, 사람 허가가 있는 여덟 약의 배경 위에서 읽습니다.
 - **[펜벤다졸 제형 특허 7건 상세 — 한 건씩 카드로 읽기](https://davidkangkr.github.io/drug-formulation-survey/docs/2026-12-26-fenbendazole-formulation-patents-detail.html)**: 포함된 특허 7건을 출원인, 제형, 풀려는 문제, 핵심 데이터, 동물·사람 데이터 유무로 한 건씩 정리했습니다. 특허 본문의 사람 데이터는 0건입니다.
-- [약은 있는데 몸에 안 들어간다 — 용도 변경 약물 '제형' 특허를 조사한 이유와 결과](https://davidkangkr.github.io/Repurposing-Drugs-in-Oncology/2026-12-13-repurposed-drug-formulation-patents.html): 사람 허가가 있는 여덟 약의 제형 특허 101건을 조사한 해설입니다. 다른 저장소(Repurposing-Drugs-in-Oncology)에 있습니다.
-- [용도 변경 약물 제형 특허 — 회원용 요약](https://davidkangkr.github.io/Repurposing-Drugs-in-Oncology/2026-12-13-repurposed-drug-formulation-patents-member.html): 여덟 약 제형 특허 조사의 짧은 요약입니다. 다른 저장소에 있습니다.
-- [용도 변경 약물 제형 특허 상세 자료 — 약물별 제형과 풀려는 문제 (101건)](https://davidkangkr.github.io/Repurposing-Drugs-in-Oncology/2026-12-13-repurposed-drug-formulation-patents-detail.html): 여덟 약 101건을 약물별로 펼친 상세 자료입니다. 다른 저장소에 있습니다.
+- [약은 있는데 몸에 안 들어간다 — 용도 변경 약물 '제형' 특허를 조사한 이유와 결과](docs/2026-12-13-repurposed-drug-formulation-patents.html): 사람 허가가 있는 여덟 약의 제형 특허 101건을 조사한 해설입니다.
+- [용도 변경 약물 제형 특허 — 회원용 요약](docs/2026-12-13-repurposed-drug-formulation-patents-member.html): 여덟 약 제형 특허 조사의 짧은 요약입니다.
+- [용도 변경 약물 제형 특허 상세 자료 — 약물별 제형과 풀려는 문제 (101건)](docs/2026-12-13-repurposed-drug-formulation-patents-detail.html): 여덟 약 101건을 약물별로 펼친 상세 자료입니다.
 
 ## 조사 내용은 이 순서로
 
