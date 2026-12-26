@@ -31,11 +31,13 @@
 
 ## 특허 쪽 기록
 
-- **[공개적으로는 부정, 기관은 특허 — 펜벤다졸 기록을 읽는 법](https://davidkangkr.github.io/drug-formulation-survey/docs/2026-12-14-fenbendazole-public-denial-institutional-patents.html)**: 사람 허가가 없는 동물용 구충제 펜벤다졸에 한국 대학·병원 재단이 제형 특허를 낸 기록을, 사람 허가가 있는 여덟 약의 배경 위에서 읽습니다.
-- **[펜벤다졸 제형 특허 7건 상세 — 한 건씩 카드로 읽기](https://davidkangkr.github.io/drug-formulation-survey/docs/2026-12-26-fenbendazole-formulation-patents-detail.html)**: 포함된 특허 7건을 출원인, 제형, 풀려는 문제, 핵심 데이터, 동물·사람 데이터 유무로 한 건씩 정리했습니다. 특허 본문의 사람 데이터는 0건입니다.
-- [약은 있는데 몸에 안 들어간다 — 용도 변경 약물 '제형' 특허를 조사한 이유와 결과](docs/2026-12-13-repurposed-drug-formulation-patents.html): 사람 허가가 있는 여덟 약의 제형 특허 101건을 조사한 해설입니다.
-- [용도 변경 약물 제형 특허 — 회원용 요약](docs/2026-12-13-repurposed-drug-formulation-patents-member.html): 여덟 약 제형 특허 조사의 짧은 요약입니다.
-- [용도 변경 약물 제형 특허 상세 자료 — 약물별 제형과 풀려는 문제 (101건)](docs/2026-12-13-repurposed-drug-formulation-patents-detail.html): 여덟 약 101건을 약물별로 펼친 상세 자료입니다.
+특허는 효과가 증명됐다는 뜻이 아니며, 어떤 약의 복용도 권하지 않습니다.
+
+- **[공개적으로는 부정, 기관은 특허 — 펜벤다졸 기록을 읽는 법](https://davidkangkr.github.io/drug-formulation-survey/docs/2026-12-14-fenbendazole-public-denial-institutional-patents.html)**: 사람에게 승인되지 않은 동물용 구충제 펜벤다졸에, 한국의 대학과 병원 재단은 왜 항암 제형 특허를 냈을까요? 공개 발언과 특허 기록을 나란히 놓고 읽습니다.
+- **[펜벤다졸 항암 제형 특허 7건 상세](https://davidkangkr.github.io/drug-formulation-survey/docs/2026-12-26-fenbendazole-formulation-patents-detail.html)**: 찾은 특허 7건을 노린 병, 제형, 시험 자료, 발명자, 지금 상태까지 한 건씩 카드로 정리했습니다. 5건은 지금도 등록이 유지되고 있고, 특허 본문의 사람 데이터는 0건입니다.
+- **[약은 있는데 몸에 안 들어간다 — 해설](https://davidkangkr.github.io/drug-formulation-survey/docs/2026-12-13-repurposed-drug-formulation-patents.html)**: 다른 병의 약을 암에 써 보려 할 때 먼저 부딪히는 벽. 승인된 여덟 약의 제형 특허 101건을 조사한 이유와 결과입니다.
+- **[약은 있는데 몸에 안 들어간다 2 — 짧게](https://davidkangkr.github.io/drug-formulation-survey/docs/2026-12-13-repurposed-drug-formulation-patents-member.html)**: 약마다 어떤 제형을 시도했는지 짧게 훑습니다. 여덟 약이 처음이라면 여기부터 보셔도 됩니다.
+- **[암에 써 보려는 여덟 약의 제형 특허 101건 — 전체 자료](https://davidkangkr.github.io/drug-formulation-survey/docs/2026-12-13-repurposed-drug-formulation-patents-detail.html)**: 약, 상태, 낱말로 골라 볼 수 있습니다. 95건에 암이 적혀 있고, 46건은 등록이 유지되고 있습니다(2026-12-26 Google Patents 기준).
 
 ## 조사 내용은 이 순서로
 

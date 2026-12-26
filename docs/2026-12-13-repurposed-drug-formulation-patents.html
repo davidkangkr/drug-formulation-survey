@@ -1,679 +1,257 @@
 <!DOCTYPE html>
-<html lang="ko">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>약은 있는데 몸에 안 들어간다 — 용도 변경 약물 '제형' 특허를 조사한 이유와 결과</title>
-<meta name="description" content="메벤다졸·니클로사마이드 등 용도 변경 약물 8종의 제형 특허를 조사했다. 특허는 효능의 증거가 아니라 누가 어디에 돈을 걸었는지의 지도다. 흡수 병목, 약물별 지형, 출원인들이 다양한 제형을 시도한 이유를 일반 독자용으로 풀어 설명한다.">
-<meta name="keywords" content="용도 변경 약물, 제형 특허, 메벤다졸, 니클로사마이드, 이버멕틴, 이트라코나졸, 디설피람, 메트포르민, 독시사이클린, 시메티딘, 생체이용률, 종양 내 세균, 꿈많은사람2">
-<style>
-  * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
-  body {
-    margin: 0; background: #ffffff; color: #1c1c1e;
-    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
-    font-size: 17px; line-height: 1.78; word-break: keep-all; overflow-wrap: break-word;
-  }
-  main { max-width: 720px; margin: 0 auto; padding: 28px 20px 64px; }
-  h1 { font-size: 27px; line-height: 1.4; margin: 8px 0 10px; letter-spacing: -0.02em; }
-  h2 { font-size: 21px; line-height: 1.45; margin: 52px 0 14px; padding-top: 22px; border-top: 2px solid #1c1c1e; letter-spacing: -0.01em; }
-  h2 .no { color: #6b4fa1; margin-right: 6px; }
-  h3 { font-size: 18px; margin: 30px 0 8px; }
-  p { margin: 0 0 15px; }
-  ul, ol { margin: 0 0 15px; padding-left: 22px; }
-  li { margin-bottom: 7px; }
-  a { color: #5a3d99; text-decoration: underline; text-underline-offset: 3px; }
-  .byline { color: #666; font-size: 14.5px; margin-bottom: 6px; }
-  .lead { font-size: 18px; line-height: 1.75; }
-  .toc { background: #f7f5fc; border: 1px solid #e3dcf2; border-radius: 12px; padding: 16px 20px; margin: 24px 0 8px; }
-  .toc p { margin: 0 0 8px; font-weight: 700; font-size: 15px; }
-  .toc ol { margin: 0; padding-left: 20px; font-size: 15.5px; }
-  .toc li { margin-bottom: 4px; }
-  .callout { border-radius: 12px; padding: 16px 18px; margin: 20px 0; font-size: 16px; }
-  .callout p:last-child { margin-bottom: 0; }
-  .callout.key { background: #f7f5fc; border-left: 5px solid #6b4fa1; }
-  .callout.warn { background: #fdf6ec; border-left: 5px solid #d98a1f; }
-  .callout.plain { background: #f4f4f5; border-left: 5px solid #9a9aa0; }
-  .badge { display: inline-block; font-size: 12.5px; font-weight: 700; line-height: 1.5;
-    padding: 1px 9px; border-radius: 999px; vertical-align: 2px; margin-right: 5px; white-space: nowrap; }
-  .badge.ai { background: #6b4fa1; color: #fff; }
-  .badge.human { background: #1d7a4f; color: #fff; }
-  .badge.animal { background: #b56a12; color: #fff; }
-  .badge.patent { background: #e8e8ec; color: #444; border: 1px solid #c9c9d1; }
-  figure { margin: 24px 0; text-align: center; }
-  figure svg { max-width: 100%; height: auto; }
-  figcaption { font-size: 14px; color: #555; line-height: 1.65; margin-top: 10px; text-align: left; }
-  .twobox { display: grid; grid-template-columns: 1fr; gap: 14px; margin: 20px 0; }
-  @media (min-width: 560px) { .twobox { grid-template-columns: 1fr 1fr; } }
-  .twobox .box { border: 1.5px solid #d9d2ea; border-radius: 12px; padding: 16px 18px; background: #fdfcff; }
-  .twobox .box h4 { margin: 0 0 8px; font-size: 16.5px; color: #5a3d99; }
-  .twobox .box p, .twobox .box li { font-size: 15.5px; }
-  .twobox .box ul { margin-bottom: 0; }
-  .drugcard { border: 1px solid #e2e2e8; border-radius: 12px; padding: 16px 18px; margin: 16px 0; }
-  .drugcard h4 { margin: 0 0 8px; font-size: 17.5px; }
-  .drugcard p:last-child { margin-bottom: 0; }
-  .drugcard.thin { background: #fafafa; }
-  #liposome-wrap { position: relative; width: 100%; max-width: 420px; margin: 0 auto; aspect-ratio: 1 / 1; }
-  #liposome-canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: none; }
-  #liposome-fallback { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; }
-  .legend { display: flex; gap: 18px; justify-content: center; flex-wrap: wrap; font-size: 14.5px; margin-top: 6px; }
-  .legend .dot { display: inline-block; width: 12px; height: 12px; border-radius: 50%; vertical-align: -1px; margin-right: 5px; }
-  footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid #ddd; font-size: 14.5px; color: #555; line-height: 1.7; }
-  .small { font-size: 14.5px; color: #555; }
-</style>
-
-<style id="pro-theme">
-:root{--ink:#191924;--muted:#5b5b6b;--accent:#6b4fa1;--accent-dark:#4a3577;--line:#e6e1f2;--soft:#f8f7fc}
-body{font-family:'Pretendard',-apple-system,'Segoe UI','Malgun Gothic',sans-serif;color:var(--ink);letter-spacing:-.01em}
-h1{font-size:1.7rem;font-weight:800;letter-spacing:-.02em;line-height:1.35;color:var(--ink)}
-h2{font-size:1.28rem;font-weight:800;letter-spacing:-.015em;border-bottom:2px solid var(--accent);padding-bottom:7px}
-h3{font-weight:750}
-p,li{color:#262633}
-a{color:var(--accent-dark);text-decoration-color:#c9bce8;text-underline-offset:3px}
-a:hover{text-decoration-color:var(--accent)}
-.card,.pat,.drugcard{border:1px solid var(--line);border-radius:14px;box-shadow:0 1px 3px rgba(74,53,119,.06),0 8px 24px rgba(74,53,119,.05);background:#fff}
-.callout{border-radius:14px}
-figure{background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:16px 12px}
-figcaption{color:var(--muted)}
-footer{color:var(--muted)}
-.badge{letter-spacing:.01em}
-header{box-shadow:0 10px 30px rgba(74,53,119,.22)}
-nav a{background:#fff;box-shadow:0 1px 3px rgba(74,53,119,.08)}
-nav a:hover{background:var(--soft)}
-dt{color:var(--muted)} .pno a{text-decoration:none} .pno a:hover{text-decoration:underline}
-</style>
-</head>
-<body>
-<main>
-
-<p class="byline">꿈많은사람2 · 2026년 12월 12일 · 해설</p>
-
-<header style="background:linear-gradient(135deg,#4a3577,#6b4fa1);color:#fff;border-radius:16px;padding:20px 18px;margin:0 0 24px">
-  <div style="display:flex;gap:16px;align-items:flex-start;flex-wrap:wrap">
-    <svg viewBox="0 0 90 130" width="72" height="104" role="img" aria-label="설명하는 스틱맨" style="flex:0 0 auto">
-      <g stroke="#fff" stroke-width="4" stroke-linecap="round" fill="none">
-        <circle cx="45" cy="22" r="14" fill="#fff" stroke="none"/>
-        <line x1="45" y1="36" x2="45" y2="78"/>
-        <line x1="45" y1="50" x2="78" y2="34"/>
-        <line x1="45" y1="50" x2="18" y2="66"/>
-        <line x1="45" y1="78" x2="26" y2="112"/>
-        <line x1="45" y1="78" x2="64" y2="112"/>
-      </g>
-      <circle cx="40" cy="20" r="2.2" fill="#4a3577"/>
-      <circle cx="50" cy="20" r="2.2" fill="#4a3577"/>
-      <path d="M39 27 Q45 31 51 27" stroke="#4a3577" stroke-width="2" fill="none" stroke-linecap="round"/>
-    </svg>
-    <div style="flex:1 1 260px;min-width:240px">
-      <div style="background:#fff;color:#1c1c1e;border-radius:14px;padding:14px 16px;position:relative">
-        <p style="margin:0;font-weight:700;font-size:1.05rem;line-height:1.55">잠깐, 먼저 이것만 알고 읽어 주세요.</p>
-        <p style="margin:.5em 0 0;line-height:1.65">아래 여덟 약은 모두 <strong>이미 사람용으로 허가된 약</strong>입니다. 암 치료제로 허가된 것은 하나도 없습니다. 사람에게 써 온 약이라 안전성 자료는 어느 정도 있는데, 암에 쓰려면 원래 용도보다 <strong>높은 혈중농도</strong>가 필요해서 제형 문제가 생깁니다. 그래서 이 조사는 약효가 아니라, <strong>몸에 들어가게 만들려는 제형 특허</strong>를 모았습니다.</p>
-      </div>
-      <p style="margin:14px 0 6px;font-size:.92rem;opacity:.92">조사 대상 여덟 가지 약과 원래 용도</p>
-      <div style="display:flex;flex-wrap:wrap;gap:6px;font-size:.88rem">
-        <span style="background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.45);border-radius:20px;padding:3px 11px">메벤다졸 · 구충제</span>
-        <span style="background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.45);border-radius:20px;padding:3px 11px">니클로사마이드 · 구충제</span>
-        <span style="background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.45);border-radius:20px;padding:3px 11px">이버멕틴 · 항기생충제</span>
-        <span style="background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.45);border-radius:20px;padding:3px 11px">이트라코나졸 · 항진균제</span>
-        <span style="background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.45);border-radius:20px;padding:3px 11px">디설피람 · 알코올 의존증</span>
-        <span style="background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.45);border-radius:20px;padding:3px 11px">메트포르민 · 당뇨병</span>
-        <span style="background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.45);border-radius:20px;padding:3px 11px">독시사이클린 · 항생제</span>
-        <span style="background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.45);border-radius:20px;padding:3px 11px">시메티딘 · 위산 억제제</span>
-      </div>
-    </div>
-  </div>
-</header>
-<h1>약은 있는데 몸에 안 들어간다<br>— 용도 변경 약물 '제형' 특허를 조사한 이유와 결과</h1>
-
-
-<p class="lead">구충제, 항진균제, 당뇨약, 금주약. 원래 다른 병에 쓰던 약들을 암에 써보려는 시도를 '용도 변경'이라고 합니다. 그런데 이 약들 상당수는 공통된 벽에 부딪힙니다. 약 자체는 있는데, 몸속으로 잘 들어가지 않는다는 것입니다.</p>
-<p>그래서 세계 곳곳의 대학과 회사가 같은 질문에 매달려 왔습니다. <strong>어떻게 하면 이 약을 몸에 제대로 넣을 수 있을까?</strong> 그 시도들의 기록이 바로 '제형' 특허입니다. 이 글은 용도 변경 약물 8종의 제형 특허를 조사한 이유와, 조사에서 본 지형을 차근차근 설명합니다.</p>
-
-<div class="toc">
-  <p>이 글의 순서</p>
-  <ol>
-    <li><a href="#s1">출발점 — 특허가 있으면 효과가 있다는 뜻일까</a></li>
-    <li><a href="#s2">왜 제형인가 — 약은 있는데 몸에 안 들어간다</a></li>
-    <li><a href="#s3">왜 특허를 조사했나 — 특허는 돈의 지도다</a></li>
-    <li><a href="#s4">어떻게 조사했나</a></li>
-    <li><a href="#s5">결과 지형 — 확신이 있는 약과 비어 있는 약</a></li>
-    <li><a href="#s6">핵심 질문 — 왜 이렇게 다양한 제형을 시도했을까</a></li>
-    <li><a href="#s7">두 가지 눈으로 다시 보기</a></li>
-    <li><a href="#s8">독자가 가져갈 것</a></li>
-  </ol>
-</div>
-
-<h2 id="s1"><span class="no">1</span>출발점 — 특허가 있으면 효과가 있다는 뜻일까</h2>
-
-<p>시작은 인터넷에 퍼진 글 하나였습니다. 요지는 이랬습니다. "미국 존스홉킨스 대학교가 메벤다졸(구충제)의 항암 특허를 냈다. 대학이 특허까지 냈으니 효과가 있다는 것 아니냐. 그런데 왜 알려지지 않았느냐."</p>
-
-<p>확인해 보니 핵심 사실은 대체로 맞았습니다. 존스홉킨스는 실제로 메벤다졸 제형 특허를 갖고 있고(<a href="https://patents.google.com/patent/US11110079B2/en">US11110079B2</a>), 뇌종양 환자를 대상으로 한 초기 임상시험도 공개적으로 진행됐습니다. 숨겨진 이야기가 아니라, 논문과 특허와 임상이 모두 공개된 기록이었습니다.</p>
-
-<p>그런데 이 확인 과정에서 더 중요한 질문이 남았습니다.</p>
-
-<div class="callout key">
-  <p><strong>특허가 있다는 것은 효과가 증명됐다는 뜻일까요?</strong></p>
-  <p>아닙니다. 특허 심사는 "새로운가, 그럴듯하게 쓸모가 있는가"를 보지, "환자에게 실제로 듣는가"를 보지 않습니다. 특허는 효능의 증거가 아니라, <strong>누군가 이 방향에 돈과 시간을 걸었다는 신호</strong>입니다.</p>
-</div>
-
-<p>그렇다면 거꾸로 읽을 수 있습니다. 용도 변경 약물들의 제형 특허를 한꺼번에 모아 보면, <strong>누가, 어떤 약의, 어떤 병목을 풀려고, 어디까지 돈을 걸었는지</strong>가 보입니다. 그 지도를 그려 보자는 것이 이번 조사의 출발이었습니다.</p>
-
-<figure>
-<svg viewBox="0 0 360 200" role="img" aria-label="특허 문서를 보며 고개를 갸웃하는 스틱맨">
-  <rect x="205" y="25" width="105" height="140" rx="6" fill="#fff" stroke="#1c1c1e" stroke-width="2.5"/>
-  <text x="257" y="52" text-anchor="middle" font-size="16" font-weight="700" fill="#1c1c1e">특허</text>
-  <line x1="222" y1="68" x2="293" y2="68" stroke="#bbb" stroke-width="3"/>
-  <line x1="222" y1="86" x2="293" y2="86" stroke="#bbb" stroke-width="3"/>
-  <line x1="222" y1="104" x2="275" y2="104" stroke="#bbb" stroke-width="3"/>
-  <circle cx="257" cy="138" r="15" fill="none" stroke="#6b4fa1" stroke-width="2.5"/>
-  <text x="257" y="145" text-anchor="middle" font-size="19" font-weight="700" fill="#6b4fa1">?</text>
-  <g stroke="#1c1c1e" stroke-width="4" stroke-linecap="round" fill="none">
-    <circle cx="105" cy="48" r="17" fill="#fff"/>
-    <line x1="105" y1="65" x2="105" y2="118"/>
-    <line x1="105" y1="82" x2="168" y2="62"/>
-    <line x1="105" y1="82" x2="72" y2="108"/>
-    <line x1="105" y1="118" x2="80" y2="165"/>
-    <line x1="105" y1="118" x2="132" y2="165"/>
-  </g>
-  <text x="180" y="192" text-anchor="middle" font-size="14" fill="#555">특허가 있으면, 효과가 있다는 뜻?</text>
-</svg>
-</figure>
-
-<h2 id="s2"><span class="no">2</span>왜 제형인가 — 약은 있는데 몸에 안 들어간다</h2>
-
-<p>'제형'은 약을 어떤 형태로 만들어 몸에 넣는지를 말합니다. 같은 성분이라도 알약으로 삼키는지, 주사로 맞는지, 입자를 얼마나 곱게 갈았는지에 따라 몸에 들어가는 양이 크게 달라집니다.</p>
-
-<p>메벤다졸을 예로 들어 보겠습니다. 이 약은 물에 거의 녹지 않습니다. 비유하면 <strong>모래를 삼키는 것</strong>과 비슷합니다. 장을 지나가는 동안 녹지 않은 대부분은 그대로 빠져나가고, 혈액으로 들어가는 것은 일부뿐입니다. 게다가 들어간 것마저 간에서 상당 부분 분해됩니다.</p>
-
-<figure>
-<svg viewBox="0 0 360 205" role="img" aria-label="알약을 삼켰지만 녹지 않고 그대로 빠져나가는 스틱맨">
-  <g stroke="#1c1c1e" stroke-width="4" stroke-linecap="round" fill="none">
-    <circle cx="70" cy="45" r="17" fill="#fff"/>
-    <line x1="70" y1="62" x2="70" y2="115"/>
-    <line x1="70" y1="78" x2="38" y2="102"/>
-    <line x1="70" y1="78" x2="104" y2="96"/>
-    <line x1="70" y1="115" x2="46" y2="162"/>
-    <line x1="70" y1="115" x2="96" y2="162"/>
-  </g>
-  <circle cx="112" cy="52" r="9" fill="#d98a1f"/>
-  <path d="M128 60 Q 185 78 215 105" fill="none" stroke="#999" stroke-width="2.5" stroke-dasharray="5 5"/>
-  <circle cx="222" cy="110" r="9" fill="#d98a1f"/>
-  <path d="M238 116 Q 285 130 318 152" fill="none" stroke="#999" stroke-width="2.5" stroke-dasharray="5 5"/>
-  <circle cx="326" cy="157" r="9" fill="#d98a1f"/>
-  <text x="112" y="32" text-anchor="middle" font-size="14" fill="#555">삼킨 약</text>
-  <text x="222" y="92" text-anchor="middle" font-size="14" fill="#555">녹지 않음</text>
-  <text x="306" y="192" text-anchor="middle" font-size="14" fill="#555">그대로 배출</text>
-</svg>
-<figcaption>물에 녹지 않는 약은 장을 통과하는 동안 녹지 못해 대부분 그대로 빠져나갑니다. 혈액으로 들어가는 양이 적고, 사람마다 들쭉날쭉합니다.</figcaption>
-</figure>
-
-<p>여기에 역설이 있습니다. 구충제로 쓸 때는 이 성질이 <strong>장점</strong>이었습니다. 기생충은 장 안에 사니, 약이 장에 머물고 몸으로 적게 들어가는 편이 안전합니다. 그런데 암 치료에 쓰려면 약이 혈액을 타고 종양까지 가야 합니다. <strong>장점이었던 성질이 그대로 약점이 됩니다.</strong></p>
-
-<p>세부 사정은 약마다 다릅니다.</p>
-<ul>
-  <li><strong>메벤다졸</strong>은 결정 모양이 세 가지(A·B·C형)인데, 모양마다 녹는 정도가 다릅니다. B형이 가장 잘 녹지만 독성이 더 있고, C형이 절충안인데 시간이 지나면 덜 녹는 A형으로 바뀌어 버립니다. 존스홉킨스 특허의 핵심은 "C형이 90% 이상인 과립"을 안정적으로 만드는 것이었습니다.</li>
-  <li><strong>니클로사마이드</strong>는 메벤다졸보다도 훨씬 덜 녹습니다. 어렵게 녹여 놔도 위산에 닿으면 다시 결정으로 굳어 버리는(재결정화) 문제가 겹칩니다.</li>
-  <li><strong>디설피람</strong>(금주약)은 반대입니다. 녹는 것보다, 혈액에 들어가자마자 몇 분 안에 분해되어 버리는 것이 병목입니다.</li>
-  <li><strong>메트포르민</strong>(당뇨약)은 잘 녹지만 세포 안으로 잘 들어가지 못해, 실험실에서는 아주 높은 농도가 필요합니다.</li>
-</ul>
-
-<p>그래서 제형 연구는 크게 두 갈래로 나뉩니다.</p>
-
-<div class="twobox">
-  <div class="box">
-    <h4>갈래 1 — 더 빨리 녹게 만들기</h4>
-    <ul>
-      <li>결정 모양 고르기 (다형체)</li>
-      <li>입자를 곱게 갈기, 나노 입자</li>
-      <li>고분자와 섞어 굳힌 고체분산체</li>
-      <li>기름에 녹여 넣기 (지질 제형)</li>
-      <li>염·공결정으로 바꾸기</li>
-      <li>위산을 피해 장에서 풀리게 코팅하기</li>
-    </ul>
-  </div>
-  <div class="box">
-    <h4>갈래 2 — 쫓겨나거나 분해되지 않게 하기</h4>
-    <ul>
-      <li>몸이 약을 밖으로 밀어내는 펌프 막기</li>
-      <li>간에서 분해되는 속도 늦추기</li>
-      <li>변장시켜 흡수시킨 뒤 풀어주기 (프로드럭)</li>
-      <li>리포좀 같은 껍질에 싸서 보호하기</li>
-      <li>경구를 우회하기 (흡입, 주사, 국소)</li>
-    </ul>
-  </div>
-</div>
-
-<p>이 두 갈래의 시도들이 특허 문서에 빼곡히 적혀 있습니다. 다음 절에서는 왜 하필 특허를 들여다봤는지 설명합니다.</p>
-
-<h2 id="s3"><span class="no">3</span>왜 특허를 조사했나 — 특허는 돈의 지도다</h2>
-
-<p>논문은 성공한 이야기만 남기기 쉽습니다. 반면 특허는 다릅니다. 특허를 내고 유지하는 데는 나라마다 돈이 들고, 심사 과정을 통과해야 하며, 포기하면 그 기록도 남습니다. 그래서 특허 지형은 <strong>누가 어디까지 진심이었는지</strong>를 비교적 솔직하게 보여 줍니다.</p>
-
-<p>읽기 전에 용어 세 가지만 정리하겠습니다.</p>
-
-<div class="twobox">
-  <div class="box">
-    <h4>등록 특허</h4>
-    <p>심사를 통과해 권리가 된 것입니다. 유지하려면 매년 연차료를 내야 합니다. 등록까지 갔다는 것은 그만큼 돈과 시간을 썼다는 뜻입니다.</p>
-  </div>
-  <div class="box">
-    <h4>출원공개</h4>
-    <p>신청서가 공개된 단계입니다. 아직 권리가 아닙니다. 심사에서 떨어질 수도, 신청자가 스스로 접을 수도 있습니다.</p>
-  </div>
-</div>
-<div class="twobox">
-  <div class="box">
-    <h4>포기·소멸</h4>
-    <p>중간에 그만둔 경우입니다. 국제출원(PCT)은 나라를 고를 시간을 버는 예약 같은 것이라, 기한 안에 각국으로 진입하지 않으면 그대로 사라집니다(Ceased).</p>
-  </div>
-  <div class="box">
-    <h4>만료</h4>
-    <p>보호 기간이 끝난 것입니다. 만료된 제형 기술은 누구나 쓸 수 있습니다. 한때 권리였던 기술이 공공 영역으로 넘어오는 것입니다.</p>
-  </div>
-</div>
-
-<p>그렇다면 포기한 특허는 "효과가 없어서" 접은 것일까요? 꼭 그렇지는 않습니다. 이유는 크게 세 가지로 갈립니다.</p>
-<ol>
-  <li><strong>기술이 안 됐을 때</strong> — 녹여도 다시 굳거나, 동물에서 기대만큼 오르지 않았을 때.</li>
-  <li><strong>특허가 안 될 때</strong> — 제형 기술은 "뻔한 조합"으로 보이기 쉬워, 심사 문턱(진보성)을 넘기 어렵습니다.</li>
-  <li><strong>계산이 안 맞을 때</strong> — 원래 약은 이미 싸게 팔리는 제네릭입니다. 비싼 새 제형을 만들어도, 싼 기존 약을 그냥 쓰는 사람들과 경쟁해야 합니다. 권리를 지킬 돈이 회수될지 불투명하면 접는 쪽이 합리적입니다.</li>
-</ol>
-
-<p><span class="badge ai">AI 판단</span> 그래서 특허 지도는 이렇게 읽어야 합니다. <strong>등록까지 가서 유지되고 있는 곳은 누군가 상업적 가치를 봤다는 신호이고, 비어 있는 곳은 효과가 없어서가 아니라 돈을 걸 이유가 없었을 수도 있는 자리입니다.</strong> 이 구분이 이 글 전체를 관통합니다.</p>
-
-<figure>
-<svg viewBox="0 0 360 430" role="img" aria-label="약 존재에서 임상까지 단계마다 줄어드는 흐름도">
-  <defs>
-    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-      <path d="M0 0 L10 5 L0 10 z" fill="#6b4fa1"/>
-    </marker>
-  </defs>
-  <g font-size="15.5" text-anchor="middle">
-    <rect x="70" y="8" width="220" height="46" rx="10" fill="#f7f5fc" stroke="#6b4fa1" stroke-width="2"/>
-    <text x="180" y="37" font-weight="700" fill="#1c1c1e">약은 이미 존재한다</text>
-    <line x1="180" y1="54" x2="180" y2="82" stroke="#6b4fa1" stroke-width="2.5" marker-end="url(#arr)"/>
-    <rect x="70" y="86" width="220" height="46" rx="10" fill="#fdf6ec" stroke="#d98a1f" stroke-width="2"/>
-    <text x="180" y="115" font-weight="700" fill="#1c1c1e">흡수 병목에 막힌다</text>
-    <line x1="180" y1="132" x2="180" y2="160" stroke="#6b4fa1" stroke-width="2.5" marker-end="url(#arr)"/>
-    <rect x="70" y="164" width="220" height="46" rx="10" fill="#f7f5fc" stroke="#6b4fa1" stroke-width="2"/>
-    <text x="180" y="193" font-weight="700" fill="#1c1c1e">제형 시도가 쏟아진다</text>
-    <line x1="180" y1="210" x2="180" y2="238" stroke="#6b4fa1" stroke-width="2.5" marker-end="url(#arr)"/>
-    <text x="262" y="228" font-size="13" fill="#888" text-anchor="start">여기서 많이 탈락</text>
-    <rect x="70" y="242" width="220" height="46" rx="10" fill="#f7f5fc" stroke="#6b4fa1" stroke-width="2"/>
-    <text x="180" y="271" font-weight="700" fill="#1c1c1e">특허 출원 · 일부 등록</text>
-    <line x1="180" y1="288" x2="180" y2="316" stroke="#6b4fa1" stroke-width="2.5" marker-end="url(#arr)"/>
-    <text x="262" y="306" font-size="13" fill="#888" text-anchor="start">또 많이 탈락</text>
-    <rect x="95" y="320" width="170" height="46" rx="10" fill="#eef7f1" stroke="#1d7a4f" stroke-width="2"/>
-    <text x="180" y="349" font-weight="700" fill="#1c1c1e">임상 (드물게)</text>
-    <text x="180" y="398" font-size="13.5" fill="#555">아래로 갈수록 좁아지는 깔때기.</text>
-    <text x="180" y="418" font-size="13.5" fill="#555">특허는 이 깔때기의 중간을 비추는 지도입니다.</text>
-  </g>
-</svg>
-</figure>
-
-<h2 id="s4"><span class="no">4</span>어떻게 조사했나</h2>
-
-<p>대상은 커뮤니티에서 자주 거론되는 용도 변경 약물 8종입니다. 메벤다졸, 니클로사마이드, 이버멕틴, 이트라코나졸, 디설피람, 메트포르민, 독시사이클린, 시메티딘.</p>
-
-<p>포함 기준은 두 가지였습니다.</p>
-<ul>
-  <li><strong>제형 기술일 것</strong> — 용해도·생체이용률·전달을 개선하려는 시도(다형체, 고체분산체, 나노 입자, 지질 제형, 사이클로덱스트린, 염, 프로드럭, 서방형 등).</li>
-  <li><strong>항암 용도이거나 전신 노출 개선이 목적일 것.</strong></li>
-</ul>
-<p>치료 방법만 청구한 특허, 새 화합물 자체의 특허, 원래 적응증 전용 제형(구충용, 당뇨용 등)은 제외했습니다. 후보 특허는 검색 결과의 요약만 보지 않고 특허 페이지를 직접 열어 확인하는 것을 원칙으로 했습니다.</p>
-
-<div class="callout warn">
-  <p><strong>솔직한 한계</strong></p>
-  <p>조사 도중 Google Patents가 일정 건수(약 25~30건)를 연 뒤 접속을 차단했습니다. 열어보지 못한 후보 약 45건은 다음 날(12월 13일) 간격을 두고 한 건씩 열어 대부분 확인했고, 남은 미확인은 3건입니다. 중국 대학 나노 제형은 검색어에 걸린 것 위주라 완전한 목록은 아닙니다. 법적 상태(유효·소멸)와 만료 예정일은 Google Patents의 추정값으로, 법적 판단이 아닙니다. 전수 조사가 아니라 지형 파악을 위한 조사로 읽어 주세요.</p>
-</div>
-
-<h2 id="s5"><span class="no">5</span>결과 지형 — 확신이 있는 약과 비어 있는 약</h2>
-
-<p>먼저 전체 그림입니다. 약물별로 이번 조사에서 확인한 제형 특허 패밀리(같은 발명의 나라별 묶음을 하나로 셈)의 수입니다.</p>
-
-<figure>
-<svg viewBox="0 0 640 345" role="img" aria-label="약물별 제형 특허 패밀리 수 막대그래프">
-  <g font-size="15">
-    <rect x="112" y="6" width="16" height="16" fill="#6b4fa1"/>
-    <text x="134" y="19" fill="#1c1c1e">등록까지 간 패밀리</text>
-    <rect x="300" y="6" width="16" height="16" fill="#cfc4e8"/>
-    <text x="322" y="19" fill="#1c1c1e">출원공개 단계</text>
-  </g>
-  <g font-size="15.5">
-    <text x="100" y="59" text-anchor="end" fill="#1c1c1e">니클로사마이드</text>
-    <rect x="112" y="42" width="204" height="22" fill="#6b4fa1"/>
-    <rect x="316" y="42" width="240" height="22" fill="#cfc4e8"/>
-    <text x="214" y="58" text-anchor="middle" fill="#fff" font-weight="700">11</text>
-    <text x="436" y="58" text-anchor="middle" fill="#4a3577" font-weight="700">13</text>
-    <text x="568" y="58" fill="#555">24</text>
-
-    <text x="100" y="95" text-anchor="end" fill="#1c1c1e">디설피람</text>
-    <rect x="112" y="78" width="333" height="22" fill="#6b4fa1"/>
-    <rect x="445" y="78" width="56" height="22" fill="#cfc4e8"/>
-    <text x="278" y="94" text-anchor="middle" fill="#fff" font-weight="700">18</text>
-    <text x="473" y="94" text-anchor="middle" fill="#4a3577" font-weight="700">3</text>
-    <text x="513" y="94" fill="#555">21</text>
-
-    <text x="100" y="131" text-anchor="end" fill="#1c1c1e">메트포르민</text>
-    <rect x="112" y="114" width="259" height="22" fill="#6b4fa1"/>
-    <rect x="371" y="114" width="111" height="22" fill="#cfc4e8"/>
-    <text x="241" y="130" text-anchor="middle" fill="#fff" font-weight="700">14</text>
-    <text x="426" y="130" text-anchor="middle" fill="#4a3577" font-weight="700">6</text>
-    <text x="494" y="130" fill="#555">20</text>
-
-    <text x="100" y="167" text-anchor="end" fill="#1c1c1e">메벤다졸</text>
-    <rect x="112" y="150" width="92" height="22" fill="#6b4fa1"/>
-    <rect x="204" y="150" width="111" height="22" fill="#cfc4e8"/>
-    <text x="158" y="166" text-anchor="middle" fill="#fff" font-weight="700">5</text>
-    <text x="259" y="166" text-anchor="middle" fill="#4a3577" font-weight="700">6</text>
-    <text x="327" y="166" fill="#555">11</text>
-
-    <text x="100" y="203" text-anchor="end" fill="#1c1c1e">이트라코나졸</text>
-    <rect x="112" y="186" width="130" height="22" fill="#6b4fa1"/>
-    <rect x="242" y="186" width="37" height="22" fill="#cfc4e8"/>
-    <text x="177" y="202" text-anchor="middle" fill="#fff" font-weight="700">7</text>
-    <text x="260" y="202" text-anchor="middle" fill="#4a3577" font-weight="700">2</text>
-    <text x="291" y="202" fill="#555">9</text>
-
-    <text x="100" y="239" text-anchor="end" fill="#1c1c1e">이버멕틴</text>
-    <rect x="112" y="222" width="37" height="22" fill="#6b4fa1"/>
-    <rect x="149" y="222" width="111" height="22" fill="#cfc4e8"/>
-    <text x="130" y="238" text-anchor="middle" fill="#fff" font-weight="700">2</text>
-    <text x="204" y="238" text-anchor="middle" fill="#4a3577" font-weight="700">6</text>
-    <text x="272" y="238" fill="#555">8</text>
-
-    <text x="100" y="275" text-anchor="end" fill="#1c1c1e">시메티딘</text>
-    <rect x="112" y="258" width="18" height="22" fill="#6b4fa1"/>
-    <rect x="130" y="258" width="74" height="22" fill="#cfc4e8"/>
-    <text x="121" y="274" text-anchor="middle" fill="#fff" font-weight="700">1</text>
-    <text x="167" y="274" text-anchor="middle" fill="#4a3577" font-weight="700">4</text>
-    <text x="216" y="274" fill="#555">5</text>
-
-    <text x="100" y="311" text-anchor="end" fill="#1c1c1e">독시사이클린</text>
-    <rect x="112" y="294" width="37" height="22" fill="#6b4fa1"/>
-    <rect x="149" y="294" width="18" height="22" fill="#cfc4e8"/>
-    <text x="130" y="310" text-anchor="middle" fill="#fff" font-weight="700">2</text>
-    <text x="158" y="310" text-anchor="middle" fill="#4a3577" font-weight="700">1</text>
-    <text x="179" y="310" fill="#555">3</text>
-  </g>
-</svg>
-<figcaption>세는 방법: 조사 표의 행 하나를 패밀리 하나로 세었고, 경계 사례로 표시된 행도 포함했습니다. '등록까지 간 패밀리'에는 이미 만료·소멸한 것도 들어 있습니다. 2026년 12월 13일 추가 확인분을 반영했고, 니클로사마이드는 조사 표에 빠졌던 한국 등록 1건(씨앤팜·위바이오트리)을 포함했습니다. 이 그래프는 치료 효과가 아니라 <strong>조사에서 확인한 특허의 양</strong>만 보여 줍니다. 건수가 많다고 효과가 크다는 뜻이 아닙니다.</figcaption>
-</figure>
-
-<p>숫자보다 중요한 것은 내용입니다. 약물마다 사정이 다릅니다.</p>
-
-<h3>상업적 확신이 실재하는 약물</h3>
-
-<div class="drugcard">
-  <h4>메벤다졸 — 대학 특허가 회사로 넘어간 경우</h4>
-  <p><span class="badge animal">동물 데이터</span><span class="badge human">사람 데이터</span> 존스홉킨스의 다형체 C 패밀리는 미국·유럽·일본·중국에 모두 등록됐고(만료 예정 2036년), 체코 IOCB와 공동으로 낸 프로드럭 특허도 미국·호주에 등록됐습니다. 두 권리 모두 BullFrog AI라는 회사가 라이선스를 받아 갔습니다. 국내에서는 충남대학교 고체분산체가 랫드에서 생체이용률 약 4배를 보였습니다. 한편 휴스턴대학교의 오래된 지질 제형 특허들은 2024년에 만료돼, 이제 누구나 쓸 수 있는 기술이 됐습니다.</p>
-</div>
-
-<div class="drugcard">
-  <h4>이트라코나졸 — 사람 데이터가 있는 제형</h4>
-  <p><span class="badge human">사람 데이터</span> Mayne Pharma의 SUBA 고체분산체는 사람에서 혈중농도를 확인한 제형입니다. HedgePath의 특허는 한 걸음 더 나아가, 이 제형으로 혈중 최저농도 1,000 ng/mL 이상을 유지하는 것까지 청구 범위에 묶었습니다. 희귀질환인 기저세포암 증후군(BCCNS) 개발이 2026년 미국 FDA 협의까지 진행 중이라고 합니다.</p>
-</div>
-
-<div class="drugcard">
-  <h4>니클로사마이드 — 한국 회사가 중심에 있는 경우</h4>
-  <p><span class="badge animal">동물 데이터</span><span class="badge human">사람 데이터</span> 씨앤팜·위바이오트리의 등록 특허(<a href="https://patents.google.com/patent/KR102790143B1/en">KR102790143B1</a>)는 PVP와 MgO를 섞은 고체분산체로, CP-COV03/Xafty의 핵심 제형으로 보입니다. 항바이러스와 항암 청구가 나란히 들어 있습니다. 미국 UT Austin의 무정형 고체분산체는 미국에 등록됐고(<a href="https://patents.google.com/patent/US12076328B2/en">US12076328B2</a>), 명세서에 전립선암 등 전신 농도가 필요한 질환을 명시하며 마우스에서 용량 절반으로 혈중 노출(AUC) 약 4.4배를 보였습니다. 국내 영남대학교도 고체분산체와 자가나노유화 제형을 등록했습니다. 사람 혈중농도 데이터는 대웅제약 근육주사 데포 1상과 NeuroBo 경구 정제 시험 두 건인데, 둘 다 코로나19 프로그램이었고 개발이 멈췄습니다.</p>
-</div>
-
-<div class="drugcard">
-  <h4>디설피람 — 병목이 다른 약</h4>
-  <p><span class="badge animal">동물 데이터</span> 영국 Wolverhampton대학교 스핀아웃 Disulfican의 PLGA 나노입자 특허가 미국·유럽·중국에 등록됐습니다(<a href="https://patents.google.com/patent/US10695299B2/en">US10695299B2</a>). 이 약의 병목은 용해도가 아니라 혈액에서 몇 분 만에 분해되는 것이라, 껍질에 싸서 보호하는 방향으로 제형이 발달했습니다. 중피종·교모세포종 희귀질환 지정을 받았다고 소개됩니다. 중국 산둥대학교는 코를 통해 뇌로 보내는 비강 겔 제형을 등록했고, 랫드 교모종 모델에서 생존기간 연장이 보고됐습니다.</p>
-</div>
-
-<h3>얇거나 비어 있는 약물</h3>
-
-<div class="drugcard thin">
-  <h4>이버멕틴 — 항암 목적 등록은 한 회사뿐</h4>
-  <p><span class="badge patent">특허만</span> 항암 목적으로 등록까지 간 것은 Mountain Valley MD의 사이클로덱스트린 주사액뿐인데, 특허 안에 동물·사람 데이터가 없습니다. 나머지는 코로나19나 신경계 질환을 겨냥한 노출 개선 작업입니다. 사람 데이터는 Substipharm의 건강인 13명 혈중농도 시험이 유일합니다.</p>
-</div>
-
-<div class="drugcard thin">
-  <h4>메트포르민 — 대학 출원만 있고 기업이 없다</h4>
-  <p><span class="badge animal">동물 데이터</span> 확인한 20건 중 등록까지 간 것이 14건이지만, 출원인이 대학·병원뿐이고 상당수가 연차료 미납으로 소멸했습니다. 병목이 세포 흡수라 제형으로 풀기 어렵고, 기업 개발 사례는 사실상 없습니다.</p>
-</div>
-
-<div class="drugcard thin">
-  <h4>독시사이클린 — 중국 대학 3건뿐</h4>
-  <p><span class="badge animal">동물 데이터</span> 미국·유럽 제형 특허가 없습니다. 다만 이 중 한 건이 뒤에서 다룰 중요한 사례입니다(7절).</p>
-</div>
-
-<div class="drugcard thin">
-  <h4>시메티딘 — 유지 중인 등록이 없다</h4>
-  <p><span class="badge patent">특허만</span> 단독 효과가 약하다는 평가가 그대로 투자 부재로 이어진 모습입니다.</p>
-</div>
-
-<div class="callout plain">
-  <p><span class="badge ai">AI 판단</span> 지형 전체에서 사람 데이터는 극히 드뭅니다. Substipharm 혈중농도 시험, SUBA 혈중농도, 존스홉킨스 메벤다졸 1상, CanTex 디설피람 2상(일반 캡슐 사용), 그리고 코로나19용으로 진행되다 멈춘 대웅제약·NeuroBo 니클로사마이드 시험이 전부입니다. 나머지는 동물·세포 수준에서 멈춰 있습니다.</p>
-</div>
-
-<h2 id="s6"><span class="no">6</span>핵심 질문 — 왜 이렇게 다양한 제형을 시도했을까</h2>
-
-<p>이제 처음 질문으로 돌아갑니다. 출원인들은 왜 이렇게 많은 제형을 시도했을까요? <strong>항암 효과를 예상하고 하는 것이 맞습니다. 다만 그것이 답의 절반입니다.</strong></p>
-
-<h3>절반 1 — 효과에 대한 기대</h3>
-<p>출발점에는 세포와 동물 실험에서 본 신호가 있습니다. 종양이 줄거나, 동물이 더 오래 살거나. 그런데 그 신호를 사람에게서 확인하려면, 먼저 약이 몸에 들어가야 합니다. 흡수가 들쭉날쭉하면 효과가 있어도 보이지 않고, 없어도 구분이 안 됩니다.</p>
-<p><span class="badge ai">AI 판단</span> 제형 연구는 이렇게 읽을 수 있습니다. <strong>흡수 문제를 푸는 것은 효능 질문에 답하는 것이 아니라, 효능 질문을 제대로 물을 자격을 얻는 일입니다.</strong> 존스홉킨스가 결정 모양을 골라 특허를 내고 1상을 한 것도, "효과가 있다"가 아니라 "이제 제대로 시험할 수 있다"에 가깝습니다.</p>
-
-<h3>절반 2 — 권리를 잡을 수 있는 유일한 층</h3>
-<p>다른 절반은 상업 논리입니다. 이 약들의 분자 자체는 수십 년 된 제네릭이라 누구도 소유할 수 없습니다. 소유할 수 있는 것은 <strong>새 제형과 새 적응증의 묶음</strong>뿐입니다. 그래서 돈은 정해진 방향으로 흐릅니다.</p>
-<ul>
-  <li><strong>희귀질환으로 몰립니다.</strong> 교모세포종, 기저세포암 증후군, 중피종처럼 환자 수는 적지만 기존 약과 경쟁하지 않고, 승인받으면 독점 기간과 보험 적용을 기대할 수 있는 자리입니다.</li>
-  <li><strong>이미 널리 쓰이는 약에서는 멀어집니다.</strong> 시메티딘·독시사이클린·메트포르민처럼 싼 기존 약을 그냥 쓰는 흐름이 이미 있는 약물은, 비싼 새 제형을 만들어도 회수가 어렵습니다. 특허 지형이 비어 있는 이유 중 하나입니다.</li>
-  <li><strong>플랫폼 회사가 보입니다.</strong> 씨앤팜은 니클로사마이드 등록 특허에 이어, 같은 HPMC+무기물 플랫폼을 메벤다졸에도 적용한 국제출원을 냈습니다(<a href="https://patents.google.com/patent/WO2026240450A1/en">WO2026240450A1</a>). 약 하나가 아니라 "안 녹는 약 전반"을 노리는 그림입니다.</li>
-</ul>
-
-<h3>그리고, 병목이 약마다 다르다</h3>
-<p>제형이 다양한 마지막 이유는 단순합니다. 문제가 다르니 답도 다릅니다. 메벤다졸은 결정 모양, 니클로사마이드는 위산 재결정화, 디설피람은 혈중 분해, 메트포르민은 세포 흡수. 같은 "제형 특허"라는 이름 아래 전혀 다른 싸움이 들어 있습니다.</p>
-
-<div class="callout warn">
-  <p><strong>숫자를 읽을 때 주의할 것</strong></p>
-  <p>중국 대학 출원은 건수가 많지만 연차료 미납으로 소멸하는 경우가 반복됩니다. 논문 실적과 비슷한 성격이라, 상업적 확신의 신호로 읽으면 안 됩니다. 반대로 등록 후에도 유지되고, 라이선스가 붙고, 임상으로 이어지는 소수가 진짜 신호입니다.</p>
-</div>
-
-<h2 id="s7"><span class="no">7</span>두 가지 눈으로 다시 보기</h2>
-
-<p>여기서 꿈많은사람2의 개인 가설을 하나 얹어 보겠습니다. <span class="badge ai">AI 판단 · 개인 가설</span> 용도 변경 약물의 항암 사례는 두 가지 눈으로 볼 수 있다는 것입니다.</p>
-
-<figure>
-<svg viewBox="0 0 360 215" role="img" aria-label="두 갈래 길 앞에 선 스틱맨">
-  <g stroke="#1c1c1e" stroke-width="4" stroke-linecap="round" fill="none">
-    <circle cx="180" cy="42" r="17" fill="#fff"/>
-    <line x1="180" y1="59" x2="180" y2="112"/>
-    <line x1="180" y1="76" x2="138" y2="58"/>
-    <line x1="180" y1="76" x2="222" y2="58"/>
-    <line x1="180" y1="112" x2="156" y2="158"/>
-    <line x1="180" y1="112" x2="204" y2="158"/>
-  </g>
-  <circle cx="72" cy="52" r="30" fill="none" stroke="#6b4fa1" stroke-width="3"/>
-  <circle cx="72" cy="52" r="13" fill="#cfc4e8"/>
-  <text x="72" y="102" text-anchor="middle" font-size="14.5" font-weight="700" fill="#5a3d99">렌즈 1</text>
-  <text x="72" y="122" text-anchor="middle" font-size="13.5" fill="#555">종양을 직접 치는가</text>
-  <circle cx="288" cy="52" r="30" fill="none" stroke="#1d7a4f" stroke-width="3"/>
-  <circle cx="276" cy="44" r="6" fill="#7fc79b"/>
-  <circle cx="298" cy="58" r="6" fill="#7fc79b"/>
-  <circle cx="290" cy="40" r="5" fill="#7fc79b"/>
-  <text x="288" y="102" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1d7a4f">렌즈 2</text>
-  <text x="288" y="122" text-anchor="middle" font-size="13.5" fill="#555">돕는 이웃을 끊는가</text>
-  <text x="180" y="196" text-anchor="middle" font-size="14" fill="#555">같은 약, 두 가지 눈</text>
-</svg>
-</figure>
-
-<ul>
-  <li><strong>렌즈 1</strong> — 약이 종양을 직접 치는가. 그리고 그 전에, 종양까지 도달하는가. 이 글에서 본 제형 특허는 전부 이 렌즈의 작업입니다. 돈과 권리는 이 층에 집중됩니다.</li>
-  <li><strong>렌즈 2</strong> — 약이 종양을 돕는 이웃, 즉 종양 안팎의 미생물과의 관계를 끊는가. 최근 연구들은 종양이 무균이 아니며, 종양 내 세균이 전이와 내성에 관여할 수 있다고 보고합니다.</li>
-</ul>
-
-<p>특허 지형에서 렌즈 2는 거의 보이지 않습니다. 예외가 한 건 있습니다.</p>
-
-<div class="drugcard">
-  <h4>독시사이클린 리포좀 — 이웃을 끊는 약과 종양을 치는 약의 분업</h4>
-  <p><span class="badge animal">동물 데이터</span> 중국약과대학교 연구진은 리포좀 하나에 약 두 개를 넣었습니다. 독소루비신은 암세포를 죽이고, 독시사이클린은 암세포가 아니라 <strong>종양 안에 사는 세균</strong>을 조절해 전이를 막는 역할입니다. 마우스 삼중음성 유방암 모델에서 원발 종양 성장이 늦춰지고 폐 전이가 줄었다고 보고됐습니다(Gao 등, <em>Nano Letters</em> 2025, <a href="https://doi.org/10.1021/acs.nanolett.5c00298">doi:10.1021/acs.nanolett.5c00298</a>). 이 제형은 특허로도 등록됐습니다(<a href="https://patents.google.com/patent/CN118319859B/en">CN118319859B</a>).</p>
-</div>
-
-<figure>
-  <div id="liposome-wrap">
-    <div id="liposome-fallback" aria-hidden="true">
-      <svg viewBox="0 0 300 300" width="300" height="300" role="img" aria-label="두 종류의 약을 품은 리포좀 그림">
-        <circle cx="150" cy="150" r="118" fill="#f7f5fc" stroke="#6b4fa1" stroke-width="3"/>
-        <circle cx="150" cy="150" r="98" fill="none" stroke="#cfc4e8" stroke-width="2" stroke-dasharray="4 6"/>
-        <circle cx="112" cy="112" r="15" fill="#d98a1f"/>
-        <circle cx="188" cy="104" r="15" fill="#d98a1f"/>
-        <circle cx="150" cy="168" r="15" fill="#d98a1f"/>
-        <circle cx="104" cy="186" r="15" fill="#3a6fd8"/>
-        <circle cx="196" cy="182" r="15" fill="#3a6fd8"/>
-        <circle cx="150" cy="96" r="15" fill="#3a6fd8"/>
-      </svg>
-    </div>
-    <canvas id="liposome-canvas"></canvas>
-  </div>
-  <div class="legend">
-    <span><span class="dot" style="background:#d98a1f"></span>독시사이클린 — 종양 내 세균 조절</span>
-    <span><span class="dot" style="background:#3a6fd8"></span>독소루비신 — 암세포 사멸</span>
-  </div>
-  <figcaption>리포좀 껍질 안에 두 약이 함께 들어간 모습의 개념도입니다. 실제 제형은 엽산 표적 리포좀에 에르고스테롤 막을 쓴 구조입니다.</figcaption>
-</figure>
-
-<figure>
-<svg viewBox="0 0 360 205" role="img" aria-label="미생물과 종양 사이의 연결을 가위로 끊는 스틱맨">
-  <circle cx="285" cy="95" r="42" fill="#cfc4e8" stroke="#6b4fa1" stroke-width="2.5"/>
-  <text x="285" y="101" text-anchor="middle" font-size="15" font-weight="700" fill="#4a3577">종양</text>
-  <circle cx="88" cy="70" r="11" fill="#7fc79b" stroke="#1d7a4f" stroke-width="2"/>
-  <circle cx="66" cy="98" r="9" fill="#7fc79b" stroke="#1d7a4f" stroke-width="2"/>
-  <circle cx="96" cy="112" r="8" fill="#7fc79b" stroke="#1d7a4f" stroke-width="2"/>
-  <text x="82" y="140" text-anchor="middle" font-size="14" fill="#1d7a4f">종양 내 세균</text>
-  <line x1="104" y1="88" x2="238" y2="92" stroke="#999" stroke-width="2.5" stroke-dasharray="6 5"/>
-  <g stroke="#1c1c1e" stroke-width="4" stroke-linecap="round" fill="none">
-    <circle cx="172" cy="128" r="15" fill="#fff"/>
-    <line x1="172" y1="143" x2="172" y2="182"/>
-    <line x1="172" y1="155" x2="196" y2="108"/>
-    <line x1="172" y1="155" x2="148" y2="172"/>
-    <line x1="172" y1="182" x2="154" y2="200" stroke-width="0"/>
-  </g>
-  <g stroke="#1c1c1e" stroke-width="3" stroke-linecap="round">
-    <line x1="196" y1="108" x2="214" y2="84"/>
-    <line x1="196" y1="108" x2="220" y2="100"/>
-    <circle cx="192" cy="112" r="5" fill="none"/>
-  </g>
-  <text x="180" y="200" text-anchor="middle" font-size="14" fill="#555">돕는 이웃과의 연결을 끊는다</text>
-</svg>
-</figure>
-
-<div class="callout warn">
-  <p><strong>여기서 선을 정확히 그어야 합니다.</strong> 이 사례는 마우스 모델 하나이고 사람 데이터는 없습니다. 특허 등록은 효능 증명이 아닙니다. 그리고 이것은 종양에 표적 전달되는 정맥주사 리포좀이라, 경구 독시사이클린 복용과는 종양 도달 농도가 다릅니다. "종양 내 세균을 건드리면 전이가 달라진다"는 가설이 동물에서 지지됐다 — 거기까지가 정확한 선입니다.</p>
-  <p><span class="badge ai">AI 판단 · 개인 가설</span> 그럼에도 이 한 건이 눈에 띄는 이유는, 렌즈 2가 제품 설계에 명시적으로 들어간 드문 사례이기 때문입니다. 제형 특허 지형에서 렌즈 2는 아직 백지에 가깝고, 그 백지가 앞으로 채워지는지를 지켜보는 것이 이 가설의 관전 포인트입니다.</p>
-</div>
-
-<h2 id="s8"><span class="no">8</span>독자가 가져갈 것</h2>
-
-<p>긴 이야기를 세 줄로 줄이면 이렇습니다.</p>
-
-<div class="callout key">
-  <p><strong>1. 특허는 효능의 증거가 아니라 돈의 지도입니다.</strong> 등록·유지·라이선스·임상으로 이어지는 곳이 진짜 신호이고, 비어 있는 곳은 효과가 없어서가 아니라 돈을 걸 이유가 없었을 수 있습니다.</p>
-  <p><strong>2. 제형 시도가 다양한 이유는 세 겹입니다.</strong> 효과에 대한 기대, 권리를 잡을 수 있는 유일한 층이라는 상업 논리, 그리고 약마다 다른 병목.</p>
-  <p><strong>3. 사람 데이터는 아직 드뭅니다.</strong> 지형의 대부분은 동물·세포 수준입니다. 흡수를 푸는 일은 효능 질문을 제대로 묻기 위한 준비이지, 답 그 자체가 아닙니다.</p>
-</div>
-
-<p>커뮤니티 복용과의 거리도 짚어 두겠습니다. 특허 속 제형은 혈중농도를 맞추기 위해 설계된 제품이고, 기존 제네릭을 그대로 복용하는 것과는 도달 농도와 일관성이 다를 수 있습니다. 반대로, 제형 특허가 비어 있는 약이라고 해서 복용 사례의 의미가 사라지는 것도 아닙니다. 특허 지도는 상업적 확신의 지도일 뿐, 환자 경험의 지도가 아닙니다.</p>
-
-<p>앞으로 지켜볼 지점은 두 가지입니다. 하나는 남은 미확인 3건의 확정, 다른 하나는 유럽특허청 데이터로 법적 상태를 다시 대조하는 일입니다. 지형이 바뀌면 이 글도 고쳐 쓰겠습니다.</p>
-
-<footer>
-  <p>이 글은 교육·정보 제공 목적이며 의학적 조언이 아닙니다. 치료 결정은 담당 의료진과 상의하시기 바랍니다. 특정 약물의 복용을 권하지 않습니다.</p>
-  <p>조사 자료: 용도 변경 약물 8종 제형 특허 조사(2026-12-12~13, Google Patents·Espacenet 페이지 직접 확인, 미확인 후보 약 45건 추가 확인 완료), 니클로사마이드 시범 조사. 법적 상태와 만료 예정일은 Google Patents 추정값입니다. 'AI 판단' 배지가 붙은 문단은 사실 보고가 아니라 해석입니다. 두 가지 눈(렌즈 1·2) framing은 꿈많은사람2의 개인 가설입니다.</p>
-  <p>원문 링크: <a href="https://patents.google.com/patent/US11110079B2/en">존스홉킨스 메벤다졸 특허</a> · <a href="https://patents.google.com/patent/KR102790143B1/en">씨앤팜 니클로사마이드 특허</a> · <a href="https://patents.google.com/patent/CN118319859B/en">독시사이클린 리포좀 특허</a> · <a href="https://doi.org/10.1021/acs.nanolett.5c00298">Gao 등 Nano Letters 2025</a></p>
-  <p>— 꿈많은사람2</p>
-</footer>
-
-</main>
-
-<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/0.158.0/three.min.js"></script>
-<script>
-(function () {
-  var wrap = document.getElementById('liposome-wrap');
-  var canvas = document.getElementById('liposome-canvas');
-  var fallback = document.getElementById('liposome-fallback');
-  if (!wrap || !canvas || typeof THREE === 'undefined') return;
-  var renderer;
-  try {
-    renderer = new THREE.WebGLRenderer({ canvas: canvas, antialias: true, alpha: true });
-  } catch (e) { return; }
-  if (!renderer || !renderer.getContext()) return;
-
-  var scene = new THREE.Scene();
-  var camera = new THREE.PerspectiveCamera(42, 1, 0.1, 100);
-  camera.position.z = 7.2;
-
-  var group = new THREE.Group();
-  scene.add(group);
-
-  // Liposome shell: translucent sphere + wireframe hint
-  var shell = new THREE.Mesh(
-    new THREE.SphereGeometry(2.15, 40, 28),
-    new THREE.MeshPhongMaterial({ color: 0xcfc4e8, transparent: true, opacity: 0.28, shininess: 60 })
-  );
-  group.add(shell);
-  var wire = new THREE.Mesh(
-    new THREE.SphereGeometry(2.16, 18, 12),
-    new THREE.MeshBasicMaterial({ color: 0x6b4fa1, wireframe: true, transparent: true, opacity: 0.18 })
-  );
-  group.add(wire);
-
-  // Two drug types inside
-  function addDrugs(color, positions) {
-    var geo = new THREE.SphereGeometry(0.34, 20, 14);
-    var mat = new THREE.MeshPhongMaterial({ color: color, shininess: 80 });
-    positions.forEach(function (p) {
-      var m = new THREE.Mesh(geo, mat);
-      m.position.set(p[0], p[1], p[2]);
-      group.add(m);
-    });
-  }
-  addDrugs(0xd98a1f, [[-0.85, 0.75, 0.3], [0.8, 0.9, -0.4], [0.1, -0.55, 0.75], [-0.6, -0.95, -0.55]]);
-  addDrugs(0x3a6fd8, [[0.95, -0.7, 0.45], [-1.0, -0.35, 0.65], [0.15, 0.25, -1.0], [-0.25, 1.05, -0.7]]);
-
-  scene.add(new THREE.AmbientLight(0xffffff, 0.75));
-  var light = new THREE.DirectionalLight(0xffffff, 0.9);
-  light.position.set(4, 5, 6);
-  scene.add(light);
-
-  function resize() {
-    var w = wrap.clientWidth, h = wrap.clientHeight;
-    if (!w || !h) return;
-    renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
-    renderer.setSize(w, h, false);
-    camera.aspect = w / h;
-    camera.updateProjectionMatrix();
-  }
-  resize();
-  window.addEventListener('resize', resize);
-
-  // Swap fallback for canvas only once WebGL is confirmed working
-  fallback.style.display = 'none';
-  canvas.style.display = 'block';
-
-  var visible = true;
-  if ('IntersectionObserver' in window) {
-    new IntersectionObserver(function (entries) {
-      visible = entries[0].isIntersecting;
-    }, { threshold: 0.05 }).observe(wrap);
-  }
-
-  var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  function tick() {
-    requestAnimationFrame(tick);
-    if (!visible) return;
-    if (!reduceMotion) {
-      group.rotation.y += 0.006;
-      group.rotation.x = Math.sin(Date.now() * 0.0004) * 0.18;
-    }
-    renderer.render(scene, camera);
-  }
-  tick();
-})();
-</script>
-<p style="max-width:760px;margin:20px auto;padding:0 16px">이어지는 글: <a href="2026-12-13-repurposed-drug-formulation-patents-member.html">약은 있는데 몸에 안 들어간다 2 — 약마다 어떤 제형을 시도했을까</a> · <a href="2026-12-13-repurposed-drug-formulation-patents-detail.html">특허 101건 상세 자료</a></p>
-</body>
-</html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>약은 있는데 몸에 안 들어간다: 다른 병의 약을 암에 써 보려 할 때, 먼저 부딪히는 벽</title><meta name="description" content="암에 써 보려는 여덟 약의 제형 특허 101건을 조사한 이유와 결과입니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700;800&family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#070f26);--ink:light-dark(#0e1530,#e9ecf6);--mute:light-dark(#4d5672,#a9b1c9);
+--band:light-dark(#0b1f4b,#0d1d45);--panel:light-dark(#f3f5fa,#0f1b3d);--line:light-dark(#d9deea,#22305a);
+--p:light-dark(#0f8a7e,#3cc6b6);--b:light-dark(#2f5fd0,#7fa2ff);--hot:light-dark(#d00f56,#ff5c98)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:break-word}
+.band{padding:clamp(30px,5vw,60px) max(5vw,16px)}
+.in{max-width:1080px;margin:0 auto}
+header.band{background:var(--band);color:#fff;padding-bottom:28px}
+h1{font:800 clamp(28px,4.8vw,46px)/1.2 "Red Hat Display","Noto Sans KR",sans-serif;margin:0 0 12px;letter-spacing:-.01em;text-wrap:balance}
+header p{margin:0;max-width:44em;color:#cfd8f0}
+.wall{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin:22px 0 0;padding:0;list-style:none}
+.wall a{display:block;color:#fff;text-decoration:none;font-size:14px;line-height:1.4}
+.wall a:focus-visible,summary:focus-visible,.toc a:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.ph{background:#fff;border-radius:10px;display:block;overflow:hidden}
+.ph img{display:block;width:100%;height:100%;object-fit:contain}
+.wall .ph{aspect-ratio:5/6;padding:8px;margin-bottom:6px}
+.wall b{display:block}.wall span.s{color:#cfd8f0;font-size:13.5px}
+h2{font:800 clamp(24px,3.4vw,34px)/1.25 "Red Hat Display","Noto Sans KR",sans-serif;margin:0 0 10px;text-wrap:balance}
+h3{font-size:20px;line-height:1.4;margin:30px 0 6px}
+p{margin:0 0 12px;max-width:44em}
+a{color:var(--b)}
+section+section{border-top:1px solid var(--line)}
+.term{display:flex;flex-wrap:wrap;gap:0 10px;align-items:baseline;margin:0 0 6px;font-size:16px;color:var(--mute)}
+.term .e{font-size:24px}.term b{font-size:20px;color:var(--ink)}
+.def{font-size:19px;font-weight:700;line-height:1.55}
+.small{font-size:14.5px;color:var(--mute)}
+.lay{list-style:none;margin:18px 0 0;padding:0}
+.lay li{display:grid;grid-template-columns:44px 15em minmax(0,1fr);gap:2px 12px;padding:13px 0;border-top:1px solid var(--line);align-items:baseline}
+.lay .e{font-size:26px;line-height:1}
+.lay .n b{font-size:19px;margin-right:6px}.lay .n span{font-size:14px;color:var(--mute);margin-right:5px}
+.lay .x{color:var(--mute)}.lay .x b{color:var(--ink)}
+.two{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:18px 36px;align-items:start}
+.four{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px 14px;margin:18px 0}
+figure{margin:0}
+.four .ph{aspect-ratio:1/1.05;padding:10px;border:1px solid var(--line)}
+figcaption{font-size:14.5px;line-height:1.5;color:var(--mute);margin-top:7px}
+figcaption b{display:block;color:var(--ink);font-size:16.5px}
+.lbl{border:1px solid var(--line);padding:6px}
+.num{display:inline-grid;place-items:center;width:1.55em;height:1.55em;border-radius:50%;background:var(--ink);color:var(--bg);font:700 .82em/1 "Red Hat Display",sans-serif;vertical-align:.08em}
+.wall .num{background:#fff;color:#0b1f4b;margin-bottom:3px}
+.key{border-left:4px solid var(--hot);background:var(--panel);border-radius:0 10px 10px 0;padding:13px 16px;margin:18px 0;max-width:46em}
+.key p{margin:0}.key p+p{margin-top:8px}
+.bars{display:grid;gap:11px;margin:16px 0 10px;max-width:760px}
+.bars .r{display:grid;grid-template-columns:13.5em minmax(0,1fr) 5.8em;gap:2px 12px;align-items:center;font-size:15px}
+.bars .t small{display:block;color:var(--mute);font-size:13.5px;line-height:1.4}
+.bars i{display:block;height:20px;border-radius:4px;background:var(--p)}
+.bars .tr{display:flex;height:26px;border-radius:13px;overflow:hidden;background:var(--line)}.bars .tr i{height:auto;border-radius:0}
+.bars .v{font-weight:700;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.same i{background:var(--hot)}
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:12px 0}
+th,td{border-bottom:1px solid var(--line);padding:10px 10px 10px 0;text-align:left;vertical-align:top}
+th{font-size:14px;color:var(--mute);font-weight:500}
+.en{font-weight:500;color:var(--mute);font-size:.88em;white-space:nowrap}.eq .sum .en{color:inherit}
+.fp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:760px;margin:14px 0 18px}
+.fp>div{border-radius:12px;padding:13px 16px;border:2px solid var(--b)}.fp .q{border-color:var(--p)}.fp small{display:block;font-size:14.5px;color:var(--mute)}.fp>div>b{font-size:18.5px;line-height:1.45}.fp p{margin:5px 0 0;font-size:15.5px}
+.tf{color:var(--b)!important}.tq{color:var(--p)!important}
+.cnt{max-width:760px}.cnt th,.cnt td{padding:9px 10px 9px 0;vertical-align:middle}.cnt thead th{font-size:16px;font-weight:700}.cnt thead small{display:block;font-weight:400;font-size:13.5px;color:var(--mute)}
+.cnt tbody th{color:var(--ink);font-size:15.5px;font-weight:400;width:15em}.cnt tbody th>i{display:inline-grid;place-items:center;width:26px;height:24px;border-radius:6px;background:var(--b);color:var(--bg);font:700 13.5px/1 "Red Hat Display",sans-serif;margin-right:9px}
+.cnt .d{display:flex;flex-wrap:wrap;gap:4px}.cnt .d i{width:13px;height:13px;border-radius:3px;background:var(--p)}
+.cnt td:last-child,.cnt th:last-child{text-align:right;padding-right:0;white-space:nowrap;font-weight:700;font-variant-numeric:tabular-nums}
+.cnt .g>*{border-top:2px solid var(--mute)}.cnt tfoot>tr>*{font-size:18px;font-weight:800;border:0;border-top:2px solid var(--ink)}
+.uses{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 28px;margin:16px 0 4px}
+.uses div{border-top:3px solid var(--p);padding-top:10px}
+.uses b{font-size:18px}.uses span{color:var(--mute);font-size:14.5px}.uses p{margin:4px 0 10px;font-size:15.5px}
+details{border-top:1px solid var(--line);max-width:760px}details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;min-height:48px;padding:12px 30px 12px 0;font-weight:700;position:relative;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:6px;top:8px;font:800 22px/1.4 "Red Hat Display",sans-serif;color:var(--b)}
+details[open] summary::after{content:"\2212"}
+.ans dl{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:9px 12px;margin:0}
+.ans dl{padding-bottom:14px}.ans dt{font-weight:700}.ans dd{margin:0}
+nav{border-block:1px solid var(--line);padding:clamp(24px,4vw,40px) max(5vw,16px)}
+.toc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px 28px}
+.toc h3{font-size:15px;color:var(--mute);margin:10px 0 2px}.toc ul{list-style:none;margin:0;padding:0}
+.toc a{display:flex;gap:8px;align-items:center;min-height:44px;color:var(--ink);text-decoration:none;border-top:1px solid var(--line);line-height:1.4;padding:6px 0}.toc a:hover{color:var(--b)}
+.sn{font:800 1em/1.4 "Red Hat Display","Noto Sans KR",sans-serif;color:var(--p);font-variant-numeric:tabular-nums}.term .sn{font-size:24px}.toc .sn{flex:0 0 2.3em}
+.sum30{background:var(--panel)}.sum30 ul{margin:0;padding-left:1.4em;max-width:46em;font-size:17.5px}.sum30 li{margin:0 0 10px;padding-left:4px}
+section[id],h2[id],h3[id]{scroll-margin-top:12px}
+footer.band{background:var(--panel);font-size:15px}
+footer h2{font-size:22px}footer ul{margin:0 0 16px;padding-left:20px}footer li{margin:6px 0;overflow-wrap:anywhere}
+.eq{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:18px 0}
+.eq div{background:var(--panel);border-radius:10px;padding:10px 16px}.eq small{display:block;color:var(--mute);font-size:14px}.eq b{font-size:18px}.eq i{font:800 22px/1 "Red Hat Display",sans-serif;color:var(--mute)}
+.eq .sum{background:var(--p);color:light-dark(#fff,#07231f)}.eq .sum small{color:inherit}
+.han{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:760px;margin:14px 0}
+.han>div{border:1px solid var(--line);border-radius:12px;padding:14px 18px}.han p{margin:0 0 4px}.han .w{font-size:18px;font-weight:700}.han .w span{font-size:36px;line-height:1.3;margin-right:6px}.han .m{font-size:20px;font-weight:800;color:var(--p)}
+.cmp{max-width:760px}.cmp small{display:block;color:var(--mute);font-size:13.5px;font-weight:400}.cmp td+td{font-weight:700}.cmp .no{color:var(--hot)}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:640px;margin:14px 0}.pair .ph{aspect-ratio:5/7.4;background:#fff}
+.vs{max-width:640px}.vs td:first-child{color:var(--mute);width:8.5em}.vs td+td{font-weight:700}.vs .no{color:var(--hot)}
+.w3{grid-template-columns:repeat(3,minmax(0,1fr));max-width:820px}.w2{grid-template-columns:repeat(2,minmax(0,1fr));max-width:640px}.two2{grid-template-columns:repeat(2,minmax(0,1fr));max-width:760px}
+.five{grid-template-columns:repeat(5,minmax(0,1fr))}.wide{max-width:640px;margin:14px 0 18px}.wide .ph{padding:12px}
+.nat{max-width:760px}.nat .g th{background:var(--panel);color:var(--ink);font-weight:700;font-size:15.5px;padding:8px 10px}.nat td:first-child{padding-left:10px;white-space:nowrap}
+.srcs td:first-child{white-space:nowrap}.srcs{font-size:14.5px}
+.glo{margin:6px 0 0;max-width:900px}.glo div{display:grid;grid-template-columns:19em minmax(0,1fr);gap:2px 14px;padding:9px 0;border-top:1px solid var(--line)}.glo dt{font-weight:700}.glo dt span{font-weight:400;font-size:14px;color:var(--mute);margin-left:3px}.glo dd{margin:0}
+.mix{max-width:640px}.mix td:nth-child(2){font-variant-numeric:tabular-nums;white-space:nowrap}
+.list{padding-left:20px;max-width:46em}.list li{margin:5px 0}
+.why{padding-left:1.4em;margin:18px 0;max-width:46em}.why li{margin:0 0 14px;padding-left:4px}.why li>b{font-size:18.5px}.why p{margin:3px 0 0}
+@media(max-width:760px){
+#read .two figure{order:-1}
+.han{gap:10px}.han>div{padding:12px}.han .w span{display:block}
+.eq{gap:8px}.eq div{padding:8px 12px}.eq b{font-size:16.5px}
+.wall{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 10px}
+.four{grid-template-columns:repeat(2,minmax(0,1fr))}.glo div{grid-template-columns:minmax(0,1fr)}.five{grid-template-columns:repeat(2,minmax(0,1fr))}.w3{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 8px}.w3 .ph{padding:4px}.w3 figcaption b{font-size:15px}
+.cnt tbody th{width:9.2em}.cnt tbody th>span{display:inline-block;vertical-align:middle;max-width:5.6em}.cnt tbody .en{display:block}.cnt .d i{width:11px;height:11px}.fp{gap:10px}.fp>div{padding:11px 12px}.fp>div>b{font-size:16.5px}
+.two,.uses,.two2,.toc{grid-template-columns:minmax(0,1fr)}
+.lay li{grid-template-columns:38px minmax(0,1fr)}.lay .x{grid-column:2}
+.bars .r{grid-template-columns:minmax(0,1fr) auto}.bars .t{grid-column:1}.bars .v{grid-column:2;grid-row:1}.bars .g{grid-column:1/-1}
+.bars .t small{display:inline;margin-left:6px}
+.ans dl{grid-template-columns:minmax(0,1fr);gap:0}.ans dd{margin:0 0 12px}
+table.co,table.co tbody,table.co tr,table.co td{display:block}table.co thead{display:none}
+table.co tr{border-bottom:1px solid var(--line);padding:10px 0}table.co td{border:0;padding:1px 0}
+table.co td[data-l]::before{content:attr(data-l) " ";color:var(--mute);font-size:14px}
+}
+:root{--den:light-dark(#d00f56,#e8447f);--pat:light-dark(#2f5fd0,#5b82ec)}
+svg text{font-family:inherit}
+.t{fill:var(--ink)}.tm{fill:var(--mute)}.st{stroke:var(--ink);fill:none;stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round}.hd{fill:var(--bg);stroke:var(--ink);stroke-width:3.2}
+.fig{margin:20px 0 22px;max-width:600px}.fig svg{display:block;width:100%;height:auto}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:20px 44px;align-items:center}
+.hero .lead{font-size:clamp(19px,2.4vw,24px);font-weight:700;line-height:1.45;color:#fff;margin-bottom:14px}
+.hero svg{display:block;width:100%;height:auto;max-width:520px;margin:0 auto}
+.hero .st{stroke:#fff}.hero .hd{fill:#0b1f4b;stroke:#fff}
+/* 문서 지도 */
+.map{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.9fr);gap:0 56px;align-items:start;margin:20px 0 0;max-width:980px}
+.doc{display:block;border:1.5px solid var(--line);border-radius:12px;padding:13px 16px;color:var(--ink);text-decoration:none;background:var(--bg);line-height:1.45}
+a.doc:hover{border-color:var(--b)}a.doc:focus-visible,button:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.doc b{display:block;font-size:17px}.doc small{display:block;color:var(--mute);font-size:14.5px}
+.root{position:relative}.now{background:var(--band);border-color:light-dark(var(--band),#5b82ec);color:#fff}.root b{font-size:20px}.now small{color:#cfd8f0}
+.here{display:inline-block;background:#fff;color:#0b1f4b;font-weight:800;font-size:14px;border-radius:99px;padding:2px 12px;margin-bottom:8px}
+.root::after{content:"";position:absolute;left:100%;top:13px;width:28px;border-top:2px solid var(--mute)}
+.ways{display:grid;gap:22px;margin-left:-28px;padding-left:28px}
+.way{position:relative}.way::before{content:"";position:absolute;left:-28px;top:14px;width:20px;border-top:2px solid var(--mute)}
+.way::after{content:"";position:absolute;left:-28px;border-left:2px solid var(--mute)}.way:first-child::after{top:14px;bottom:-22px}.way:last-child::after{top:0;height:16px}
+.way h3{font-size:16.5px;margin:0 0 8px}.way ol{list-style:none;margin:0;padding:0;display:grid;gap:8px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.way .one{grid-template-columns:minmax(0,1fr)}
+/* 약 비교, 숫자 */
+.start{display:grid;gap:14px}
+.legend{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:14.5px;color:var(--mute);margin:0 0 4px}.legend i{display:inline-block;width:13px;height:13px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.side{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px 48px;align-items:start}
+.chart{max-width:440px;margin:0}.chart svg{width:100%;height:auto;display:block;margin:-10px 0}
+.big{display:flex;gap:16px;align-items:center;margin:14px 0}.big strong{flex:none;font:800 68px/1 "Red Hat Display","Noto Sans KR",sans-serif;white-space:nowrap}.big span{font-size:17px;line-height:1.5}
+.st7 td:nth-child(5){white-space:nowrap}.st7 td:first-child{white-space:nowrap;font-weight:700}
+.two-read{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:760px;margin:14px 0 18px}
+.two-read>div{border:1.5px dashed var(--mute);border-radius:12px;padding:14px 16px}.two-read .near{border:2px solid var(--pat)}
+.two-read .e{font-size:26px;line-height:1.2;display:block}.two-read b{font-size:17.5px;line-height:1.45;display:block;margin:4px 0}.two-read p{margin:0;font-size:15px;color:var(--mute)}
+/* 연표 */
+.tl{display:grid;grid-template-columns:minmax(0,1fr) 62px minmax(0,1fr);margin:20px 0 8px;max-width:900px;position:relative}
+.tl>*{padding:9px 0}
+.tl::before{content:"";position:absolute;left:50%;top:52px;bottom:0;width:2px;background:var(--line);transform:translateX(-1px)}
+.tl .h{font-weight:800;font-size:18px;line-height:1.35;padding-bottom:12px}.tl .h small{display:block;font-weight:400;font-size:14px;color:var(--mute)}
+.tl .L{grid-column:1;text-align:right}.tl .R{grid-column:3}
+.tl .y{grid-column:1/-1;justify-self:center;position:relative;font:800 17px/1.5 "Red Hat Display",sans-serif;background:var(--bg);padding:9px 0 6px;font-variant-numeric:tabular-nums;text-align:center}
+.ev{display:inline-block;text-align:left;border:1.5px solid var(--line);border-radius:12px;padding:10px 13px;line-height:1.5;font-size:15.5px;background:var(--bg);max-width:350px}
+.L .ev{border-color:var(--den)}.R .ev{border-color:var(--pat)}
+.ev small{display:block;font-size:13.5px;color:var(--mute)}.ev b{display:block;font-size:16.5px}
+.L .ncc{background:var(--den);color:light-dark(#fff,#1d0410)}.R .ncc{background:var(--pat);color:light-dark(#fff,#040d26)}.ncc small{color:inherit}
+.tl .M{grid-column:1/-1;justify-self:center;position:relative;background:var(--bg);text-align:center;font-size:15px;color:var(--mute);max-width:32em}
+/* 3D */
+#scene3d{position:relative;height:clamp(260px,38vw,360px);background:var(--panel);border-radius:14px;overflow:hidden;touch-action:pan-y;cursor:grab}
+#scene3d canvas{display:block}#fallback3d{position:absolute;inset:0;display:grid;place-items:center;padding:20px;text-align:center;color:var(--mute)}
+.tog{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 8px}.tog[hidden]{display:none}
+.tog button{font:inherit;font-weight:700;font-size:15.5px;line-height:1.3;min-height:46px;padding:8px 18px;border-radius:99px;border:1.5px solid var(--mute);background:var(--bg);color:var(--ink);cursor:pointer}
+.tog button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.scene{max-width:760px;margin:20px 0}.scene figcaption{font-size:15.5px;color:var(--ink)}.scene figcaption small{display:block;color:var(--mute);font-size:14px}
+.mice{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:16px 0;max-width:900px}
+.mice>div{border:1.5px solid var(--line);border-radius:12px;padding:14px 16px}.mice p{margin:0;font-size:15.5px}.mice b{display:block;font-size:18px;line-height:1.4}.mice .r{font-weight:700;margin-top:8px;padding-top:8px;border-top:1px solid var(--line)}
+.mice svg{width:100%;max-width:190px;height:auto;display:block;margin:0 auto 8px}
+.tag{display:inline-block;border:1.5px solid var(--ink);border-radius:99px;font-size:14.5px;font-weight:700;padding:2px 13px;margin:0 0 4px}
+/* 멈춘 길 */
+.road{list-style:none;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;margin:68px 0 6px;padding:0;max-width:960px}
+.road li{position:relative;padding:44px 14px 0 0;font-size:15px;line-height:1.5;color:var(--mute)}.road b{display:block;font-size:17px;color:var(--ink)}
+.road li::before{content:"";position:absolute;left:0;right:0;top:15px;border-top:4px solid var(--pat)}
+.road li::after{content:"✓";position:absolute;left:0;top:2px;width:30px;height:30px;border-radius:50%;background:var(--pat);color:light-dark(#fff,#040d26);display:grid;place-items:center;font-weight:800}
+.road .no::before{border-top:3px dashed var(--mute);opacity:.6}.road .no::after{content:"?";background:var(--bg);color:var(--mute);border:2px dashed var(--mute)}
+.road .stop::before{border-top:4px solid var(--pat);right:55%}.road .stop i{position:absolute;left:45%;top:-46px;font-style:normal;font-size:15px;font-weight:800;color:var(--bg);background:var(--ink);border-radius:8px;padding:9px 11px;line-height:1.2;white-space:nowrap}.road .stop i::after{content:"";position:absolute;left:16px;top:100%;height:32px;border-left:4px solid var(--ink)}
+.loop{list-style:none;counter-reset:l;padding:0;margin:18px 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px 34px;max-width:960px}
+.loop li{background:var(--panel);border-radius:12px;padding:13px 15px;position:relative;font-size:15.5px;line-height:1.5}.loop .e{font-size:24px;display:block;line-height:1.3}
+.loop li+li::before{content:"";position:absolute;left:-23px;top:50%;width:9px;height:9px;border:solid var(--mute);border-width:3px 3px 0 0;transform:translateY(-50%) rotate(45deg)}
+.qs{font-size:clamp(20px,2.6vw,26px);line-height:1.5;font-weight:800;max-width:30em;margin:18px 0}
+.know{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 44px;margin-top:10px}.know ul{margin:0;padding-left:20px}.know li{margin:6px 0}
+#records table{font-size:14.5px}#records td:first-child{white-space:nowrap;font-weight:700}#records details{max-width:none}
+#records td{padding-right:14px}
+@media(max-width:760px){
+.hero,.side,.know{grid-template-columns:minmax(0,1fr)}
+.map{grid-template-columns:minmax(0,1fr);gap:0}.root::after{display:none}
+.ways{margin:0 0 0 22px;padding:20px 0 0 22px}.way::before{left:-22px;width:16px}.way::after{left:-22px}.way:first-child::after{top:-20px}.way ol{grid-template-columns:minmax(0,1fr)}
+.tl{grid-template-columns:minmax(0,1fr) 40px minmax(0,1fr)}.ev{padding:9px 10px;font-size:14.5px}.ev b{font-size:15px}.ev small{font-size:13px}.tl .h{font-size:16.5px}
+.mice{grid-template-columns:minmax(0,1fr)}.mice>div{display:grid;grid-template-columns:96px minmax(0,1fr);gap:0 14px;align-items:center}.mice svg{margin:0}
+.road{grid-template-columns:minmax(0,1fr);margin-top:20px}.road .stop i::after{display:none}.road li{padding:2px 0 22px 46px;min-height:62px}.road li::before,.road .stop::before{left:13px;right:auto;top:0;bottom:0;border-top:0;border-left:4px solid var(--pat)}.road .no::before{border-top:0;border-left:3px dashed var(--mute)}.road li:last-child::before{bottom:auto;height:10px}
+.road .stop{padding-bottom:58px}.road .stop::before{bottom:44px}.road .stop i{left:0;top:auto;bottom:12px;padding:7px 12px}
+.loop{grid-template-columns:minmax(0,1fr);gap:26px}.loop li{display:grid;grid-template-columns:34px minmax(0,1fr);align-items:start}.loop li+li::before{left:26px;top:-19px;transform:rotate(135deg)}
+#records td:first-child,.st7 td:first-child{font-size:16px}
+}
+@media(max-width:520px){.two-read{grid-template-columns:minmax(0,1fr)}}
+:root{--rest:light-dark(#d5dae0,#3a4a75)}
+/* 공통 추가: 이름표, 특허 카드, 원본 링크 모음 */
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.chip{display:inline-block;border:1.5px solid var(--line);border-radius:99px;font-size:14px;font-weight:700;line-height:1.4;padding:3px 11px;background:var(--bg)}
+.chip.on{background:var(--pat);border-color:var(--pat);color:light-dark(#fff,#040d26)}.chip.off{border-style:dashed;border-color:var(--mute);color:var(--mute)}
+.note{display:inline-block;font-size:13.5px;font-weight:700;color:var(--mute);border:1px dashed var(--mute);border-radius:6px;padding:0 7px;margin-right:6px}
+.pcs{display:grid;gap:18px;margin:18px 0;max-width:980px}
+.pc{border:1.5px solid var(--line);border-radius:14px;padding:18px 20px;display:grid;grid-template-columns:132px minmax(0,1fr);gap:4px 24px;align-items:start}
+.pc>svg{width:132px;height:auto;display:block}.pc h3{margin:0;font-size:21px;line-height:1.35}.pc h3 small{display:block;font-weight:400;font-size:15px;color:var(--mute)}
+.pc dl,.dl{display:grid;grid-template-columns:7.2em minmax(0,1fr);gap:6px 12px;margin:10px 0 0;font-size:15.5px}.pc dt,.dl dt{color:var(--mute)}.pc dd,.dl dd{margin:0}
+.pc details{margin-top:10px;border-bottom:0!important}.pc summary{font-size:15px;min-height:44px;padding:10px 30px 10px 0}
+.src{margin:14px 0 0}.src h3{margin:22px 0 4px;font-size:17.5px}
+.src ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 36px;font-size:15px}
+.src li{border-top:1px solid var(--line)}.src li a{display:block;padding:8px 0;line-height:1.45;overflow-wrap:anywhere}.src li small{display:block;color:var(--mute);font-size:13.5px;text-decoration:none}
+.ic{fill:none;stroke-width:3;stroke:var(--mute)}
+@media(max-width:760px){.pc{grid-template-columns:84px minmax(0,1fr);padding:15px;gap:4px 14px}.pc>svg{width:84px}.pc .b{display:contents}.pc .b>*{grid-column:1/-1}.pc .b>.hd2{grid-column:2}
+.pc dl,.dl{grid-template-columns:minmax(0,1fr);gap:0}.pc dd,.dl dd{margin:0 0 8px}.pc dt,.dl dt{font-size:14px}.src ul{grid-template-columns:minmax(0,1fr)}}
+.know+p,.know+details{margin-top:20px}
+.three{grid-template-columns:repeat(3,minmax(0,1fr))}.ideas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 34px;margin:18px 0}.ideas svg{width:132px;height:auto;display:block}.ideas h3{margin:8px 0 4px}.ideas p{font-size:15.5px;margin:0 0 6px}
+.dcs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start;margin:10px 0 24px}.dcard{border:1.5px solid var(--line);border-radius:14px;padding:18px 20px}.dcard h3{margin:0 0 6px;font-size:22px}.dcard h3 small{font-size:15px;font-weight:400;color:var(--mute);margin-left:4px}.dcard p{font-size:15.5px;margin:0 0 9px}.dcard p:last-child{margin:0}
+.meter span{display:flex;flex-wrap:wrap;gap:3px}.meter i,.meter s{width:13px;height:13px;border-radius:3px;background:var(--pat)}.meter s{background:var(--rest)}.meter small{display:block;color:var(--mute);font-size:14px;margin-top:4px}
+.yl{list-style:none;margin:18px 0;padding:0;max-width:760px;position:relative}.yl::before{content:"";position:absolute;left:69px;top:14px;bottom:14px;border-left:3px solid var(--line)}.yl li{display:grid;grid-template-columns:48px minmax(0,1fr);gap:0 44px;padding:9px 0;position:relative;align-items:baseline}.yl li::after{content:"";position:absolute;left:63px;top:16px;width:15px;height:15px;border-radius:50%;background:var(--pat);border:3px solid var(--bg)}.yl .hi::after{background:var(--den);left:60px;top:13px;width:21px;height:21px}.yy{font:800 18px/1.4 "Red Hat Display",sans-serif;font-variant-numeric:tabular-nums}.yl small{font-size:13.5px;white-space:nowrap}
+@media(max-width:760px){.three,.dcs{grid-template-columns:minmax(0,1fr)}.ideas{grid-template-columns:minmax(0,1fr);gap:18px}.ideas>div{display:grid;grid-template-columns:92px minmax(0,1fr);gap:0 16px;border-top:1px solid var(--line);padding-top:14px}.ideas svg{width:92px;grid-row:1/4}.ideas h3{margin:0 0 4px}.dcard{padding:15px}}</style></head><body>
+<header class="band"><div class="in hero"><div><h1>약은 있는데 몸에 안 들어간다</h1><p class="lead">다른 병의 약을 암에 써 보려 할 때, 먼저 부딪히는 벽</p><p>구충제, 항진균제, 당뇨약. 다른 병에 쓰던 약을 암에 써 보려 할 때 자주 부딪히는 벽이 있습니다. 약은 있는데 몸속으로 잘 들어가지 않는다는 것입니다.</p><p style="margin-top:12px">글 꿈많은사람2</p></div><svg viewBox="0 0 360 214" role="img" aria-label="약을 삼켰지만 대부분 녹지 않고 지나가고, 몇 알만 핏속으로 들어가는 그림을 한 사람이 바라봅니다.">
+<g transform="translate(48 88) scale(1)"><path class="st" d="M0 28V72M0 46L14 56L7 36M0 48L-15 64M0 72L-10 85M0 72L10 85"/><circle class="hd" cx="0" cy="14" r="13"/></g><text x="48" y="74" fill="#fff" font-size="26" font-weight="800" text-anchor="middle">?</text>
+<path d="M110 92H350M110 150H350" stroke="#8fa3d6" stroke-width="3"/><path d="M206 92V66M236 92V66" stroke="#8fa3d6" stroke-width="3"/><path d="M196 92h50" stroke="#0b1f4b" stroke-width="6"/>
+<path d="M130 40H350" stroke="#ff9dbf" stroke-width="20" stroke-linecap="round" opacity=".45"/><text x="146" y="22" fill="#cfd8f0" font-size="14">핏속</text><text x="116" y="172" fill="#cfd8f0" font-size="14">장 속</text>
+<g fill="#ff9dbf"><circle cx="126" cy="112" r="6"/><circle cx="142" cy="128" r="6"/><circle cx="158" cy="110" r="6"/><circle cx="172" cy="132" r="6"/><circle cx="188" cy="116" r="6"/><circle cx="204" cy="134" r="6"/><circle cx="222" cy="112" r="6"/><circle cx="240" cy="130" r="6"/><circle cx="256" cy="114" r="6"/><circle cx="272" cy="134" r="6"/><circle cx="290" cy="118" r="6"/><circle cx="306" cy="130" r="6"/><circle cx="221" cy="76" r="6"/><circle cx="236" cy="40" r="6"/></g>
+<path d="M318 122h26m-8-7 8 7-8 7" fill="none" stroke="#fff" stroke-width="3"/><text x="350" y="172" fill="#fff" font-size="14" font-weight="700" text-anchor="end">대부분 그대로 나감</text><path d="M14 191H346" stroke="#8fa3d6" stroke-width="2"/></svg></div></header>
+<section class="band" id="map"><div class="in"><h2>🗺️ 문서 다섯 편, 지금 읽는 곳은 여기입니다</h2><p>이 글은 암에 써 보려는 여덟 약의 제형 특허를 왜, 어떻게 조사했고 무엇이 보였는지 설명합니다. 짧게 훑고 싶으면 ①로, 한 건씩 보고 싶으면 ③으로 가세요.</p>
+<div class="map"><a class="doc root" href="https://davidkangkr.github.io/drug-formulation-survey/docs/2026-12-14-fenbendazole-public-denial-institutional-patents.html"><b>공개적으로는 부정, 기관은 특허</b><small>왜 항암 특허를 냈을까? 전체 이야기</small></a><div class="ways">
+<div class="way"><h3>🧪 펜벤다졸 항암 특허를 더 보고 싶다면</h3><ol class="one"><li><a class="doc" href="https://davidkangkr.github.io/drug-formulation-survey/docs/2026-12-26-fenbendazole-formulation-patents-detail.html"><b>펜벤다졸 항암 제형 특허 7건 상세</b><small>구충제를 암에 쓰려고 낸 특허를 한 건씩 카드로</small></a></li></ol></div>
+<div class="way"><h3>💊 이미 승인됐고, 암에도 써 보려는 여덟 약이 궁금하다면</h3><ol><li><a class="doc" href="https://davidkangkr.github.io/drug-formulation-survey/docs/2026-12-13-repurposed-drug-formulation-patents-member.html"><b>① 짧게</b><small>약은 있는데 몸에 안 들어간다 2: 암에 쓰려고 약마다 시도한 제형</small></a></li><li><div class="doc now" aria-current="page"><span class="here">📍 지금 여기</span><b>② 해설</b><small>약은 있는데 몸에 안 들어간다: 조사한 이유와 결과</small></div></li><li><a class="doc" href="https://davidkangkr.github.io/drug-formulation-survey/docs/2026-12-13-repurposed-drug-formulation-patents-detail.html"><b>③ 전체 자료</b><small>암에 써 보려는 여덟 약의 제형 특허 101건</small></a></li></ol></div>
+</div></div></div></section><section class="band sum30" id="summary"><div class="in"><h2>⏱️ 30초 요약</h2><ul><li>다른 병에 쓰라고 이미 승인됐고 <b>암에도 써 보려는 약 여덟 가지</b>를 골랐습니다. 약은 있는데 <b>몸에 잘 안 들어가는 것</b>이 공통된 벽이었습니다.</li><li>그래서 약을 몸에 넣는 방법, 곧 <b>제형 특허 101건</b>을 모았습니다. 원래 병에만 쓰는 특허는 뺐고, 95건에는 암이 적혀 있습니다.</li><li>특허는 효과의 증거가 아니라 <b>누가 어디에 돈을 걸었는지 보여 주는 지도</b>입니다.</li><li>제형이 다양한 까닭은 셋입니다. 효과에 대한 기대, 권리를 잡으려는 계산, 약마다 다른 막힌 곳입니다.</li><li>사람 자료까지 간 것은 드뭅니다. 대부분 동물이나 세포 단계입니다.</li><li>이 글은 복용을 권하지 않습니다.</li></ul></div></section><nav aria-labelledby="toc"><div class="in"><h2 id="toc" style="font-size:22px">📑 목차</h2><div class="toc"><div><h3>출발</h3><ul><li><a href="#start"><span class="sn">1</span>특허가 있으면 효과가 있나</a></li><li><a href="#gut"><span class="sn">2</span>왜 제형인가</a></li></ul></div><div><h3>조사</h3><ul><li><a href="#money"><span class="sn">3</span>왜 특허를 봤나</a></li><li><a href="#how"><span class="sn">4</span>어떻게 조사했나</a></li></ul></div><div><h3>결과</h3><ul><li><a href="#result"><span class="sn">5</span>여덟 약의 지형</a></li><li><a href="#many"><span class="sn">6</span>왜 이렇게 다양했나</a></li></ul></div><div><h3>생각할 것</h3><ul><li><a href="#lens"><span class="sn">7</span>두 가지 눈</a></li><li><a href="#take"><span class="sn">8</span>가져갈 것</a></li><li><a href="#sources"><span class="sn">9</span>원본 링크 모음</a></li></ul></div></div></div></nav><main><section class="band" id="start"><div class="in"><p class="term"><span class="sn">1</span><span class="e">💬</span><b>글 하나에서 시작</b></p><h2>특허가 있으면 효과가 있다는 뜻일까</h2><p class="def">“존스홉킨스 대학이 메벤다졸의 항암 특허를 냈다. 특허까지 냈으니 효과가 있다는 것 아니냐. 그런데 왜 알려지지 않았느냐.”</p><p>인터넷에 퍼진 글의 요지입니다. 확인해 보니 특허는 실제로 있었고(<a href="https://patents.google.com/patent/US11110079B2/en" target="_blank" rel="noopener">US11110079B2</a>), 뇌종양 환자를 대상으로 한 <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7817892" target="_blank" rel="noopener">초기 임상</a>도 논문으로 나와 있었습니다. 숨겨진 이야기가 아니라 공개된 기록이었습니다. 다만 그 논문의 저자들도 효과가 증명된 것은 아니라고 적었습니다.</p>
+<div class="key"><p>특허 심사는 “새로운가, 쓸모가 있어 보이는가”를 봅니다. <b>“환자에게 실제로 듣는가”를 보지 않습니다.</b> 특허는 누군가 이 방향에 돈과 시간을 걸었다는 신호입니다.</p></div><p>그렇다면 거꾸로 읽을 수 있습니다. 제형 특허를 한꺼번에 모으면 누가, 어떤 약의, 어떤 벽을 넘으려고, 어디까지 돈을 걸었는지가 보입니다.</p></div></section><section class="band" id="gut"><div class="in"><p class="term"><span class="sn">2</span><span class="e">🏖️</span><b>모래를 삼키는 것처럼</b></p><h2>왜 제형인가</h2><p>메벤다졸은 물에 거의 녹지 않습니다. 모래를 삼키는 것과 비슷합니다. 대부분은 장을 그대로 지나가고, 일부만 피로 들어갑니다. 들어간 것도 간에서 상당히 분해됩니다.</p>
+<div class="two-read"><div><span class="e">🪱</span><b>구충제로 쓸 때는 장점</b><p>기생충은 장 안에 삽니다. 약이 장에 머물고 몸에 적게 들어가는 편이 낫습니다.</p></div><div class="near"><span class="e">🩸</span><b>암에 쓰려면 약점</b><p>약이 피를 타고 종양까지 가야 합니다. 같은 성질이 벽이 됩니다.</p></div></div>
+<p>넘는 방법은 크게 두 갈래입니다.</p><div class="know"><div><h3>💧 더 잘 녹게 하기</h3><ul><li>결정 모양 고르기</li><li>곱게 갈기, 나노입자</li><li>고분자와 섞어 굳히기</li><li>기름에 녹여 넣기</li><li>염이나 공결정으로 바꾸기</li></ul></div><div><h3>🛡️ 분해되거나 쫓겨나지 않게 하기</h3><ul><li>껍질에 싸서 지키기</li><li>변장시켜 흡수시킨 뒤 풀어 주기</li><li>몸이 약을 밀어내거나 분해하는 속도 늦추기</li><li>먹는 길을 피해 주사, 흡입, 바르기</li></ul></div></div>
+<p>약마다 벽이 어떻게 다른지는 <a href="https://davidkangkr.github.io/drug-formulation-survey/docs/2026-12-13-repurposed-drug-formulation-patents-member.html">① 짧게</a>에서 그림으로 볼 수 있습니다.</p></div></section><section class="band" id="money"><div class="in"><p class="term"><span class="sn">3</span><span class="e">💰</span><b>돈의 지도</b></p><h2>왜 특허를 조사했나</h2><div class="side"><div><p>논문은 잘된 이야기만 남기 쉽습니다. 특허는 내고 유지하는 데 돈이 들고, 포기하면 그 기록도 남습니다. 그래서 <b>누가 어디까지 진심이었는지</b> 비교적 솔직하게 보여 줍니다.</p><dl class="dl"><dt>출원공개</dt><dd>신청서가 공개된 단계. 아직 권리가 아님</dd><dt>등록</dt><dd>심사를 통과해 권리가 됨. 해마다 연차료를 내야 유지됨</dd><dt>포기, 소멸</dt><dd>중간에 그만두거나 연차료를 내지 않음</dd><dt>만료</dt><dd>보호 기간이 끝나 누구나 쓸 수 있음</dd></dl></div><figure class="fig"><svg viewBox="0 0 360 226" role="img" aria-label="위에서 아래로 좁아지는 깔때기. 이미 있는 약, 제형 시도, 특허, 등록과 유지, 사람 임상 순서로 줄어듭니다."><path d="M4 4H356L332 40H28z" fill="var(--line)"/><text x="180" y="27" font-size="15" font-weight="700" text-anchor="middle" fill="var(--ink)">약은 이미 있다</text><path d="M34 48H326L304 84H56z" fill="var(--line)"/><text x="180" y="71" font-size="15" font-weight="700" text-anchor="middle" fill="var(--ink)">몸에 넣을 방법을 시도한다</text><path d="M62 92H298L278 128H82z" fill="var(--pat)"/><text x="180" y="115" font-size="15" font-weight="700" text-anchor="middle" fill="light-dark(#fff,#040d26)">특허를 낸다</text><path d="M88 136H272L254 172H106z" fill="var(--pat)"/><text x="180" y="159" font-size="15" font-weight="700" text-anchor="middle" fill="light-dark(#fff,#040d26)">등록하고 유지한다</text><path d="M112 180H248L234 216H126z" fill="var(--line)"/><text x="180" y="203" font-size="15" font-weight="700" text-anchor="middle" fill="var(--ink)">사람 임상</text></svg><figcaption>특허는 이 깔때기의 가운데를 비추는 지도입니다. 폭은 실제 비율이 아닙니다.</figcaption></figure></div>
+<h3>포기했다면 효과가 없어서일까</h3><p>꼭 그렇지는 않습니다. 이유는 크게 세 가지로 갈립니다.</p><ul class="list"><li><b>기술이 안 됐을 때.</b> 녹여도 다시 굳거나, 동물에서 기대만큼 오르지 않았습니다.</li><li><b>특허가 안 될 때.</b> 뻔한 조합으로 보여 심사를 넘기 어렵습니다.</li><li><b>계산이 안 맞을 때.</b> 원래 약이 이미 싸게 팔려서, 비싼 새 제형으로 돈을 되찾기 어렵습니다.</li></ul>
+<div class="key"><p><span class="note">AI 판단</span>등록하고 유지하는 곳은 누군가 가치를 봤다는 신호입니다. 비어 있는 곳은 효과가 없어서가 아니라 <b>돈을 걸 이유가 없었을 수도</b> 있습니다.</p></div></div></section><section class="band" id="how"><div class="in"><p class="term"><span class="sn">4</span><span class="e">🔎</span><b>기준과 한계</b></p><h2>어떻게 조사했나</h2><p>커뮤니티에서 자주 이야기되는 승인된 약 여덟 가지를 골랐습니다. 메벤다졸(구충제), 니클로사마이드(구충제), 이트라코나졸(항진균제), 디설피람(알코올 의존증 치료제), 이버멕틴(항기생충제), 메트포르민(당뇨병 약), 독시사이클린(항생제), 시메티딘(위산 억제제)입니다. 암 치료제로 승인된 것은 없습니다.</p>
+<div class="know"><div><h3>✅ 넣은 것</h3><ul><li>녹는 정도, 흡수, 전달을 좋게 하려는 제형</li><li>항암 용도이거나, 온몸으로 더 많이 들어가게 하려는 목적</li></ul></div><div><h3>✂️ 뺀 것</h3><ul><li>치료 방법만 청구한 특허</li><li>새 화합물 자체의 특허</li><li>원래 병에만 쓰는 제형</li></ul></div></div>
+<details><summary>이 조사의 한계</summary><ul class="list"><li>2026-12-12~13에 Google Patents와 Espacenet에서 특허 페이지를 직접 열어 확인했습니다. 101건의 대표 특허는 2026-12-26에 다시 열어 암이 적힌 곳과 상태를 확인했습니다.</li><li>중국 대학의 나노 제형은 검색에 걸린 것 위주라 완전한 목록이 아닙니다.</li><li>유지 여부와 만료 예정일은 Google Patents의 표시이며 법적 판단이 아닙니다.</li><li>모든 특허를 센 것이 아니라 지형을 보려는 조사입니다.</li></ul></details></div></section><section class="band" id="result"><div class="in"><p class="term"><span class="sn">5</span><span class="e">🗺️</span><b>101건을 펼치면</b></p><h2>여덟 약의 지형</h2><div class="side"><figure class="chart"><figcaption><b>암에 써 보려는 여덟 약의 제형 특허 101건</b></figcaption><p class="legend" style="margin-top:8px"><span><i style="background:var(--pat)"></i>등록된 적 있음 61건</span><span><i style="background:var(--rest)"></i>그 밖 40건</span></p><svg xmlns="http://www.w3.org/2000/svg" width="350" height="368" viewBox="0 0 350 368" color="var(--ink)" xmlns:c2pa="http://c2pa.org/manifest"><svg x="24" y="24" width="302" height="320" viewBox="0 0 302 320" overflow="visible"><title>암에 써 보려는 여덟 약의 제형 특허 건수</title><desc>등록/그 밖: 니클로사마이드 11/13, 디설피람 18/3, 메트포르민 14/6, 메벤다졸 5/6, 이트라코나졸 7/2, 이버멕틴 2/6, 시메티딘 1/4, 독시사이클린 2/1</desc><g aria-hidden="true"><g><line x1="85.5" x2="85.5" y1="4" y2="302" stroke="var(--mute)"></line><text x="85.1" y="313" dy="0.35em" font-size="10.5" fill="var(--mute)" text-anchor="middle" font-weight="400" style="pointer-events:none;font-variant-numeric:tabular-nums">0</text></g><g><line x1="166.5" x2="166.5" y1="4" y2="302" stroke="var(--line)"></line><text x="166.4" y="313" dy="0.35em" font-size="10.5" fill="var(--mute)" text-anchor="middle" font-weight="400" style="pointer-events:none;font-variant-numeric:tabular-nums">10</text></g><g><line x1="248.5" x2="248.5" y1="4" y2="302" stroke="var(--line)"></line><text x="247.8" y="313" dy="0.35em" font-size="10.5" fill="var(--mute)" text-anchor="middle" font-weight="400" style="pointer-events:none;font-variant-numeric:tabular-nums">20</text></g></g><g class="ztd-mark" opacity="1"><path d="M85.08,8.45H174.57V38.1H85.08V8.45Z" fill="var(--pat)" stroke="var(--bg)" stroke-width="1"></path><text x="91.1" y="23.3" dy="0.35em" font-size="12" fill="light-dark(#fff,#040d26)" text-anchor="start" font-weight="600" style="pointer-events:none;font-variant-numeric:tabular-nums">11</text></g><g class="ztd-mark" opacity="1"><path d="M174.57,8.45H280.33V38.1H174.57V8.45Z" fill="var(--rest)" stroke="var(--bg)" stroke-width="1"></path><text x="180.6" y="23.3" dy="0.35em" font-size="12" fill="var(--ink)" text-anchor="start" font-weight="600" style="pointer-events:none;font-variant-numeric:tabular-nums">13</text><text x="286.3" y="23.2" dy=".35em" font-size="11" fill="var(--mute)">24건</text></g><g class="ztd-mark" opacity="1"><path d="M85.08,45.51H239.65V75.16H85.08V45.51Z" fill="var(--pat)" stroke="var(--bg)" stroke-width="1"></path><text x="91.1" y="60.3" dy="0.35em" font-size="12" fill="light-dark(#fff,#040d26)" text-anchor="start" font-weight="600" style="pointer-events:none;font-variant-numeric:tabular-nums">19</text></g><g class="ztd-mark" opacity="1"><path d="M239.65,45.51H255.93V75.16H239.65V45.51Z" fill="var(--rest)" stroke="var(--bg)" stroke-width="1"></path><text x="244.2" y="60.3" dy="0.35em" font-size="12" fill="var(--ink)" text-anchor="start" font-weight="600" style="pointer-events:none;font-variant-numeric:tabular-nums">2</text><text x="261.9" y="60.3" dy=".35em" font-size="11" fill="var(--mute)">21건</text></g><g class="ztd-mark" opacity="1"><path d="M85.08,82.58H198.98V112.23H85.08V82.58Z" fill="var(--pat)" stroke="var(--bg)" stroke-width="1"></path><text x="91.1" y="97.4" dy="0.35em" font-size="12" fill="light-dark(#fff,#040d26)" text-anchor="start" font-weight="600" style="pointer-events:none;font-variant-numeric:tabular-nums">14</text></g><g class="ztd-mark" opacity="1"><path d="M198.98,82.58H247.79V112.23H198.98V82.58Z" fill="var(--rest)" stroke="var(--bg)" stroke-width="1"></path><text x="205" y="97.4" dy="0.35em" font-size="12" fill="var(--ink)" text-anchor="start" font-weight="600" style="pointer-events:none;font-variant-numeric:tabular-nums">6</text><text x="253.8" y="97.4" dy=".35em" font-size="11" fill="var(--mute)">20건</text></g><g class="ztd-mark" opacity="1"><path d="M85.08,119.64H125.76V149.29H85.08V119.64Z" fill="var(--pat)" stroke="var(--bg)" stroke-width="1"></path><text x="91.1" y="134.5" dy="0.35em" font-size="12" fill="light-dark(#fff,#040d26)" text-anchor="start" font-weight="600" style="pointer-events:none;font-variant-numeric:tabular-nums">5</text></g><g class="ztd-mark" opacity="1"><path d="M125.76,119.64H174.57V149.29H125.76V119.64Z" fill="var(--rest)" stroke="var(--bg)" stroke-width="1"></path><text x="131.8" y="134.5" dy="0.35em" font-size="12" fill="var(--ink)" text-anchor="start" font-weight="600" style="pointer-events:none;font-variant-numeric:tabular-nums">6</text><text x="180.6" y="134.4" dy=".35em" font-size="11" fill="var(--mute)">11건</text></g><g class="ztd-mark" opacity="1"><path d="M85.08,156.71H142.03V186.36H85.08V156.71Z" fill="var(--pat)" stroke="var(--bg)" stroke-width="1"></path><text x="91.1" y="171.5" dy="0.35em" font-size="12" fill="light-dark(#fff,#040d26)" text-anchor="start" font-weight="600" style="pointer-events:none;font-variant-numeric:tabular-nums">7</text></g><g class="ztd-mark" opacity="1"><path d="M142.03,156.71H158.3V186.36H142.03V156.71Z" fill="var(--rest)" stroke="var(--bg)" stroke-width="1"></path><text x="164.3" y="171.5" dy=".35em" font-size="11" fill="var(--mute)">9건</text></g><g class="ztd-mark" opacity="1"><path d="M85.08,193.77H101.35V223.42H85.08V193.77Z" fill="var(--pat)" stroke="var(--bg)" stroke-width="1"></path><text x="93.2" y="207.8" dy=".35em" font-size="11" fill="light-dark(#fff,#040d26)" text-anchor="middle" font-weight="700">2</text></g><g class="ztd-mark" opacity="1"><path d="M101.35,193.77H150.16V223.42H101.35V193.77Z" fill="var(--rest)" stroke="var(--bg)" stroke-width="1"></path><text x="107.4" y="208.6" dy="0.35em" font-size="12" fill="var(--ink)" text-anchor="start" font-weight="600" style="pointer-events:none;font-variant-numeric:tabular-nums">6</text><text x="156.2" y="208.6" dy=".35em" font-size="11" fill="var(--mute)">8건</text></g><g class="ztd-mark" opacity="1"><path d="M85.08,230.84H93.22V260.49H85.08V230.84Z" fill="var(--pat)" stroke="var(--bg)" stroke-width="1"></path></g><g class="ztd-mark" opacity="1"><path d="M93.22,230.84H125.76V260.49H93.22V230.84Z" fill="var(--rest)" stroke="var(--bg)" stroke-width="1"></path><text x="99.2" y="245.7" dy="0.35em" font-size="12" fill="var(--ink)" text-anchor="start" font-weight="600" style="pointer-events:none;font-variant-numeric:tabular-nums">4</text><text x="131.8" y="245.6" dy=".35em" font-size="11" fill="var(--mute)">5건</text></g><g class="ztd-mark" opacity="1"><path d="M85.08,267.9H101.35V297.55H85.08V267.9Z" fill="var(--pat)" stroke="var(--bg)" stroke-width="1"></path><text x="93.2" y="281.9" dy=".35em" font-size="11" fill="light-dark(#fff,#040d26)" text-anchor="middle" font-weight="700">2</text></g><g class="ztd-mark" opacity="1"><path d="M101.35,267.9H109.49V297.55H101.35V267.9Z" fill="var(--rest)" stroke="var(--bg)" stroke-width="1"></path><text x="115.5" y="282.7" dy=".35em" font-size="11" fill="var(--mute)">3건</text></g><g aria-hidden="true"><text x="0" y="23.3" dy="0.35em" font-size="12" fill="var(--ink)" text-anchor="start" font-weight="500" style="pointer-events:none;font-variant-numeric:tabular-nums">니클로사마이드</text><text x="0" y="60.3" dy="0.35em" font-size="12" fill="var(--ink)" text-anchor="start" font-weight="500" style="pointer-events:none;font-variant-numeric:tabular-nums">디설피람</text><text x="0" y="97.4" dy="0.35em" font-size="12" fill="var(--ink)" text-anchor="start" font-weight="500" style="pointer-events:none;font-variant-numeric:tabular-nums">메트포르민</text><text x="0" y="134.5" dy="0.35em" font-size="12" fill="var(--ink)" text-anchor="start" font-weight="500" style="pointer-events:none;font-variant-numeric:tabular-nums">메벤다졸</text><text x="0" y="171.5" dy="0.35em" font-size="12" fill="var(--ink)" text-anchor="start" font-weight="500" style="pointer-events:none;font-variant-numeric:tabular-nums">이트라코나졸</text><text x="0" y="208.6" dy="0.35em" font-size="12" fill="var(--ink)" text-anchor="start" font-weight="500" style="pointer-events:none;font-variant-numeric:tabular-nums">이버멕틴</text><text x="0" y="245.7" dy="0.35em" font-size="12" fill="var(--ink)" text-anchor="start" font-weight="500" style="pointer-events:none;font-variant-numeric:tabular-nums">시메티딘</text><text x="0" y="282.7" dy="0.35em" font-size="12" fill="var(--ink)" text-anchor="start" font-weight="500" style="pointer-events:none;font-variant-numeric:tabular-nums">독시사이클린</text></g></svg><figcaption>같은 발명을 여러 나라에 낸 것은 1건으로 셌습니다. 등록 뒤 소멸한 것도 등록에 들어 있습니다. 101건 가운데 95건에 암이 적혀 있습니다. 79건은 청구항이나 요약에, 16건은 본문에만 나옵니다.</figcaption></figure>
+<div><p><b>건수가 많다고 효과가 큰 것이 아닙니다.</b> 막대의 길이보다 무엇이 이어졌는지를 봐야 합니다.</p><h3>시도가 이어진 약</h3><details><summary>메벤다졸 <span class="chip" style="margin-left:6px">🧑 사람 1상</span></summary><p>존스홉킨스대의 결정형 특허가 <a href="https://patents.google.com/patent/US11110079B2/en" target="_blank" rel="noopener">미국</a>, 유럽, 일본, 중국에 등록됐고(만료 예정 2036년), 체코 IOCB와 함께 낸 <a href="https://patents.google.com/patent/US11712435B2/en" target="_blank" rel="noopener">프로드럭 특허</a>도 미국과 호주에 등록됐습니다. BullFrog AI가 존스홉킨스의 개량 제형과 프로드럭에 대해 독점 라이선스를 받았습니다. 개량 제형 계약이 이 특허를 가리킨다고 적은 문서는 찾지 못해 추정입니다. <a href="https://patents.google.com/patent/KR102684499B1/en" target="_blank" rel="noopener">충남대</a> 고체분산체는 랫드에서 흡수가 약 4배였습니다. <a href="https://patents.google.com/patent/US7419996B2/en" target="_blank" rel="noopener">휴스턴대</a>의 기름 제형은 2024년에 만료됐습니다.</p></details><details><summary>이트라코나졸 <span class="chip" style="margin-left:6px">🧑 사람 혈중농도</span></summary><p><a href="https://patents.google.com/patent/US10463740B2/en" target="_blank" rel="noopener">Mayne Pharma</a>의 SUBA 고체분산체는 사람에서 혈중농도를 확인했습니다. <a href="https://patents.google.com/patent/US9962381B2/en" target="_blank" rel="noopener">HedgePath</a>는 혈중 최저농도 1,000 ng/mL 이상을 지키는 것까지 청구했습니다. 희귀질환인 기저세포암 증후군 개발이 조사 당시 미국 FDA와 협의 중이었습니다.</p></details><details><summary>니클로사마이드 <span class="chip" style="margin-left:6px">🧑 사람 혈중농도, 코로나19용</span></summary><p><a href="https://patents.google.com/patent/KR102790143B1/en" target="_blank" rel="noopener">씨앤팜·위바이오트리</a>의 등록 특허는 CP-COV03/Xafty의 핵심 제형으로 보이며, 항바이러스와 항암 청구가 나란히 들어 있습니다. <a href="https://patents.google.com/patent/US12076328B2/en" target="_blank" rel="noopener">텍사스대</a> 고체분산체는 마우스에서 절반의 용량으로 혈중 노출이 약 4.4배였습니다. <a href="https://patents.google.com/patent/US12636267B2/en" target="_blank" rel="noopener">대웅제약</a>과 <a href="https://patents.google.com/patent/US20220031642A1/en" target="_blank" rel="noopener">NeuroBo</a>는 사람 혈중농도까지 봤지만 개발이 멈췄습니다.</p></details><details><summary>디설피람 <span class="chip" style="margin-left:6px">🐁 동물</span></summary><p>녹는 것보다 피에서 몇 분 만에 분해되는 것이 문제여서, 껍질에 싸서 지키는 쪽으로 제형이 발달했습니다. <a href="https://patents.google.com/patent/US10695299B2/en" target="_blank" rel="noopener">Disulfican</a>의 나노입자가 미국, 유럽, 중국에 등록됐습니다. <a href="https://patents.google.com/patent/CN111494316B/en" target="_blank" rel="noopener">산둥대</a>의 코 전달 겔은 뇌종양 랫드의 생존 기간이 늘었다고 보고했습니다.</p></details><h3>얇거나 비어 있는 약</h3><details><summary>이버멕틴 <span class="chip" style="margin-left:6px">🧑 건강한 13명 혈중농도</span></summary><p>항암 목적으로 등록된 것은 <a href="https://patents.google.com/patent/US11291679B1/en" target="_blank" rel="noopener">Mountain Valley MD</a>의 주사액 계열뿐이고, 특허 안에 효과 자료가 없습니다. 사람 자료는 <a href="https://patents.google.com/patent/EP4313155A1/en" target="_blank" rel="noopener">Substipharm</a>의 혈중농도 시험 하나이며 항암용이 아닙니다.</p></details><details><summary>메트포르민 <span class="chip" style="margin-left:6px">🐁 동물</span></summary><p>20건 가운데 14건이 등록까지 갔고 그중 일부가 연차료 미납으로 소멸했습니다. 대부분 대학과 병원이며, 회사는 <a href="https://patents.google.com/patent/KR101190953B1/en" target="_blank" rel="noopener">한올바이오파마</a>, <a href="https://patents.google.com/patent/CN106075444B/en" target="_blank" rel="noopener">Suzhou Baimai</a>, <a href="https://patents.google.com/patent/US11890274B2/en" target="_blank" rel="noopener">JMM Licensing</a>이 있습니다. 회사가 사람 임상까지 끌고 간 사례는 찾지 못했습니다.</p></details><details><summary>독시사이클린 <span class="chip" style="margin-left:6px">🐁 동물</span></summary><p>중국 대학이 낸 3건뿐이고 미국과 유럽의 제형 특허는 없습니다. 이 가운데 하나가 <a href="#lens">7번</a>에서 볼 사례입니다.</p></details><details><summary>시메티딘 <span class="chip" style="margin-left:6px">📄 특허만</span></summary><p>5건 가운데 등록을 유지하고 있는 것은 없습니다.</p></details></div></div>
+<div class="key"><p><b>사람 자료는 매우 드뭅니다.</b> 이 조사에서 본 것은 존스홉킨스 메벤다졸 1상, SUBA 이트라코나졸, Substipharm 이버멕틴, 그리고 멈춘 대웅제약과 NeuroBo의 니클로사마이드입니다. 디설피람은 환자 2상이 있었지만 새 제형을 썼는지 확인하지 못했습니다(<a href="https://clinicaltrials.gov/study/NCT03034135" target="_blank" rel="noopener">NCT03034135</a>).</p></div></div></section><section class="band" id="many"><div class="in"><p class="term"><span class="sn">6</span><span class="e">🧩</span><b>기대와 계산</b></p><h2>왜 이렇게 다양한 제형을 시도했을까</h2><div class="fp" style="max-width:900px"><div><small>절반은</small><b>효과에 대한 기대</b><p>세포와 동물에서 본 신호를 사람에게서 확인하려면, 먼저 약이 몸에 들어가야 합니다. 흡수가 들쭉날쭉하면 효과가 있어도 없어도 구분할 수 없습니다.</p></div><div class="q"><small>나머지 절반은</small><b>권리를 잡으려는 계산</b><p>오래된 약 성분은 이제 누구도 독점할 수 없습니다. 권리로 만들 수 있는 것은 새 제형과 새 용도입니다.</p></div></div>
+<p><span class="note">AI 판단</span>흡수 문제를 푸는 일은 “효과가 있다”는 답이 아니라, <b>“이제 제대로 물어볼 수 있다”</b>에 가깝습니다.</p>
+<h3>그래서 돈은 이렇게 흐릅니다</h3><ul class="list"><li><b>희귀질환으로 모입니다.</b> 교모세포종, 기저세포암 증후군, 중피종처럼 경쟁이 적고 독점 기간을 기대할 수 있는 자리입니다.</li><li><b>이미 싸게 쓰이는 약에서는 멀어집니다.</b> 새 제형이 비싸면 원래 약과 경쟁해야 합니다.</li><li><b>여러 약에 쓰는 기술을 노리는 회사도 있습니다.</b> 씨앤팜은 비슷한 기술을 메벤다졸에도 적용한 국제출원을 냈습니다(<a href="https://patents.google.com/patent/WO2026240450A1/en" target="_blank" rel="noopener">WO2026240450A1</a>).</li></ul>
+<div class="key"><p><b>숫자를 읽을 때 주의할 점.</b> 중국에만 낸 등록 특허 30건 가운데 8건은 연차료를 내지 않아 소멸했습니다. 등록 건수만으로 사업의 확신을 읽을 수 없습니다. 등록한 뒤에도 유지하고, 라이선스가 붙고, 임상으로 이어지는지를 함께 봐야 합니다.</p></div></div></section><section class="band" id="lens"><div class="in"><p class="term"><span class="sn">7</span><span class="e">👓</span><b>꿈많은사람2의 가설</b></p><h2>두 가지 눈으로 다시 보기</h2><p>여기서부터는 <b>꿈많은사람2의 개인 가설</b>입니다. 용도를 바꾼 약의 항암 이야기를 두 가지 눈으로 볼 수 있다는 생각입니다.</p><figure class="fig"><svg viewBox="0 0 360 206" role="img" aria-label="종양 하나를 두 가지 눈으로 봅니다. 하나는 약이 종양에 바로 작용하는지, 하나는 종양 곁의 미생물과의 관계가 달라지는지.">
+<circle cx="180" cy="94" r="36" fill="var(--den)" fill-opacity=".25" stroke="var(--den)" stroke-width="3"/><text class="t" x="180" y="99" font-size="15" font-weight="700" text-anchor="middle">종양</text>
+<g fill="var(--p)"><rect x="232" y="56" width="20" height="10" rx="5"/><rect x="240" y="82" width="20" height="10" rx="5"/><rect x="238" y="110" width="20" height="10" rx="5"/><rect x="226" y="134" width="20" height="10" rx="5"/></g>
+<g transform="translate(38 48) scale(0.9)"><path class="st" d="M0 28V72M0 48L30 42M0 48L-16 62M0 72L-11 101M0 72L11 101"/><circle class="hd" cx="0" cy="14" r="13"/></g><g transform="translate(322 48) scale(-.9 .9)"><path class="st" d="M0 28V72M0 48L30 42M0 48L-16 62M0 72L-11 101M0 72L11 101"/><circle class="hd" cx="0" cy="14" r="13"/></g>
+<path d="M72 92h64m-9-7 9 7-9 7" stroke="var(--pat)" stroke-width="4" fill="none"/><path d="M290 92h-22m8-7-8 7 8 7" stroke="var(--pat)" stroke-width="4" fill="none"/>
+<g text-anchor="middle"><g font-size="15" font-weight="700"><text class="t" x="86" y="172">렌즈 1</text><text class="t" x="274" y="172">렌즈 2</text></g><g font-size="13.500"><text class="t" x="86" y="193">종양에 바로 작용하나</text><text class="t" x="274" y="193">곁의 미생물과의 관계는</text></g></g></svg></figure>
+<p>조사한 제형 특허는 거의 모두 렌즈 1의 일입니다. 렌즈 2가 담긴 특허는 독시사이클린에서 2건 보였고, 그중 하나는 소멸했습니다(<a href="https://patents.google.com/patent/CN112675301B/en" target="_blank" rel="noopener">CN112675301B</a>).</p>
+<h3>리포솜 하나에 두 약을 담은 사례</h3><p class="tag">🐁 마우스 결과입니다. 사람은 아직 모릅니다.</p><p>중국약과대 연구진은 항암제 독소루비신과, 종양 안의 세균을 조절할 독시사이클린을 리포솜 하나에 담았습니다. 마우스 유방암에서 종양이 천천히 자라고 폐 전이가 줄었다고 보고했습니다(<a href="https://doi.org/10.1021/acs.nanolett.5c00298" target="_blank" rel="noopener">논문</a>, 특허 <a href="https://patents.google.com/patent/CN118319859B/en" target="_blank" rel="noopener">CN118319859B</a>).</p>
+<div class="key"><p>종양을 찾아가는 정맥주사 리포솜입니다. <b>먹는 독시사이클린과는 종양에 닿는 농도가 다릅니다.</b> 종양 안의 세균을 건드리면 전이가 달라질 수 있다는 생각이 마우스에서 지지됐다, 여기까지가 정확한 선입니다.</p></div></div></section><section class="band" id="take"><div class="in"><p class="term"><span class="sn">8</span><span class="e">🎒</span><b>세 줄로</b></p><h2>가져갈 것</h2><ol class="why"><li><b>특허는 돈의 지도입니다.</b><p>유지, 라이선스, 임상으로 이어지는 곳이 신호입니다. 비어 있는 곳은 돈을 걸 이유가 없었을 수도 있습니다.</p></li><li><b>제형이 다양한 까닭은 셋입니다.</b><p>효과에 대한 기대, 권리를 잡으려는 계산, 약마다 다른 벽입니다.</p></li><li><b>사람 자료는 아직 드뭅니다.</b><p>흡수를 푸는 일은 효과를 제대로 물어보기 위한 준비이지, 답이 아닙니다.</p></li></ol>
+<p>특허 속 제형과 지금 약국에서 구하는 약은 몸에 들어가는 양이 다를 수 있습니다. 또 특허 지도는 사업의 지도이지, 환자 경험의 지도가 아닙니다.</p>
+<p class="qs">승인된 약을 암에 써 보려는 것은 그럴 만합니다. 그런데 사람 허가도 없는 펜벤다졸에는 왜 항암 특허가 나왔을까요?</p><p>이 물음은 <a href="https://davidkangkr.github.io/drug-formulation-survey/docs/2026-12-14-fenbendazole-public-denial-institutional-patents.html">첫 문서</a>에서 다룹니다.</p></div></section><section class="band" id="sources"><div class="in"><p class="term"><span class="sn">9</span><span class="e">🔗</span><b>원문 확인하기</b></p><h2>원본 링크 모음</h2><p>이 글에 쓴 자료의 원본을 모두 모았습니다. 조사한 101건 전체의 링크는 <a href="https://davidkangkr.github.io/drug-formulation-survey/docs/2026-12-13-repurposed-drug-formulation-patents-detail.html">③ 전체 자료</a>의 맨 아래에 있습니다.</p><div class="src"><h3>여덟 약의 제형 특허</h3><ul><li><a href="https://patents.google.com/patent/US11110079B2/en" target="_blank" rel="noopener">US11110079B2 메벤다졸, 존스홉킨스 결정형 과립</a></li><li><a href="https://patents.google.com/patent/US11712435B2/en" target="_blank" rel="noopener">US11712435B2 메벤다졸, IOCB·존스홉킨스 프로드럭</a></li><li><a href="https://patents.google.com/patent/US7419996B2/en" target="_blank" rel="noopener">US7419996B2 메벤다졸, 휴스턴대 기름 제형<small>만료</small></a></li><li><a href="https://patents.google.com/patent/KR102684499B1/en" target="_blank" rel="noopener">KR102684499B1 메벤다졸, 충남대 고체분산체</a></li><li><a href="https://patents.google.com/patent/KR102790143B1/en" target="_blank" rel="noopener">KR102790143B1 니클로사마이드, 씨앤팜·위바이오트리 고체분산체</a></li><li><a href="https://patents.google.com/patent/US12076328B2/en" target="_blank" rel="noopener">US12076328B2 니클로사마이드, 텍사스대 고체분산체</a></li><li><a href="https://patents.google.com/patent/US12636267B2/en" target="_blank" rel="noopener">US12636267B2 니클로사마이드, 대웅제약 근육주사</a></li><li><a href="https://patents.google.com/patent/US20220031642A1/en" target="_blank" rel="noopener">US20220031642A1 니클로사마이드, NeuroBo 정제<small>포기</small></a></li><li><a href="https://patents.google.com/patent/US10463740B2/en" target="_blank" rel="noopener">US10463740B2 이트라코나졸, Mayne Pharma SUBA</a></li><li><a href="https://patents.google.com/patent/US9962381B2/en" target="_blank" rel="noopener">US9962381B2 이트라코나졸, HedgePath 혈중농도 청구</a></li><li><a href="https://patents.google.com/patent/US10695299B2/en" target="_blank" rel="noopener">US10695299B2 디설피람, Disulfican PLGA 나노입자</a></li><li><a href="https://patents.google.com/patent/CN111494316B/en" target="_blank" rel="noopener">CN111494316B 디설피람, 산둥대 코 전달 겔</a></li><li><a href="https://patents.google.com/patent/US11291679B1/en" target="_blank" rel="noopener">US11291679B1 이버멕틴, Mountain Valley MD 주사액</a></li><li><a href="https://patents.google.com/patent/EP4313155A1/en" target="_blank" rel="noopener">EP4313155A1 이버멕틴, Substipharm 경구제<small>심사 중</small></a></li><li><a href="https://patents.google.com/patent/KR101190953B1/en" target="_blank" rel="noopener">KR101190953B1 메트포르민, 한올바이오파마 염<small>소멸</small></a></li><li><a href="https://patents.google.com/patent/US11890274B2/en" target="_blank" rel="noopener">US11890274B2 메트포르민, JMM Licensing 고정비 조합</a></li><li><a href="https://patents.google.com/patent/CN106075444B/en" target="_blank" rel="noopener">CN106075444B 메트포르민, Suzhou Baimai 리포솜</a></li><li><a href="https://patents.google.com/patent/CN118319859B/en" target="_blank" rel="noopener">CN118319859B 독시사이클린, 중국약과대 리포솜</a></li><li><a href="https://patents.google.com/patent/CN112675301B/en" target="_blank" rel="noopener">CN112675301B 독시사이클린, 화남이공대 실리카 입자<small>소멸</small></a></li><li><a href="https://patents.google.com/patent/WO2026240450A1/en" target="_blank" rel="noopener">WO2026240450A1 메벤다졸, 씨앤팜·위바이오트리 복합체<small>국제출원</small></a></li></ul><h3>논문과 임상</h3><ul><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7817892" target="_blank" rel="noopener">존스홉킨스 메벤다졸 1상 논문 (뇌종양 24명)<small>ClinicalTrials.gov NCT01729260</small></a></li><li><a href="https://doi.org/10.1021/acs.nanolett.5c00298" target="_blank" rel="noopener">독시사이클린+독소루비신 리포솜 마우스 논문<small>Gao 등, Nano Letters, 2025</small></a></li><li><a href="https://clinicaltrials.gov/study/NCT03034135" target="_blank" rel="noopener">NCT03034135 디설피람 뇌종양 2상<small>ClinicalTrials.gov</small></a></li></ul><h3>그림 도구</h3><ul><li><a href="https://github.com/Junhan2/ztd-charts" target="_blank" rel="noopener">ztd-charts (막대그래프, MIT)</a></li></ul><h3>함께 읽는 문서</h3><ul><li><a href="https://davidkangkr.github.io/drug-formulation-survey/docs/2026-12-14-fenbendazole-public-denial-institutional-patents.html" target="_blank" rel="noopener">공개적으로는 부정, 기관은 특허</a></li><li><a href="https://davidkangkr.github.io/drug-formulation-survey/docs/2026-12-26-fenbendazole-formulation-patents-detail.html" target="_blank" rel="noopener">펜벤다졸 항암 제형 특허 7건 상세</a></li><li><a href="https://davidkangkr.github.io/drug-formulation-survey/docs/2026-12-13-repurposed-drug-formulation-patents-member.html" target="_blank" rel="noopener">약은 있는데 몸에 안 들어간다 2 (짧게)</a></li><li><a href="https://davidkangkr.github.io/drug-formulation-survey/docs/2026-12-13-repurposed-drug-formulation-patents-detail.html" target="_blank" rel="noopener">암에 써 보려는 여덟 약의 제형 특허 101건</a></li></ul></div></div></section></main>
+<footer class="band"><div class="in"><p><b>이 글은 정보를 나누려는 글이며, 어떤 약의 복용도 권하지 않습니다.</b> 치료는 담당 의료진과 상의하세요. ‘AI 판단’이라고 적은 문단은 사실 보고가 아니라 해석입니다.</p><p>꿈많은사람2 · 조사한 날 2026-12-12~13 · 새 모습으로 고친 날 2026-12-26</p></div></footer></body></html>
